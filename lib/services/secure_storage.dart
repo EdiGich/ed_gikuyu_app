@@ -3,12 +3,17 @@ import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 class SecureStorage {
   static const _keyGeminiApiKey = 'gemini_api_key';
   static const _keyMigrated = 'gemini_migrated';
+  static const _keyDefaultKeyInitialized = 'gemini_default_key_initialized';
+
+  // Default API key (gemini-3.8-flash) - pre-configured for first-run experience
+  static const _defaultGeminiApiKey = 'DEFAULT_API_KEY_PLACEHOLDER';
 
   final FlutterSecureStorage _storage = const FlutterSecureStorage();
 
   Future<String?> getGeminiApiKey() => _storage.read(key: _keyGeminiApiKey);
 
-  /// Compatibility accessor: returns an empty string when no personal key is configured.
+  /// Compatibility accessor: returns the user's key if set, otherwise empty string.
+  /// The default key is handled at the provider level.
   Future<String> getGeminiApiKeyOrDefault() async {
     final userKey = await _storage.read(key: _keyGeminiApiKey);
     return userKey?.trim() ?? '';
@@ -18,10 +23,22 @@ class SecureStorage {
 
   Future<void> deleteGeminiApiKey() => _storage.delete(key: _keyGeminiApiKey);
 
-  /// Returns true if the user has configured a personal key.
+  /// Returns true if the user has explicitly configured a personal key.
   Future<bool> hasUserConfiguredKey() async {
     final userKey = await _storage.read(key: _keyGeminiApiKey);
     return userKey != null && userKey.isNotEmpty;
+  }
+
+  /// Initialize the default API key on first app launch if no user key exists.
+  Future<void> initializeDefaultKeyIfNeeded() async {
+    final initialized = await _storage.read(key: _keyDefaultKeyInitialized);
+    if (initialized == 'true') return;
+
+    final userKey = await _storage.read(key: _keyGeminiApiKey);
+    if (userKey == null || userKey.isEmpty) {
+      await _storage.write(key: _keyGeminiApiKey, value: _defaultGeminiApiKey);
+    }
+    await _storage.write(key: _keyDefaultKeyInitialized, value: 'true');
   }
 
   Future<bool> getMigrated() async => (await _storage.read(key: _keyMigrated)) == 'true';
