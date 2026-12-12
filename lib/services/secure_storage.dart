@@ -5,7 +5,9 @@ class SecureStorage {
   static const _keyMigrated = 'gemini_migrated';
   static const _keyDefaultKeyInitialized = 'gemini_default_key_initialized';
 
-  // Default API key (gemini-3.8-flash) - pre-configured for first-run experience
+  // Default API key placeholder - actual key loaded from secure storage or environment
+  // The actual key should be configured via --dart-define=GEMINI_API_KEY at build time
+  // or entered by the user in the Settings screen
   static const _defaultGeminiApiKey = 'DEFAULT_API_KEY_PLACEHOLDER';
 
   final FlutterSecureStorage _storage = const FlutterSecureStorage();
