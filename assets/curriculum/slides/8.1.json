@@ -1,0 +1,57 @@
+{
+ "lessonId": "8.1",
+ "title": "Ideophones                                                           Robert Englebretson",
+ "slides": [
+  {
+   "id": "8.1_slide1",
+   "lessonId": "8.1",
+   "order": 0,
+   "type": "concept",
+   "title": "Ideophones                                                           Robert Englebretson",
+   "contentMarkdown": "8.1 Ideophones                                                           Robert Englebretson",
+   "grammarRef": "8.1",
+   "xpReward": 5
+  },
+  {
+   "id": "8.1_slide2",
+   "lessonId": "8.1",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "Onomatopoeia iconically represents sound in language. Our consultant observes that,\nin her experience, Gĩkũyũ speakers generally do not use words for animal vocalizations or\nother common sounds—at least not to the same extent that she has observed English speakers\ndoing so. In our two class sessions devoted to onomatopoeia, ideophones, and proverbs, we\nwere not able to elicit anything equivalent to ‘bow wow’ for a dog vocalization, no sounds for\n‘cluck’ or ‘quack’ for a chicken or duck vocalization, no sounds to represent rushing water,\nfalling rain, or crackling fire, etc. The one onomatopoeic form our consultant was able to offer\nus is [mɛ:] for the sound of a goat bleating. Yet, despite the paucity of onomatopoeic words,\nGĩkũyũ does appear to have numerous ideophones. Ideophones tend not to be onomatopoeic,\nbut rather are single words that represent characteristics like color, position, or manner of\nstate or motion. Childs (1994) points out that ideophones are typically not phonologically\ntransparent, do not have meaning on their own as a word, and are syntactically tightly\ncollocated with particular verbs. All of these are true of Gĩkũyũ ideophones. In our data,\nideophones always occur at the end of the clause, and our consultant prefers that when these\nclauses are written, they should end with an exclamation point.\n         In his overview of African ideophones, Childs writes: “Although they constitute a\nrobust word category in African languages, ideophones are relatively neglected and are rarely\nintegrated into linguistic descriptions” (Childs 1994: 178). To our knowledge, there are no\npublished sources that document or describe Gĩkũyũ ideophones. The current subsection seeks\nto remedy this by offering a list of ideophones our consultant was able to come up with during\nelicitation. This is no doubt only a partial listing, and the origins and use of Gĩkũyũ ideophones\nwould be a fruitful topic for future research. As a starting point, we offer a table of ideophones,\nthe verbs with which they collocate, and their general meaning, followed by several examples,\nthe first of which comes from our elicited procedural text on how to make mataha (a\ntraditional Gĩkũyũ food—see Appendix C).",
+   "grammarRef": "8.1",
+   "xpReward": 5
+  },
+  {
+   "id": "8.1_slide3",
+   "lessonId": "8.1",
+   "order": 2,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "172 Robert Englebretson\n\nTable 32: List of Gĩkũyũ ideophones",
+   "grammarRef": "8.1",
+   "xpReward": 5
+  },
+  {
+   "id": "8.1_slide4",
+   "lessonId": "8.1",
+   "order": 3,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "Ideophone       Verb Collocate                                                  Meaning\nka              kũma ‘to dry’                                                   (intensifier) bone dry\nki              gũkira ‘to be quiet’                                            (intensifier) very quiet\nku              gũkua ‘to die’                                                  (intensifier) stone dead\nmi              kũminja ‘to spit’                                               forcefully spit a liquid\nmi              kũmira ‘to blow’                                                blow the nose\nmu              kũgũa ‘to fall’                                                 fall flat\nmu              kũrumia ‘to hit hard’                                           hit hard\nnwee [ɲwɛ:] gũthiĩ ‘to slide’                                                   sliding manner of motion\nng’o [ŋɔ]       kũringa ‘to hit’                                                sound of hitting\nng’ũ [ŋo]       accompanied by gesture plucking a tooth with the finger ‘nothing’\npa              kũma ‘dry’                                              dry completely\npiũ / biũ       gũcamũka ‘to boil’                                      boil completely\ntobo [tɔβɔ]     gũtoboka ‘to submerge oneself’                                  fall completely in water\ntũrũ            gũtũrĩka ‘to burst’                                             sound of popping",
+   "grammarRef": "8.1",
+   "xpReward": 5
+  },
+  {
+   "id": "8.1_slide5",
+   "lessonId": "8.1",
+   "order": 4,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "Following are six examples, the first of which appears in the “Mataha” procedural text (see\nAppendix C), and the remaining five of which were elicited in class:\n\n(559) ũgacamũkia mbembe kinya igacamũka biũ\n    ũ- ka- camũk -i  -a N- bembe kinya i- ka- camũk -a biũ\n     2SG- SEQ- boil       -TRNS -FV NC10- corn     until   SC10- SEQ- boil   -FV ID\n     ‘(What you do is) you boil corn until it is completely boiled.’\n\n(560) Ndatobokire tobo!\n    N- a-    tobok -ir                  -e tobo!\n     1SG- RM.PST- submerge -COMPL -FV ID\n     ‘I fell completely in water (before yesterday)!’\n\n(561) Ndagũa thĩ mu!\n    n- a-    gũ -a thĩ mu!\n     1SG- RM.PST- fall -FV down ID\n     ‘I fell down flat (today)!’\n\n(562) Yakua ku!\n    ĩ- a-    ku -a ku!\n     SC9- RM.PST- die -FV ID\n     ‘It (the chicken) died stone dead (today)!’\n\nIdeophones 173\n\n(563) Kira ki!\n    kir   -a ki!\n   be.quiet -FV ID\n   ‘Shut up!’\n\n(564) Mira mi!\n    mir -a mi!\n   blow -fv ID\n   ‘Blow your nose!’",
+   "grammarRef": "8.1",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 5
+}

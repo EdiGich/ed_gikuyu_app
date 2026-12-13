@@ -1,0 +1,17 @@
+{
+ "lessonId": "3.4.7.6",
+ "title": "Sequential",
+ "slides": [
+  {
+   "id": "3.4.7.6_slide1",
+   "lessonId": "3.4.7.6",
+   "order": 0,
+   "type": "concept",
+   "title": "Sequential",
+   "contentMarkdown": "3.4.7.6 Sequential\n\n        The sequential aspect is seen throughout narratives such as the Pear Story. Labeled\n‘consecutive’ in Clements (1984: 312), this aspect has a meaning similar to ‘thus’ or ‘and then’.\nAs discussed in section 3.2.4, tense prefix kĩ- marks this tense/aspect combination also labeled\n‘narrative tense’ by our consultant; there is no aspect suffix. An example can be seen in (232):\n\n(232) akĩhaica ngathĩ\n    a- kĩ- haic -a ngathĩ\n   NC1- SEQ- mount -FV NC9.ladder\n   ‘And (then) he climbed up a ladder.’",
+   "grammarRef": "3.4.7.6",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

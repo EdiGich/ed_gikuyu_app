@@ -1,0 +1,17 @@
+{
+ "lessonId": "7.3.9",
+ "title": "Absolutive",
+ "slides": [
+  {
+   "id": "7.3.9_slide1",
+   "lessonId": "7.3.9",
+   "order": 0,
+   "type": "concept",
+   "title": "Absolutive",
+   "contentMarkdown": "7.3.9 Absolutive\n\n       According to Thompson et al., 2007, absolutive clauses can be identified by the\nfollowing characteristics: the clause is subordinate, meaning that it is not marked to show a\n\n\n\n\n\n170 Samantha Mauney\n\n\n\nrelationship to the main clause, and the interpretation is inferred from the pragmatic and\nlinguistic context. Absolutive clauses in Gĩkũyũ are constructed by not inflecting the verb in\nthe adverbial clause for tense, as examples (557)-(558) show. Thus, the resultant verbs are\nsubordinate. Neither anyona nor akũona can be used on their own to form a complete sentence.\n\n(557) Wangware anyona, nĩarehithire\n    Wangware a- N- on -a nĩ- a- ra-              ĩ-    hith -ir        -e\n   PROP        SC1- 1SG- see -FV FOC- SC1- NR.PST- REFL- hide -COMPL -FV\n   ‘Seeing me, Wangware hid himself (yesterday).’\n\n(558) Wangware akuona nĩarehithire\n    Wangware a- ku-    on -a nĩ- a- ra-               ĩ-    hith -ir        -e\n   PROP        SC1- 2SG.SUBJ- see -FV FOC- SC1- NR.PST- REFL- hide -COMPL -FV\n   ‘Having seen you, Wangware hid himself (yesterday).’",
+   "grammarRef": "7.3.9",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

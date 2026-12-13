@@ -1,0 +1,17 @@
+{
+ "lessonId": "3.2.7",
+ "title": "Reflexive",
+ "slides": [
+  {
+   "id": "3.2.7_slide1",
+   "lessonId": "3.2.7",
+   "order": 0,
+   "type": "concept",
+   "title": "Reflexive",
+   "contentMarkdown": "3.2.7 Reflexive\n\n        Gĩkũyũ has an affixal (i.e., morphological) reflexive, which can be seen by comparing\n(181) and (182). This reflexive prefix ĩ- is an invariant prefix: it does not index person, number,\nor noun class. Reflexive prefix ĩ- also shows a frequent pattern of coalescence: subject marker\na- and reflexive prefix ĩ- combining to become e-, as in example (182):\n\n(181) mũtimia nĩathambirie kana\n    nĩ- a- ∅-    thamb -ir    -i             -e ka- ana\n   FOC- SC1- CR.PST- wash    -COMPL -TRNS -FV NC12- child\n   ‘The woman washed the child (today).’\n\n(182) mũtimia nĩethambirie\n    nĩ- a- ∅-    ĩ-  thamb -ir               -i    -e\n   FOC- SC1- CR.PST- REFL- wash       -COMPL -TRNS -FV\n   ‘The woman washed herself (today).’\n\nBecause the woman is washing herself in (182), the reflexive prefix is required. Noun class 1\nsubject prefix a- coalesces with reflexive prefix ĩ-, becoming e- in form.",
+   "grammarRef": "3.2.7",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

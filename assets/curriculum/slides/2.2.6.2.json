@@ -1,0 +1,17 @@
+{
+ "lessonId": "2.2.6.2",
+ "title": "Location",
+ "slides": [
+  {
+   "id": "2.2.6.2_slide1",
+   "lessonId": "2.2.6.2",
+   "order": 0,
+   "type": "concept",
+   "title": "Location",
+   "contentMarkdown": "2.2.6.2 Location\n\n       The associative is also used with certain expressions of location. In expressions of\nlocation, the associative agrees with the noun class of the location word (which is also the head\nnoun), and not the noun class of the noun whose location is being described.\n\n(138) rungu rũa metha\n    rũ- ungu rũ- a    N- metha\n    NC11- under AC11- ASSOC NC9- table\n    ‘under the table’\n\n(139) gatagatĩ ka rũgiri\n    ga- tagatĩ ka- a     rũ- giri\n    NC12- middle AC12- ASSOC NC11- fence\n    ‘in the middle of the fence’\n\n\n\n\n\n                                                               Nouns and Noun Phrases 51\n\n\n\n(140) thutha wa gĩtĩ\n    Ø- thutha ũ- a            gĩ- tĩ\n      NC14.behind AC14- ASSOC NC7- chair\n   ‘behind the chair’\n\n(141) nyunjurĩ wa gĩtĩ\n    Ø- nyunjurĩ ũ- a          gĩ- tĩ\n      NC14.behind AC14- ASSOC NC7- chair\n   ‘behind the chair’\n\n(142) igũrũ rĩa metha\n    i- gũrũ rĩ- a     N- metha\n   NC5- above AC5- ASSOC NC9- table\n   ‘on top of the table’\n\n(143) mwena-inĩ wa metha\n    mũ- ena -inĩ ũ- a  N- metha\n   NC3- side -LOC AC3- ASSOC NC9- table\n   ‘next to the table’",
+   "grammarRef": "2.2.6.2",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

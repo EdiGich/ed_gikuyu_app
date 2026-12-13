@@ -1,0 +1,37 @@
+{
+ "lessonId": "3.2.2.2",
+ "title": "Noun Class",
+ "slides": [
+  {
+   "id": "3.2.2.2_slide1",
+   "lessonId": "3.2.2.2",
+   "order": 0,
+   "type": "concept",
+   "title": "Noun Class",
+   "contentMarkdown": "3.2.2.2 Noun Class\n\nAs discussed in 2.1.1, there are at least 17 noun classes in Gĩkũyũ. The respective subject\nconcord prefixes (‘SC’) are shown in Table 20:\n\nTable 20: Noun class subject concord (SC) prefixes\n\n#     1       2      3      4      5     6      7     8      9       10    11    12         13     14   15     16    17\nNC    mũ-     a-     mũ-    mĩ-    i-    ma-    kĩ-   i- /   N-      N-    rũ-   ka-        tũ-    ũ-   kũ-/   ha-   kũ-\n                                                      ci-                                               ku-\nSC    a-      ma-    ũ-     ĩ-     rĩ-   ma-    kĩ-   i- /   ĩ-      ci-   rũ-   ka-        tũ-    ũ-   kũ-    ha-   kũ-\n                                                      ci-\n\nAs already discussed in 2.2, Gĩkũyũ demonstrates noun-class concord across many word\nclasses, as seen in (154) below:\n\n(154) tũhĩĩ tũu tũngĩ twĩri twatigĩtwo\n    tũ- hĩĩ tũ- u        tũ- ngĩ tũ- ĩri tũ- a-                            tig        -ĩt         -wo\n     NC13- boy AC13- ANA.DEM AC13- other AC13- two SC13- RM.PST- abandon -PERF -PV\n     ‘Those other two boys that had been left behind (before yesterday)’",
+   "grammarRef": "3.2.2.2",
+   "xpReward": 5
+  },
+  {
+   "id": "3.2.2.2_slide2",
+   "lessonId": "3.2.2.2",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "This chapter focuses on only the concord markers that appear on verbs; this section looks\nspecifically at noun-class subject markers. In example (154), noun class marker tũ- appears first\non the noun (‘boy’) and then four more times as a concord prefix. The verb twatigĩtwo begins\nwith subject concord prefix tũ-.\n        NC1 includes nouns for human names and professions. Example (155) shows the\ncorresponding subject concord prefix a- on the verb:\n\n(155) arĩmaga matunda ma pears\n    a- rĩm   -ag -a ma- tunda ma- a                          pears\n     SC1- cultivate -HAB -FV NC6- fruit        AC6- ASSOC NC9.pears\n     ‘He grew pears (before yesterday).’\n\nFollowing is an elicited example to illustrate noun-class 2 (plural human) subject concord with\nthe prefix ma-:\n\n(156) arimũ nĩmagũthoma mbuku\n    a- arimũ nĩ- ma- kũ-  thom -a N-                         buku\n     NC2- teacher FOC- SC2- CR.FUT- read         -FV NC10- book\n     ‘The teachers will read the books (today).’\n\nVerbs 57",
+   "grammarRef": "3.2.2.2",
+   "xpReward": 5
+  },
+  {
+   "id": "3.2.2.2_slide3",
+   "lessonId": "3.2.2.2",
+   "order": 2,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "Subject markers for noun classes 3, 4, 5, 9, and 10 are less common in my data, and not at all\nfound in the elicited Gĩkũyũ Pear Story, perhaps because these classes refer to inanimates\nrather than humans. Still, they can be found in sentence elicitation, as in the following:\n\n(157) mbembe nĩciakũrire\n    N- bembe nĩ- ci- a-            kũr -ir     -e\n   NC10- corn    FOC- SC10- RM.PST- grow -COMPL -FV\n   ‘The corn grew (before yesterday).’",
+   "grammarRef": "3.2.2.2",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 3
+}

@@ -1,0 +1,37 @@
+{
+ "lessonId": "3.4.3",
+ "title": "Middle Voice",
+ "slides": [
+  {
+   "id": "3.4.3_slide1",
+   "lessonId": "3.4.3",
+   "order": 0,
+   "type": "concept",
+   "title": "Middle Voice",
+   "contentMarkdown": "3.4.3 Middle Voice\n\nPayne (1997: 216) defines a middle construction as “one that expresses a semantically\ntransitive situation in terms of a process undergone by the [semantic] patient, rather than an\naction carried out by an agent”. Therefore such constructions are “neither passive nor active”.\nThe term ‘middle’ in this sense means ‘somewhere between passive and active’.\n        Compare the following:\n\n(204) gĩtĩ nĩkĩraunwo\n    gĩ- tĩ nĩ- kĩ- ra-           un    -wo\n   NC7- chair FOC- SC7- CR.PRES- break -PV\n   ‘The chair is being broken.’\n\n(205) gĩtĩ nĩkĩraunĩka\n    gĩ- ti nĩ- kĩ- ra-           un    -ĩk -a\n   NC7- chair FOC- SC7- CR.PRES- break -MID -FV\n   ‘The chair is breaking.’",
+   "grammarRef": "3.4.3",
+   "xpReward": 5
+  },
+  {
+   "id": "3.4.3_slide2",
+   "lessonId": "3.4.3",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "In (204), the chair (the subject and semantic patient) is undergoing a process carried out by an\nagent—in this case an unmentioned agent. Someone or something is (agentively) breaking the\nchair. (205), on the other hand, does not describe an action carried out by an agent. The chair\n(again the subject and semantic patient) is, by itself, undergoing a process. The -ĩk morpheme\nin (205) is referred to as “stative potential” in Mugane (1997); our consultant independently\ndefined -ĩka as ‘state’. However, ‘middle’ is a better term for this morpheme, as the meaning\nmatches the definition of the middle voice. Another example (compare (71) and (72)):\n\n(206) nĩnjitire iria\n    nĩ- N-       it -ir        -e i-    ria\n   FOC- 1SG.SUBJ- spill -COMPL -FV NC5- milk\n   ‘I spilled the milk (today).’\n\n(207) iria nĩrĩitĩkire\n    i- ria nĩ- rĩ- it      -ĩk -ir      -e\n   NC5- milk FOC- SC5- spill -MID -COMPL -FV\n   ‘The milk spilled (today).’\n\nAccording to Payne (1997), “Instead of starting with a non-causative verb and adding a\nmorpheme to make it causative, a middle construction starts with a causative verb and results\n\nVerbs 71",
+   "grammarRef": "3.4.3",
+   "xpReward": 5
+  },
+  {
+   "id": "3.4.3_slide3",
+   "lessonId": "3.4.3",
+   "order": 2,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "in a non-causative verb.” It follows that ‘break’ and ‘spill’ are lexical-causative verbs in Gĩkũyũ;\ntheir meanings imply causation. (Causatives are discussed further in section 3.4.5.)",
+   "grammarRef": "3.4.3",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 3
+}

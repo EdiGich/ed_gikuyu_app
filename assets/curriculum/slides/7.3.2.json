@@ -1,0 +1,17 @@
+{
+ "lessonId": "7.3.2",
+ "title": "Location",
+ "slides": [
+  {
+   "id": "7.3.2_slide1",
+   "lessonId": "7.3.2",
+   "order": 0,
+   "type": "concept",
+   "title": "Location",
+   "contentMarkdown": "7.3.2 Location\n\n       Location adverbials are actually locative relative clauses (see section 7.1.5).\n\n(529) ndĩ wa hau ũrĩ\n    N- rĩ w- a       hau           ũ- rĩ\n   1SG- COP AC1- ASSOC ANA.DEM16 2SG- COP\n   ‘I belong where you are.’ (Lit. ‘I am of the place that you are.’)\n\n(530) Wangware na Wambũgũ maracemanirie harĩa mũgũmo ũkũraga\n    Wangware na Wambũgũ ma- ra-  cem -an -ir      -i   -e ha- rĩa\n   PROP        and PROP        SC2- NR.PST- meet -RECIP -COMPL -TRNS -FV RC16- REL\n   mũgũmo      ũ- kũr -ag -a\n   NC3.mũgũmo SC3- grow -HAB -FV\n   ‘Wangware and Wambũgũ met (yesterday) where the Mũgũmo tree grows.’ (Lit. ‘…the place\n   that the Mũgũmo tree grows.’)\n\n(531) Wangware na Wambũgũ maracemanirie handũ hothe mũgũmo ũkũraga\n    Wangware na Wambũgũ ma- ra-  cem -an -ir      -i   -e ha- ndũ ha- othe\n   PROP        and PROP        SC2- NR.PST- meet -RECIP -COMPL -TRNS -FV NC16- place AC16- all\n   mũgũmo      ũ- kũr -ag -a\n   NC3.mũgũmo SC3- grow -HAB -FV\n   ‘Wangware and Wambũgũ met (yesterday) wherever the Mũgũmo tree grows.’ (Lit. ‘…met\n   at all the places that the Mũgũmo tree grows.’)\n\n\n\n\n\n164 Samantha Mauney",
+   "grammarRef": "7.3.2",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

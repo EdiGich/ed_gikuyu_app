@@ -1,0 +1,17 @@
+{
+ "lessonId": "7.3.6",
+ "title": "Conditionals",
+ "slides": [
+  {
+   "id": "7.3.6_slide1",
+   "lessonId": "7.3.6",
+   "order": 0,
+   "type": "concept",
+   "title": "Conditionals",
+   "contentMarkdown": "7.3.6 Conditionals\n\n        Conditional statements in Gĩkũyũ are composed of two clauses, one of which takes the\nsubjunctive and another that does not. The conditional prefix ngĩ- is marked on the verb that\nrefers semantically to the condition. The main clause takes the subjunctive exactly like in the\nconcessive constructions discussed in the previous section.\n\n(550) ũngĩenda, noũkene\n    ũ-     ngĩ- end -a no- ũ-                 ken -e\n   2SG.SUBJ- COND- love -FV FOC- 2SG.SUBJ- happy -SJV\n   ‘If you love, you will be happy.’\n\n(551) ndingĩrĩ na thimũ nongũhũrĩre\n    N-    ngĩ- rĩ na thimũ no- N-                       kũ-   hũr -ĩr -e\n   1SG.SUBJ- COND- COP with NC9.phone FOC- 1SG.SUBJ- 2SG.OBJ- call -APP -SJV\n   ‘If I had a phone, I would call you.’",
+   "grammarRef": "7.3.6",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

@@ -1,0 +1,27 @@
+{
+ "lessonId": "3.4.9",
+ "title": "Passive",
+ "slides": [
+  {
+   "id": "3.4.9_slide1",
+   "lessonId": "3.4.9",
+   "order": 0,
+   "type": "concept",
+   "title": "Passive",
+   "contentMarkdown": "3.4.9 Passive\n\nThe passive operation in transitive verb constructions serves to place “the [semantic]\npatient in the subject role and the [semantic] agent in an oblique” (Payne, 1997: 169). In Gĩkũyũ\nthe passive suffix is a verb-final -o or -wo. This variation is conditioned by the preceding sound\n(usually the preceding morpheme). For example, when preceded by transitivizer -i, the passive\ntakes the form -o; when immediately preceded by a consonant-final morpheme such as\n(completive) -ir, however, the passive takes the form -wo.\n       Example (102) below shows the semantic patient (‘the porridge’) as the passive subject.\nHere, the passive marker takes the form -o due to the presence of transitivizer suffix -i:\n\n(236) ũcũrũ nĩũhondoririo\n    ũ- cũrũ nĩ- ũ- hondor -ir                   -i    -o\n   NC14- porridge FOC- SC14- gulp    -COMPL -TRNS -PV\n   ‘The porridge was gulped (today).'\n\nThe semantic agent (AKA the active subject) can be either omitted altogether, as in (236), or\nput in an oblique, as in (237):",
+   "grammarRef": "3.4.9",
+   "xpReward": 5
+  },
+  {
+   "id": "3.4.9_slide2",
+   "lessonId": "3.4.9",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(237) ũcũrũ nĩũhondoririo nĩ kana hondoro hondoro\n    ũ- cũrũ nĩ- ũ- hondor -ir         -i    -o nĩ ka- ana hondoro hondoro\n   NC14- porridge FOC- SC14- gulp      -COMPL -TRNS -PV by NC12- child gulp.ID   gulp.ID\n   ‘The porridge was gulped by the child (gulp gulp) (today).’\n\n80 Jonas Wittke\n\nIn addition, other semantic roles can also be passive subject, by means of the applicative. In\n(238) below, ‘they’ represents the semantic recipient (c.f. ‘We threw the ball to them’).\n\n(238) nĩmaikĩirio mũbira nĩ ithuĩ\n    nĩ- ma- ∅-    ik   -ĩ -ir            -i        -o mũ- bira nĩ ithuĩ\n   FOC- SC2- CR.PST- throw -APP -COMPL -TRNS -PV NC3- ball by 1PL.PRON\n   ‘They were thrown a ball by us (today).’",
+   "grammarRef": "3.4.9",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 2
+}

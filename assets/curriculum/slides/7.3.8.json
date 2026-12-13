@@ -1,0 +1,17 @@
+{
+ "lessonId": "7.3.8",
+ "title": "Additive",
+ "slides": [
+  {
+   "id": "7.3.8_slide1",
+   "lessonId": "7.3.8",
+   "order": 0,
+   "type": "concept",
+   "title": "Additive",
+   "contentMarkdown": "7.3.8 Additive\n\n        Additive clauses are used to discuss “one state of affairs in addition to another”\n(Thompson et al., 2007). In Gĩkũyũ, the verb tiga ‘leave alone’ is used in the imperative to form\nthis construction, and is translated as ‘besides.’ Hamwe ‘together’ is also used to convey a\nsimilar meaning, which can be seen in example (556).\n        Example (555) shows tiga in the imperative taking Wambũi as its argument.\n\n(555) Tiga Wambũi, Wambũgũ o nake nĩ mũrutwo mwega\n    tig     -a Wambũi, Wambũgũ o nake nĩ mũ- rutwo mũ- ega\n   leave.alone -FV PROP      PROP        also NC1.POS FOC NC1- student AC1- good\n   ‘Besides Wambũi, Wambũgũ is also a good student.’\n\nThe following sentence shows hamwe ‘together’ being used in a phrase that functions\nadditively:\n\n(556) ohamwe na Wambũi, Wambũgũ nĩ marutwo mwega\n    o- ha- mwe na Wambũi Wambũgũ nĩ mũ- rutwo mũ- ega\n   also- NC16- one   and PROP     PROP        FOC NC1- student AC1- good\n   ‘In addition to Wambũi, Wambũgũ is a good student.’",
+   "grammarRef": "7.3.8",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

@@ -1,0 +1,27 @@
+{
+ "lessonId": "3.4.5",
+ "title": "Causative",
+ "slides": [
+  {
+   "id": "3.4.5_slide1",
+   "lessonId": "3.4.5",
+   "order": 0,
+   "type": "concept",
+   "title": "Causative",
+   "contentMarkdown": "3.4.5 Causative\n\nWe have already seen lexical causatives (e.g., ‘break’, ‘spill’), which do not require any\nsort of morphological causative. Gĩkũyũ also has a morphological causative, which is discussed\nhere, as well as analytic causatives, illustrated in section 7.2.2. Payne (1997: 176) defines\n‘causative’ as “a linguistic expression that contains in semantic/logical structure a predicate of\ncause, one argument of which is a predicate expressing an event”. Further, “causatives can be\ndivided into three types: lexical, morphological, and periphrastic/analytic. A morphological\ncausative is one kind of ‘valence increasing’ operation”. Nearly every token in our data\ncontaining morphological causative -ith also contains the transitivizer -i (see section 3.4.8), as\nin (214) and (215), below. We were only able to elicit one token of a verb with the causative\nmarker and no transitivizer, as seen below in (216):\n\n(214) gaikithirio\n    ka- ik   -ith -ir         -i     -o\n   NC12- throw -CAUS -COMPL -TRNS -PV\n   ‘(The child) was made to throw (before yesterday).’",
+   "grammarRef": "3.4.5",
+   "xpReward": 5
+  },
+  {
+   "id": "3.4.5_slide2",
+   "lessonId": "3.4.5",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(215) gakĩgũithia mũithikiri\n    ka- kĩ- gũ -ith -i    -a mũ- ithikiri\n   SC12- SEQ- fall -CAUS -TRNS -FV NC3- bicycle\n   ‘He dropped the bicycle (before yesterday).’ (Lit. ‘He caused the bicycle to fall. / He made\n   the bicycle fall.’)\n\n(216) nĩaramũthaithire\n    nĩ- a- ra-   mũ- tha -ith -ir             -e\n   FOC- SC1- NR.PST- OC1- pity -CAUS -COMPL -FV\n   ‘He caused her to feel pity (yesterday).’\n\nIt could be, however, that thaitha ‘cause to feel pity’ has become lexicalized. If so, -ith might not\nbe functioning as a morphological causative in this context.\n\n74 Jonas Wittke",
+   "grammarRef": "3.4.5",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 2
+}

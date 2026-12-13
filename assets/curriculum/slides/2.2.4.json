@@ -1,0 +1,17 @@
+{
+ "lessonId": "2.2.4",
+ "title": "Numerals",
+ "slides": [
+  {
+   "id": "2.2.4_slide1",
+   "lessonId": "2.2.4",
+   "order": 0,
+   "type": "concept",
+   "title": "Numerals",
+   "contentMarkdown": "2.2.4 Numerals\n\n       Numbers 1, 2, 3, 4, 5, 6, and 8 consist of a stem prefixed with the agreement class prefix\nof the head noun. Other numbers do not inflect for class. Ordinal numerals are formed using\nthe associative construction followed by a numeral marked with the agreement class prefix for\nnoun class 12, if it does not already have a noun class marker. These are discussed in the\nfollowing sections.\n       Numbers 7 and 9 do not inflect for class because of historical reasons that result in their\nalready having a class marker.\n       Number 7, mũgwanja, means ‘person who falls outside the door’, and can be parsed as\nfollows :\n       1\n\n\n\n(113) mũgwanja\n    mũ- gũa -nja\n       NC1- fall -outside\n       ‘person who falls outside the door’\n\nNumber 9, kenda, means ‘child inside stomach’ and corresponds with nine months of\npregnancy. This word can be parsed as follows:\n\n(114) kenda\n    ka- ĩ- nda\n       NC12- in- stomach\n       ‘child inside stomach (pres.)’\n\n\n\n1\n    This could also simply be analyzed as a class 3 noun with the expected mũ- prefix for that class.\n\n\n\n\n\n44 Jessica Li",
+   "grammarRef": "2.2.4",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

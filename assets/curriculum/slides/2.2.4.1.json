@@ -1,0 +1,67 @@
+{
+ "lessonId": "2.2.4.1",
+ "title": "Cardinal Numerals",
+ "slides": [
+  {
+   "id": "2.2.4.1_slide1",
+   "lessonId": "2.2.4.1",
+   "order": 0,
+   "type": "concept",
+   "title": "Cardinal Numerals",
+   "contentMarkdown": "2.2.4.1 Cardinal Numerals\n\nGĩkũyũ numerals have a base-ten system. Numerals 1, 2, 3, 4, 5, 6, and 8 are bound stems\nthat are prefixed with the appropriate agreement class prefix, while all others are uninflected\nnouns. Numeral stems are summarized in the following table.\n\nTable 13: Numeral stems\n\nNUM.           STEM        NUM.    STEM\n                              1              mwe         9       kenda\n                              2              ĩrĩ         10      ikũmi\n                              3              tatũ        10s     mĩrongo\n                              4              na          100     igana\n                              5              tano        100s    magana\n                              6              tandatũ     1000    ngiri\n                              7              mũgwanja    1000s   ngiri\n                              8              nana",
+   "grammarRef": "2.2.4.1",
+   "xpReward": 5
+  },
+  {
+   "id": "2.2.4.1_slide2",
+   "lessonId": "2.2.4.1",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "Note that the word for ‘10s’, even being plural, is not the plural of the word for ‘10’. This may\nhave arisen historically. The singular form mũrongo can be roughly translated as ‘set of ten’, so\nmĩrongo would mean ‘sets of ten’.\n        Other than ‘10’ and ‘10s’, the words for ‘100’ and ‘100s’, and ‘1000’ and ‘1000s’\ncorrespond to the singular and plural. ‘100’ and ‘100s’ belong to Noun Classes 5/6. ‘1000’ and\n‘1000s’ belong to Noun Classes 9/10.\n        Following is a table showing the forms of ‘one’ for each singular noun class. All of the\nforms follow the addition of the agreement class prefix to mwe without exception.\n\nTable 14: Mwe ‘one’ with singular noun classes",
+   "grammarRef": "2.2.4.1",
+   "xpReward": 5
+  },
+  {
+   "id": "2.2.4.1_slide3",
+   "lessonId": "2.2.4.1",
+   "order": 2,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "CLASS   ONE\n                                                 1       ũmwe\n                                                 3       ũmwe\n                                                 5       rĩmwe\n                                                 7       kĩmwe\n                                                 9       ĩmwe\n                                                 11      rũmwe\n                                                 12      kamwe\n                                                 14      ũmwe\n                                                 15      kũmwe\n                                                 16      hamwe\n                                                 17      kũmwe\n\nNouns and Noun Phrases 45\n\nFollowing is a table showing the forms of ‘two’, ‘three’, ‘four’, ‘five’, ‘six’, and ‘eight’ for each\nplural noun class. Noun Classes 8 and 10 are exceptions, as simply adding the agreement class\nprefix for these two classes will not result in the correct forms. Interestingly, when speakers\nare asked to count from one to ten, the forms of the numerals for Classes 8 and 10 seem to be\nthe preferred form.\n\nTable 15: ‘Two’, ‘six’, and ‘eight’ with plural noun classes",
+   "grammarRef": "2.2.4.1",
+   "xpReward": 5
+  },
+  {
+   "id": "2.2.4.1_slide4",
+   "lessonId": "2.2.4.1",
+   "order": 3,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "CLASS           TWO               THREE            FOUR   FIVE     SIX         EIGHT\n       2               erĩ               atatũ            ana    atano    atandatũ    anana\n       4               ĩrĩ               ĩtatũ            ĩna    ĩtano    ĩtandatũ    ĩnana\n       6               merĩ              matatũ           mana   matano   matandatũ   manana\n       8               igĩrĩ             ithatũ           inya   ithano   ithathatũ   inyanya\n       10              igĩrĩ             ithatũ           inya   ithano   ithathatũ   inyanya\n       13              tũĩrĩ             tũtatũ           tũna   tũtano   tũtandatũ   tũnana\n       16              herĩ              hatatũ           hana   hatano   hatandatũ   hanana\n       17              kũĩrĩ             gũtatũ           kũna   gũtano   gũtandatũ   kũnana\n\nTo indicate multiple ‘10s,’ ‘100s’, and ‘1000s’, a numeral between 1 and 9 is used to modify it.\nThis numeral takes the agreement class prefix for the appropriate class: Class 4 for ‘10s’, Class 6\nfor ‘100s’ and Class 10 for ‘1000s’. This can be seen in the following examples:\n\n(115) mĩrongo ĩrĩ\n    mĩ- rongo ĩ- ĩrĩ\n     NC4- set.of.ten AC4- two\n     ‘twenty’",
+   "grammarRef": "2.2.4.1",
+   "xpReward": 5
+  },
+  {
+   "id": "2.2.4.1_slide5",
+   "lessonId": "2.2.4.1",
+   "order": 4,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(116) magana matano\n    ma- gana ma- tano\n     NC6- hundred AC6- five\n     ‘five hundred’\n\n(117) ngiri inya\n    N- giri     inya\n     NC10- thousand four10\n     ‘four thousand’\n\nWhen numerals are used to count specific objects, if they are inflected numerals, they will\ninflect to take the agreement class prefix of the particular object being counted. If they are\nuninflected numerals, they are nouns that already belong to a noun class, and do not inflect to\n\n46 Jessica Li\n\ntake the agreement class prefix of the object they are counting. This is shown in the following\nexamples:\n\n(118) mwana ũmwe\n    mũ- ana ũ- mwe\n    NC1- child AC1- one\n    ‘one child’\n\n(119) matũ matatũ\n    ma- tũ ma- tatũ\n    NC6- ear AC6- three\n    ‘three ears’\n\n(120) mĩaka igana\n    mĩ- aka i- gana\n    NC4- year NC5- hundred\n    ‘a hundred years’\n\nNumerals 11-19 are formed with the construction ‘ten and X’. Agreement on the final numeral,\nif it inflects, agrees with the noun being counted. However, if the final numeral is ‘one’, it\nagrees with the singular class of the noun being counted, because the numeral ‘one’ is singular,\neven if the noun being counted is plural. This can be seen in the following examples:",
+   "grammarRef": "2.2.4.1",
+   "xpReward": 5
+  },
+  {
+   "id": "2.2.4.1_slide6",
+   "lessonId": "2.2.4.1",
+   "order": 5,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(121) arĩ ikũmi na erĩ\n    a- arĩ     i- kũmi na a- ĩrĩ\n    NC2- daughter NC3- ten   and AC2- two\n    ‘twelve daughters’\n\n(122) irĩma ikũmi na kĩmwe\n    i- rĩma    i- kũmi na kĩ- mwe\n    NC8- mountain NC3- ten    and NC7- one\n    ‘eleven mountains’\n\nNumbers above 19 are formed in a similar fashion. Following are some examples:\n\n(123) tũgui igana rĩa mĩrongo ĩrĩ\n    tũ- gui i- gana rĩ- a         mĩ- rongo ĩ-            ĩrĩ\n    NC13- dog NC5- hundred AC5- ASSOC NC4- set.of.ten AC4- two\n    ‘a hundred twenty puppies’\n\nNouns and Noun Phrases 47\n\n(124) tũgui igana na mĩrongo ĩrĩ\n    tũ- gui i- gana na mĩ- rongo ĩ-                    ĩrĩ\n    NC13- dog NC5- hundred and NC4- set.of.ten AC4- two\n    ‘a hundred twenty puppies’\n\n(125) matũ mĩrongo ĩtatũ na matandatũ\n    ma- tũ mĩ- rongo ĩ- tatũ na ma- tandatũ\n    NC6- ear NC4- set.of.ten NC4- three and AC6- six\n    ‘thirty-six ears’",
+   "grammarRef": "2.2.4.1",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 6
+}

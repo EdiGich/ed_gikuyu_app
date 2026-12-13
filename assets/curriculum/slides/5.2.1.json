@@ -1,0 +1,127 @@
+{
+ "lessonId": "5.2.1",
+ "title": "Ditransitive Clauses",
+ "slides": [
+  {
+   "id": "5.2.1_slide1",
+   "lessonId": "5.2.1",
+   "order": 0,
+   "type": "concept",
+   "title": "Ditransitive Clauses",
+   "contentMarkdown": "5.2.1 Ditransitive Clauses\n\nDitransitive clauses in Gĩkũyũ have two objects. Example (333) below shows a simple\ntransitive clause and (334) illustrates the addition of an argument to form a ditransitive.\n\n(333) mũtimia nĩararugire irio.\n    mũ- timia nĩ- a- ra-     rug -ir         -e i-    rio\n   NC1- woman FOC- SC1- NR.PST- cook -COMPL -FV NC8- food\n   ‘The woman cooked food (yesterday).’\n\n(334) mũtimia nĩararugĩire irio kana.\n    mũ- timia nĩ- a- ra-     rug -ĩ -ir           -e i-     rio ka- ana\n   NC1- woman FOC- SC1- NR.PST- cook -APP -COMPL -FV NC8- food NC12- child\n   ‘The woman cooked food on the child’s behalf (yesterday).’\n\nObjects can be expressed as full-NP object arguments that occur post-verbally as in (334),\nwhere the primary object irio ‘food’ immediately follows the verb ruga ‘cook’ and the\nsecondary object kana ‘child’ follows the primary object.\n        As mentioned above, Gĩkũyũ is a symmetric object language in which two post-verbal\nnoun phrases can both display the properties of a primary object. With respect to word order,\nboth the primary and secondary object can appear in immediate post-verbal position as shown\nin (335).",
+   "grammarRef": "5.2.1",
+   "xpReward": 5
+  },
+  {
+   "id": "5.2.1_slide2",
+   "lessonId": "5.2.1",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(335) mũtimia nĩararugĩire kana irio.\n    mũ- timia nĩ- a- ra-     rug -ĩ -ir            -e ka- ana i-      rio\n   NC1- woman FOC- NC1- NR.PST- cook -APP -COMPL -FV NC12- child NC8- food\n       ‘The woman cooked food on the child’s behalf (yesterday).’\n\n(336) mũtimia nĩararugĩire irio kana.\n    mũ- timia nĩ- a- ra-      rug -ĩ -ir           -e i-    rio ka- ana\n   NC1- woman FOC- NC1- NR.PST- cook -APP -COMPL -FV NC8- food NC12- child\n   ‘The woman cooked food on the child’s behalf (yesterday).’\n\nBoth (335) and (336) are grammatical, supporting the classification of Gĩkũyũ as a symmetric\nobject language. In such instances, speakers must rely on the level of animacy of the objects\nand the specific context of the utterance to determine which object is primary or secondary. In\nditransitive sentences, the primary object is generally the patient theme of the verb and the\nsecondary object generally expresses another semantic role, e.g., benefactive or recipient, of\nthe verb. For example, in the specific context of the utterance in (335)-(336), the patient theme\n\nGrammatical Relations and Argument Structure 105",
+   "grammarRef": "5.2.1",
+   "xpReward": 5
+  },
+  {
+   "id": "5.2.1_slide3",
+   "lessonId": "5.2.1",
+   "order": 2,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "of the verb ruga ‘cook’ is irio ‘food’ and the semantic role of kana ‘child’ is benefactive.\nTherefore, irio ‘food’ is understood as the primary object and kana ‘child’ is understood as the\nsecondary object regardless of the ordering of the primary and secondary object within the\nditransitive clause.\n       An additional property of objects is their ability to be promoted to subjects in passive\nconstructions. As exemplified in (337)-(339), both objects can undergo passivization.\n\n(337) mũtimia nĩaraitĩrĩirie kana maĩ.\n    mũ- timia nĩ- a- ra-      it -ĩr        -ĩ   -ir     -i     -e ka- ana ma- aĩ\n   NC1- woman FOC- SC1- NR.PST- pour -CONT -APP -COMPL -TRNS -FV NC12- child NC6- water.\n   ‘The woman sprayed the child with water (yesterday).’\n\n(338) kana nĩkaraitĩrĩirio maĩ nĩ mũtimia.\n    ka- ana nĩ- ka- ra-      it -ĩr -ĩ -ir              -i    -o ma- aĩ\n   NC12- child FOC- SC12- NR.PST- pour -CONT -APP -COMPL -TRNS -PV NC6- water\n   nĩ mũ- timia\n   by NC1- woman\n   ‘The child was sprayed with water by the woman (yesterday).’",
+   "grammarRef": "5.2.1",
+   "xpReward": 5
+  },
+  {
+   "id": "5.2.1_slide4",
+   "lessonId": "5.2.1",
+   "order": 3,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(339) maĩ nĩmaraitĩrĩirio kana nĩ mũtimia.\n    ma- aĩ nĩ- ma- ra-       it -ĩr -ĩ -ir              -i     -o ka- ana\n   NC6- water FOC- SC6- NR.PST- pour -CONT -APP -COMPL -TRNS -PV NC12- child\n   nĩ mũ- timia\n   by NC1- woman\n   ‘The water was sprayed on the child by the woman (yesterday).’",
+   "grammarRef": "5.2.1",
+   "xpReward": 5
+  },
+  {
+   "id": "5.2.1_slide5",
+   "lessonId": "5.2.1",
+   "order": 4,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "The ability of both objects to undergo passivization provides additional evidence in support of\nclassification of Gĩkũyũ as a symmetric object language.\n        In ditransitive sentences that do not contain full-NP objects, i.e. where one or both of\nthe full-NP object arguments are ellipted, either the primary or secondary object can be\nmarked on the verb using a concord prefix that must agree in class with the unexpressed\nobject. This is shown in (340), where the secondary object ‘me’ is indexed in the object-\nmarking slot of the verb template with the first person singular object prefix n-. In this\nexample, the primary object ndumĩrĩri ‘message’ occurs as a full-NP argument immediately\nfollowing the verb tũma ‘send’. In (341), the secondary object ‘them’ is indexed on the verb ĩra\n‘promise’ with the Class 2 object prefix ma-. This example also shows that the primary object\n‘her’ can occur as the pronoun we.\n\n106 Lisa Jeon & Samantha Mauney\n\n(340) nĩũrandũmĩra ndũmĩrĩri.\n    nĩ- ũ- ra-   N-    tũm -ĩr -a n- tũmĩrĩri\n   FOC- 2SG- CR.PRES- 1SG.O- send -APP -FV NC9- message\n   ‘You are sending me a message.’",
+   "grammarRef": "5.2.1",
+   "xpReward": 5
+  },
+  {
+   "id": "5.2.1_slide6",
+   "lessonId": "5.2.1",
+   "order": 5,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(341) nĩndĩramerĩra we\n    nĩ- N- ra-    ma- ĩr           -ĩr -a we\n   FOC- 1SG- CR.PRES- OC2- promise -APP -FV NC1.PRO\n   ‘I am promising her to them.’\n\nAs discussed earlier in this section, secondary objects of ditransitive verbs can have semantic\nroles such as recipient and benefactive. Secondary objects with different types of semantic\nroles for ditransitive verbs can be expressed as a full-NP object argument immediately\nfollowing the verb. For instance, (342) shows a simple transitive clause and (343) illustrates the\naddition of a secondary object that has the semantic role of recipient, kahĩĩ ‘little boy’,\nexpressed as a full-NP object argument before the primary object thimũ ‘phone’ of the verb\ngũria ‘buy’.\n\n(342) nĩndĩragũrire thimũ.\n    nĩ- N- ra-    gũr -ir         -e thimũ\n   FOC- 1SG- NR.PST- buy -COMPL -FV NC9.phone\n   ‘I bought a phone (yesterday).’\n\n(343) nĩndĩragũrĩire kahĩĩ thimũ.\n    nĩ- N- ra-    gũr -ĩ -ir      -e ka- hĩĩ thimũ.\n   FOC- 1SG- NR.PST- buy -APP -COMPL -FV NC12- boy NC9.phone\n   ‘I bought the little boy a phone (yesterday).’",
+   "grammarRef": "5.2.1",
+   "xpReward": 5
+  },
+  {
+   "id": "5.2.1_slide7",
+   "lessonId": "5.2.1",
+   "order": 6,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "In ditransitive clauses, the presence of a third argument (the applied object) may be marked on\nthe verb after the stem by the applicative suffix -ĩ / -ĩr (see section 3.4.6). This was already\nobserved immediately above in (342)-(343), where the additional recipient argument co-occurs\nwith the addition of the -i applicative suffix, marking the secondary object as recipient. It is\nfurther exemplified in (344)-(345), where (344) shows a simple transitive clause and (345) again\nillustrates the addition of a recipient through the marking of the applicative suffix -ĩr on the\nverb.\n\nGrammatical Relations and Argument Structure 107\n\n(344) nĩndĩratũma ndũmĩrĩri.\n    nĩ- N- ra-     tũm -a n- tũmĩrĩri\n   FOC- 1SG- CR.PROG- send -FV NC9- message\n   ‘I am sending a message.’\n\n(345) nĩndĩragũtũmĩra ndũmĩrĩri.\n    nĩ- N- ra-    kũ- tũm -ĩr -a n- tũmĩrĩri\n   FOC- 1SG- CR.PROG- O2SG- send -APP -FV NC9- message\n   ‘I am sending you a message.’",
+   "grammarRef": "5.2.1",
+   "xpReward": 5
+  },
+  {
+   "id": "5.2.1_slide8",
+   "lessonId": "5.2.1",
+   "order": 7,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "In (345), the applicative suffix -ĩr is marked on the verb tũma ‘send’ to denote that the recipient\n‘you’ indexed on the verb by the second person singular object prefix kũ-, is in fact an object.\nThe primary object ndumĩrĩri ‘message’ occurs immediately following the verb.\n        The applicative is obligatory when the secondary object has the semantic role of\nbenefactive. This is illustrated in (346). In this example, the applicative suffix -ĩr is marked on\nthe verb ruga ‘cook’ to explicitly indicate that the secondary object kana ‘child’ expresses the\nsemantic role of benefactive rather than recipient. The secondary object then occurs following\nthe primary object irio ‘food’, which immediately follows the verb.\n\n(346) mũtimia nĩararugĩire irio kana.\n    mũ- timia nĩ- a- ra-     rug -ĩ -ir                  -e i-    rio ka- ana\n   NC1- woman FOC- SC1- NR.PST- cook -APP -COMPL -FV NC8- food NC12- child\n   ‘The woman cooked food on the child’s behalf (yesterday).’",
+   "grammarRef": "5.2.1",
+   "xpReward": 5
+  },
+  {
+   "id": "5.2.1_slide9",
+   "lessonId": "5.2.1",
+   "order": 8,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "When used with the passive, the applicative can promote a peripheral semantic role like\nbenefactive to the grammatical role of subject. This is exemplified in (347)-(349). In these\nexamples about the construction of a stone fence built around a tree, (347) shows a simple\ntransitive sentence; (348) shows an active ditransitive sentence with the addition of a third\nargument, marked on the verb after the stem by the applicative suffix -ĩr; and (349) shows the\npassive equivalent of (348).\n\n(347) makire rũgĩrĩ rwa ihiga.\n    ma- ak -ir    -e rũ- gĩrĩ rũ- a                 i-     higa\n   sc2- build -COMPL -FV NC11- fence AC11- ASSOC NC5- stone\n   ‘They built a fence of stone (before yesterday).’\n\n(348) magĩakĩra mũtĩ rũgiri rũũthiũrũrũkĩirie rwa mahiga.\n    ma- kĩ- ak -ĩr -a mũ- tĩ rũ- giri\n   SC2- SEQ- build -APP -FV NC3- tree NC11- fence\n\n108 Lisa Jeon & Samantha Mauney\n\nrũ- thi -ũrũr -ũk            -ĩ      -ir     -i       -e rũ- a         ma- higa\n   SC11- go INTENS -REVERS.MID -APP -COMPL -TRNS -FV AC11- ASSOC NC6- stone\n   ‘Then they built for the tree a fence of stones that surrounds it (before yesterday).’",
+   "grammarRef": "5.2.1",
+   "xpReward": 5
+  },
+  {
+   "id": "5.2.1_slide10",
+   "lessonId": "5.2.1",
+   "order": 9,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(349) ũgĩakĩrwo, ũgĩthiũrũrũkĩrio na mahiga.\n    ũ- kĩ- ak -ĩr -wo ũ- kĩ- thi -ũrũr -ũk                           -ĩr -i     -o\n   NC3- SEQ- build -APP -PV NC3- SEQ- go -INTENS -REVERS.MID -APP -TRNS -PV\n   na ma- higa\n   by NC6- stone\n   ‘The tree was then built for, and encircled with stones.’\n\nIn the active ditransitive sentence in (348), the applicative is marked on both verbs (aka ‘build’\nand ‘surround’) to denote that the NP mũti ‘tree’ is the secondary object and has the semantic\nrole of benefactive. In the passive equivalent in (349), the benefactive tree itself (indexed on\nthe verb with the Class 3 subject prefix ũ-) serves as the grammatical subject due to the use of\nthe applicative and the passive on both verbs.\n        The examples in (350)-(352) below demonstrate that the applicative can also promote\nlocatives to objects.\n\n(350) mũtimia nĩagũikaire gĩtĩ-inĩ\n    mũ- timia nĩ- a- kũ-     ikar -ir               -e gĩtĩ       -inĩ\n   NC1- woman FOC- SC1- CR.PST- sit     -COMPL -FV NC7.chair -LOC\n   ‘The woman was sitting on the chair (today).’",
+   "grammarRef": "5.2.1",
+   "xpReward": 5
+  },
+  {
+   "id": "5.2.1_slide11",
+   "lessonId": "5.2.1",
+   "order": 10,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(351) mũtimia nĩagũikarĩire gĩtĩ\n    mũ- timia nĩ- a- kũ-     ikar -ĩ          -ir       -e gĩtĩ\n   NC1- woman FOC- SC1- CR.PST- sit     -APP -COMPL -FV NC7.chair\n   ‘The woman was sitting on the chair (today).’ (Lit. ‘The woman was sitting the chair.’)\n\n(352) * mũtimia nĩagũikarĩire gĩtĩ-inĩ\n    * mũ- timia nĩ- a- kũ-     ikar -ĩ          -ir       -e gĩtĩ        -inĩ\n     NC1- woman FOC- SC1- CR.PST- sit     -APP -COMPL -FV NC7.chair -LOC\n\nIn (350), the NP gĩtĩ ‘chair’ is marked with the locative suffix -inĩ and occurs as an oblique to\nexpress a locative relation. By contrast, in (351), the applicative suffix -ĩ is marked on the verb\nikara ‘sit’ to indicate that the NP gĩtĩ ‘chair’, has been promoted from an oblique to a\ngrammatical object. The ungrammatical example in (352) further shows that when the\napplicative marker occurs on the verb, the object cannot be marked with the locative suffix -inĩ\nat the same time, since the use of the applicative denotes that it can no longer be an oblique.\n\nGrammatical Relations and Argument Structure 109",
+   "grammarRef": "5.2.1",
+   "xpReward": 5
+  },
+  {
+   "id": "5.2.1_slide12",
+   "lessonId": "5.2.1",
+   "order": 11,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "Thus, the applicative can add an applied object to a transitive clause, which can have\nnon-prototypical semantic roles for object such as recipient, benefactive, and locative.",
+   "grammarRef": "5.2.1",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 12
+}

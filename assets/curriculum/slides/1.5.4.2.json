@@ -1,0 +1,27 @@
+{
+ "lessonId": "1.5.4.2",
+ "title": "Using the Palatal Approximant to Split Up Syllables",
+ "slides": [
+  {
+   "id": "1.5.4.2_slide1",
+   "lessonId": "1.5.4.2",
+   "order": 0,
+   "type": "concept",
+   "title": "Using the Palatal Approximant to Split Up Syllables",
+   "contentMarkdown": "1.5.4.2 Using the Palatal Approximant to Split Up Syllables\n\nThere are a couple of environments in which triple vowels are instead avoided by\nsplitting instances of three consecutive vowels into two syllables. The first of these two makes\nuse of the approximant formation described in section 1.5.3. When ĩ appears between two\nvowels, it becomes y so it is the onset of the syllable it forms with the following vowel. This\noccurs when the subject marker for noun class 9, ĩ, attaches to vowel-initial verb stems:\n\n(40)   V+ĩ+V = V.yV           nĩ-ĩ-ũk-aga = nĩ.yũkaga          ‘it (NC9) comes’\n                              nĩ-ĩ-eth-aga = nĩ.yethaga        ‘it (NC9) searches’\n                              nĩ-ĩ-um-aga = nĩ.yumaga          ‘it (NC9) gets out’\n                              nĩ-ĩ-oy-aga = nĩ.yoyaga          ‘it (NC9) takes’",
+   "grammarRef": "1.5.4.2",
+   "xpReward": 5
+  },
+  {
+   "id": "1.5.4.2_slide2",
+   "lessonId": "1.5.4.2",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "There are two exceptions to this. When the verb stem starts with ĩ, the three consecutive\nvowels collapse to two since they are all identical. When the verb stem starts with i, the subject\nmarker stays as ĩ instead of surfacing as y. This is the only instance out of all of the examples in\nsection 1.5.4 where all three vowels are maintained, though they are split into two different\nsyllables.\n\n(41)   ĩ+ĩ+ĩ = ĩ:             nĩ-ĩ-ĩtĩkĩr-aga = nĩ:.tĩkĩraga          ‘it (NC9) agrees’\n\n14 Anaí Navarro\n\n(42)   ĩ+ĩ+i = ĩ:.i           nĩ-ĩ-in-aga = nĩ:.inaga       ‘it (NC9) sings’\n\nIt seems that this would be a productive rule across other morpheme boundaries as well, and\neven as ũ becoming w between vowels, but examples of morpheme combinations that\nconcatenate three vowels with ĩ/ũ in the middle other than this one (focus particle nĩ + subject\nmarker ĩ + vowel-initial verb) are hard to come by.",
+   "grammarRef": "1.5.4.2",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 2
+}

@@ -1,0 +1,17 @@
+{
+ "lessonId": "1.5.3",
+ "title": "Syllable Initial Approximant Formation",
+ "slides": [
+  {
+   "id": "1.5.3_slide1",
+   "lessonId": "1.5.3",
+   "order": 0,
+   "type": "concept",
+   "title": "Syllable Initial Approximant Formation",
+   "contentMarkdown": "1.5.3 Syllable Initial Approximant Formation\n\n       The vowels ũ and ĩ and are different from the other five in that these two become\napproximants w and y, respectively, when in syllable initial position. Word-initial examples are\ngiven in (37), and word-medial examples are addressed in section 1.5.4.2.\n\n(37)   #ũ+V = wV             ũ-a = wa              ‘of’ (NC3)\n                             ũ-anyua = wa.nyua     ‘then you drank (before yesterday)’\n                             ũ-ega = wega          ‘good’ (NC3)\n\n       #ĩ+V = yV             ĩ-a = ya              ‘of’ (NC9)\n                             ĩ-akwa = yakwa        ‘my’ (NC9)\n\nOnce again, the demonstrative determiner ũu seems to be an exception to this since it is not wu\nas we might expect.\n       It is unclear to what extent and under what conditions this approximant formation\nactually occurs in natural speech. It is reflected in the orthography, and there is an audible\ndifference between ĩa and ya, for example. The word-medial process described in 1.5.4.2\nsupports that there is in fact a difference beyond orthography between ĩ and y between vowels.",
+   "grammarRef": "1.5.3",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

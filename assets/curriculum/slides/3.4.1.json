@@ -1,0 +1,37 @@
+{
+ "lessonId": "3.4.1",
+ "title": "Reciprocal",
+ "slides": [
+  {
+   "id": "3.4.1_slide1",
+   "lessonId": "3.4.1",
+   "order": 0,
+   "type": "concept",
+   "title": "Reciprocal",
+   "contentMarkdown": "3.4.1 Reciprocal\n\nGĩkũyũ expresses the reciprocal with suffix -an. Compare (195) and (196):\n\n68 Jonas Wittke\n\n(195) nĩtwĩthambirie\n    nĩ- tũ-    ∅-    ĩ-        thamb -ir      -i       -e\n   FOC- 1PL.SUBJ- CR.PST- REFL- wash   -COMPL -TRNS -FV\n   ‘We washed ourselves (today).’\n\n(196) nĩtwĩthambanirie\n    nĩ- tũ-    ∅-    ĩ-        thamb -an     -ir       -i     -e\n   FOC- 1PL.SUBJ- CR.PST- REFL- wash   -RECIP -COMPL -TRNS -FV\n   ‘We washed each other (today).’\n\nThe two structures are identical except for the presence of the reciprocal marker in (196).\nGiven the reflexive marker, both (195) and (196) involve ‘washing ourselves’ (an action\nreflected back on the same participants); Given the reciprocal marker, (196) also includes the\nwashing of each other—an action reciprocated or distributed among participants.\n        Reciprocal suffix -an is also somewhat flexible in terms of its relative location among\nsuffixes. It can come either before or after causative marker -ith, as seen in examples (197) and\n(198):",
+   "grammarRef": "3.4.1",
+   "xpReward": 5
+  },
+  {
+   "id": "3.4.1_slide2",
+   "lessonId": "3.4.1",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(197) thingo ciĩgonyagonyithanĩtie\n    thingo nĩ- ci- ĩ-   gonya- gony -ith -an            -ĩt   -i   -e\n   NC10.wall FOC- SC10- REFL- REDUP- bend -CAUS -RECIP -PERF -TRNS -FV\n   ‘The walls zigzag around each other.’\n\n(198) thingo ciĩgonyagonyanithĩtie\n    thingo nĩ- ci- ĩ-   gonya- gony -an            -ith -ĩt   -i   -e\n   NC10.wall FOC- SC10- REFL- REDUP- bend -RECIP -CAUS -PERF -TRNS -FV\n   ‘The walls zigzag around each other.’\n\nExample (197) shows reciprocal -an following causative -ith; (198) shows reciprocal -an\npreceding causative -ith. There is a slight difference in meaning, however: (197) involves the\nwalls together (fictively) zigzagging around each other, while in (198) the walls are separately\n(fictively) zigzagging around each other. Admittedly this difference in meaning may be\ndifficult to grasp.\n        Examples (199) and (200) again show the flexibility of the position of reciprocal -an, but\nwith no change in meaning (according to our consultant) between the two forms. Intensive\nmarker -ĩrĩr is discussed in the section that follows.\n\nVerbs 69",
+   "grammarRef": "3.4.1",
+   "xpReward": 5
+  },
+  {
+   "id": "3.4.1_slide3",
+   "lessonId": "3.4.1",
+   "order": 2,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(199) tũkĩambĩrĩrania\n    tũ- kĩ- amb -ĩrĩr -an         -i         -a\n   SC13- SEQ- start -INTENS -RECIP -TRNS -FV\n   ‘Then they started (to do something) together (before yesterday).’\n\n(200) tũkĩambanĩrĩria\n    tũ- kĩ- amb -an -ĩrĩr         -i         -a\n   SC13- SEQ- start -RECIP -INTENS -TRNS -FV\n   ‘Then they started (to do something) together (before yesterday).’\n\nThe -an suffix may have additional functions beyond (just) reciprocal. See (201):\n\n(201) nĩaramĩonanirie\n    nĩ- a- ra-  mĩ- on -an             -ir        -i   -e\n   FOC- SC1- NR.PST- OC9- see -RECIP -COMPL -TRNS -FV\n   ‘She showed it off.’ (‘it’ = a ring)\n\nIt would be difficult to classify (201) as a reciprocal construction, given the singular subject.\nFurther analysis is needed to determine the function of the -an suffix in contexts such as the\none above.",
+   "grammarRef": "3.4.1",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 3
+}

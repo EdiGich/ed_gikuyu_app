@@ -1,0 +1,30 @@
+3.4.7 Aspect
+
+       There are five aspect suffixes found in our data: the processual marker -ĩr, which can be
+found in verbs involving some sort of persistive action (e.g., swimming, hugging); -ag, which
+can be described as “imperfective” or “habitual”; -ĩt (‘perfect’); -ir (‘completive’); and -∅
+(‘progressive’ and ‘sequential’ are both unmarked).
+
+3.4.7.1 Processual
+
+        The processual marker is specific to persistive event verbs. Morrison (2011: 255) defines
+persistive events as those which “began at some point in the past and occur continuously until
+the time of speaking”. See (222); note thamb means ‘wash’, with -ĩr marking the persistive event
+‘swim’ which is now fully lexicalized; our consultant sees these verbs as clearly related due to
+the ongoing activity in water:
+
+(222) nĩndĩrathambĩɾa
+    nĩ- N-     ra-    thamb -ĩr           -a
+   FOC- 1SG.SUBJ- CR.PRES- wash     -PROC -FV
+   ‘I am swimming.’
+
+We have confirmed that processual marker -ĩr can co-occur with applicative -ĩr, as in (223):
+
+(223) nĩndĩramũthambĩrĩra
+    nĩ- N-    ra-    mũ- thamb -ĩr -ĩr               -a
+   FOC- 1SG.SUBJ- CR.PRES- OC1- wash    -APP -PROC -FV
+   ‘I am swimming for him/her.’
+
+According to our consultant, the above construction (which she produced) is totally
+acceptable, but she feels she has never said it before. This is unsurprising, given the strange
+situation involving ‘swimming for another person’. For this reason, constructions like these

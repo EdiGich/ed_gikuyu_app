@@ -1,0 +1,45 @@
+2.1.1.6 Class 11
+
+        Class 11 consists mainly of nouns that are long and thin, or string-like. However, like
+most other Gĩkũyũ noun classes, it also contains many semantically-non-related nouns. The
+plural form of Class 11 nouns can belong to either Noun Class 10 or Noun Class 6. As most
+nouns whose plurals can occur in Noun Class 6 can also occur in Noun Class 10, it seems that
+Noun Class 10 is the default plural class for nouns in Noun Class 11.
+        Noun Class 11 is formed as follows:
+
+        Class 11: rũ- + stem
+
+                                                                    Nouns and Noun Phrases 25
+
+A hypothesis in the case of a stem beginning with rũ is that if the prefix rũ- is added to a stem
+that already begins with rũ, the prefix is deleted.
+        Some examples with plurals in Noun Class 10 are as follows:
+
+(70) ruoya, njoya
+    rũ- oya                    N-    oya
+   NC11- feather               NC10- feather
+   ‘feather, feathers’
+
+(71) rũĩgĩ, ndũĩgĩ
+    rũ- rũĩgĩ                N-     rũĩgĩ
+   NC11- eagle               NC10- eagle
+   ‘eagle, eagles’
+
+An example with a plural form in Noun Class 6 is as follows:
+
+(72) rũguoya, maguoya
+    rũ- guoya                 ma- guoya
+   NC11- fur                  NC6- fur
+   ‘fur, furs’
+
+The Class 6 plural form of Class 11 nouns follows the same variation as Class 5/6 plurals
+(2.1.1.3), the reason for which is hard to pinpoint. Sometimes the Class 6 prefix, ma-, attaches
+to the noun stem itself, and sometimes it attaches to the whole class 11 form of the noun. A
+similar analysis can be applied here, assuming that the prefix has gotten reanalyzed into the
+stem. An example in which the Class 6 prefix attaches to the whole Class 11 form of the noun is
+as follows:
+
+(73) ruoya, maruoya
+    rũ- oya                    ma- rũ- oya
+   NC11- feather               NC6- NC11- feather
+   ‘feather, feathers’

@@ -1,0 +1,27 @@
+{
+ "lessonId": "2.1.1.1",
+ "title": "Classes 1/2",
+ "slides": [
+  {
+   "id": "2.1.1.1_slide1",
+   "lessonId": "2.1.1.1",
+   "order": 0,
+   "type": "concept",
+   "title": "Classes 1/2",
+   "contentMarkdown": "2.1.1.1 Classes 1/2\n\nClasses 1 and 2 comprise mostly human, animate nouns. However, some non-human\nnouns (e.g. wakahare ‘squirrel’) belong to these classes.\n       Classes 1 and 2 seem to consist of two different types of mostly person nouns that\npattern differently in terms of class prefixes, already exhibited in Table 1. Besides the split in\nprefix patterning, all members of the class pattern the same way in terms of concord.\nCollapsing these two types into two Classes 1 and 2, where 1 is singular and 2 is plural, seems\nbeneficial as it highlights the semantic similarity among class members as well as the concord\nmarking on verbs.\n       Classes 1 and 2 are formed as follows:\n\nClass 1: mũ- + stem\n       Class 2: a- + stem\n\nSome examples are given below:\n\n(52) mwarĩ, arĩ\n    mũ- arĩ                     a- arĩ\n   NC1- daughter                NC2- daughter\n   ‘daughter, daughters’\n\n(53) mũndũ, andũ\n    mũ- ndũ                   a- ndũ\n   NC1- person                NC2- person\n   ‘person, people’\n\n20 Jessica Li",
+   "grammarRef": "2.1.1.1",
+   "xpReward": 5
+  },
+  {
+   "id": "2.1.1.1_slide2",
+   "lessonId": "2.1.1.1",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "Classes 1a and 2a are composed mainly of kinship terms that do not take prefixes in either the\nsingular or plural form. However, not all of the nouns that belong to these noun classes fall\nunder this criterion. Since Classes 1a and 2a do not take prefixes, they are formed as follows:\n\nClass 1a: Ø- + stem\n        Class 2a: Ø- + stem\n\nSome examples are given below:\n\n(54) wagui, wagui\n    Ø- wagui                              Ø-   wagui\n    NC1a- grandfather                     NC2a- grandfather\n    ‘grandfather, grandfathers’\n\n(55) baba, baba\n    Ø- baba                     Ø-     baba\n    NC1a- father                NC2a- father\n    ‘father, fathers’",
+   "grammarRef": "2.1.1.1",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 2
+}

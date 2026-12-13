@@ -1,0 +1,17 @@
+{
+ "lessonId": "6.2.5",
+ "title": "‘Why’",
+ "slides": [
+  {
+   "id": "6.2.5_slide1",
+   "lessonId": "6.2.5",
+   "order": 0,
+   "type": "concept",
+   "title": "‘Why’",
+   "contentMarkdown": "6.2.5 ‘Why’\n\n       The question word for ‘why’—nĩkĩ—usually occurs at the end of the clause, but can\noccur elsewhere as well.\n\n(412) Kĩũra kĩrũgire mai-inĩ nĩkĩ?\n    kĩ- ũra kĩ- rũg -ir    -e ma- i-          inĩ nĩkĩ\n    NC7- frog SC7- jump -COMPL -FV NC6- water -LOC why\n    ‘Why did the frog jump in the water?’\n\n\n\n\n\n                                                                      Content Questions 123\n\n\n\n(413) Kahĩĩ gethire kĩũra nĩkĩ?\n    ka- hĩĩ ka- ĩth -ir      -e kĩ- ũra nĩkĩ\n   NC12- boy SC12- search -COMPL -FV NC7- frog why\n   ‘Why did the boy search for the frog?’\n\n(414) Ũkenete nĩkĩ?\n    ũ-    ken -et        -e nĩkĩ\n   2SG.SUBJ- happy -PERF -FV why\n   ‘Why are you happy?’\n\nWhen forming a why question, the word for why can also occur in other locations, as follows.\n\n(415) Nĩkĩ kĩũra kĩrũgire mai-inĩ?\n    nĩkĩ kĩ- ũra kĩ- rũg -ir    -e ma- i             -inĩ\n   why NC7- frog SC7- jump -COMPL -FV NC6- water -LOC\n   ‘Why did the frog jump in the water (today)?’\n\n(416) Kĩũra, nĩkĩ kĩrũgire mai-inĩ?\n    kĩ- ũra nĩkĩ kĩ- rũg -ir    -e ma- i             -inĩ\n   NC7- frog why SC7- jump -COMPL -FV NC6- water -LOC\n   ‘Why did the frog jump in the water (today)?’",
+   "grammarRef": "6.2.5",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

@@ -1,0 +1,77 @@
+{
+ "lessonId": "4.1",
+ "title": "Copula",
+ "slides": [
+  {
+   "id": "4.1_slide1",
+   "lessonId": "4.1",
+   "order": 0,
+   "type": "concept",
+   "title": "Copula",
+   "contentMarkdown": "4.1 Copula",
+   "grammarRef": "4.1",
+   "xpReward": 5
+  },
+  {
+   "id": "4.1_slide2",
+   "lessonId": "4.1",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "At least four tenses in Gĩkũyũ are accounted for with the copula: the present, the\nbounded recent past (BRP), the recent past, and the past. The bounded recent past refers to a\ncondition that just happened, and lasted no longer than a day. The recent past refers to a\ncondition that occurred yesterday. The past refers to a condition that happened sometime\nbefore yesterday.\n        The copula stem is rĩ, which takes ra- and a- prefixes to form the recent past and past\nforms, respectively, rarĩ and arĩ. The copula stem for the BRP tense is uma.\n        The following table shows the paradigm of forms the copula takes for each of the four\ntenses, the four person and number combinations, and the seventeen noun classes.\n        The first person singular forms are an exception when it comes to prefixing the various\ncopula forms. For example, in the recent past, instead of prefixing N- to rarĩ to form ndarĩ, as\nwould be expected, the form is ndĩrarĩ. In the past, instead of prefixing N- to arĩ to form nyarĩ,\nas would be expected, the form is ndarĩ.\n        The present form of the copula includes shortened forms for all except the first person\nsingular form. It seems that in the present tense, the r in the copula stem rĩ is optional.\nShortened forms of these copulas can be formed by removing the r, and are seen to the right of\nthe slashes in the paradigmatic table below.",
+   "grammarRef": "4.1",
+   "xpReward": 5
+  },
+  {
+   "id": "4.1_slide3",
+   "lessonId": "4.1",
+   "order": 2,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "Copular Clauses 83\n\nTable 25: Copula forms in Gĩkũyũ",
+   "grammarRef": "4.1",
+   "xpReward": 5
+  },
+  {
+   "id": "4.1_slide4",
+   "lessonId": "4.1",
+   "order": 3,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "CLASS       PRESENT                PRESENT (PRED. NOM,   BRP          RECENT PAST              PAST\n                                   PRED. ATR.)\n1SG         ndĩ                    ndĩ                   nyuma        ndĩrarĩ                  ndarĩ\n            (N + rĩ)               (N + rĩ)              (N + uma)    (ndĩ + ra + rĩ)          (nd + a + rĩ)\n2SG         ũrĩ / wĩ               ũrĩ / wĩ              uma          ũrarĩ                    warĩ\n            (ũ + rĩ)               (ũ + rĩ)              (ũ + uma)    (ũ + ra + rĩ)            (ũ + a + rĩ)\n1PL         tũrĩ / tũĩ             tũrĩ / tũĩ            tuma         tũrarĩ                   twarĩ\n            (tũ + rĩ)              (tũ + rĩ)             (tũ + uma)   (tũ + ra + rĩ)           (tũ + a + rĩ)\n2PL         mũrĩ / mũĩ             mũrĩ / mũĩ            muma         mũrarĩ                   mwarĩ\n            (mũ + rĩ)              (mũ + rĩ)             (mũ + uma)   (mũ + ra + rĩ)           (mũ + a + rĩ)\nNC1         arĩ / e                nĩ                    auma         ararĩ                    arĩ\n            (a + rĩ)               (FOC)                 (a + uma)    (a + ra + rĩ)            (a + a + rĩ)\nNC2         marĩ / me              nĩ                    mauma        mararĩ                   marĩ\n            (ma + rĩ)              (FOC)                 (ma + uma)   (ma + ra + rĩ)           (ma + a + rĩ)\nNC3         ũrĩ / wĩ               nĩ                    uma          ũrarĩ                    warĩ\n            (ũ + rĩ)               (FOC)                 (ũ + uma)    (ũ + ra + rĩ)            (ũ + a + rĩ)\nNC4         ĩrĩ / ĩ                nĩ                    yuma         ĩrarĩ                    yarĩ\n            (ĩ + rĩ)               (FOC)                 (ĩ + uma)    (ĩ + ra + rĩ)            (ĩ + a + rĩ)\nNC5         rĩrĩ / rĩ              nĩ                    riuma        rĩrarĩ                   rĩarĩ\n            (rĩ + rĩ)              (FOC)                 (rĩ + uma)   (rĩ + ra + rĩ)           (rĩ + a + rĩ)\nNC6         marĩ / me              nĩ                    mauma        mararĩ                   marĩ\n            (ma + rĩ)              (FOC)                 (ma + uma)   (ma + ra + rĩ)           (ma + a + rĩ)\nNC7         kĩrĩ / gĩ              nĩ                    kiuma        kĩrarĩ                   kĩarĩ\n            (kĩ + rĩ)              (FOC)                 (kĩ + uma)   (kĩ + ra + rĩ)           (kĩ + a + rĩ)\nNC8         irĩ / i                nĩ                    ciuma        irarĩ                    ciarĩ\n            (i + rĩ)               (FOC)                 (ci + uma)   (i + ra + rĩ)            (ci + a + rĩ)\nNC9         ĩrĩ / ĩ                nĩ                    yuma         ĩrarĩ                    yarĩ\n            (ĩ + rĩ)               (FOC)                 (ĩ + uma)    (ĩ + ra + rĩ)            (ĩ + a + rĩ)\nNC10        irĩ / i / cirĩ / ciĩ   nĩ                    ciuma        irarĩ / cirarĩ           ciarĩ\n            (i + rĩ)               (FOC)                 (ci + uma)   (i/ci + ra + rĩ)         (ci + a + rĩ)\nNC11        rũrĩ / rũĩ             nĩ                    ruma         rũrarĩ                   rũarĩ\n            (rũ + rĩ)              (FOC)                 (rũ + uma)   (rũ + ra + rĩ)           (rũ + a + rĩ)\nNC12        karĩ / ge              nĩ                    kauma        kararĩ                   karĩ\n            (ka + rĩ)              (FOC)                 (ka + uma)   (ka + ra + rĩ)           (ka + a + rĩ)\nNC13        tũrĩ / tũĩ             nĩ                    tuma         tũrarĩ                   tũarĩ\n            (tũ + rĩ)              (FOC)                 (tũ + uma)   (tũ + ra + rĩ)           (tũ + a + rĩ)\nNC14        ũrĩ / wĩ               nĩ                    uma          ũrarĩ                    warĩ\n            (ũ + rĩ)               (FOC)                 (ũ + uma)    (ũ + ra + rĩ)            (ũ + a + rĩ)\nNC15        kũrĩ / gũĩ             nĩ                    kuma         kũrarĩ                   kũarĩ\n            (kũ + rĩ)              (FOC)                 (kũ + uma)   (kũ + ra + rĩ)           (kũ + a + rĩ)\nNC16        harĩ / he              nĩ                    hauma        hararĩ                   harĩ\n            (ha + rĩ)              (FOC)                 (ha + uma)   (ha + ra + rĩ)           (ha + a + rĩ)\nNC17        kũrĩ                   nĩ                    kuma         kũrarĩ                   kũarĩ\n            (kũ + rĩ)              (FOC)                 (kũ + uma)   (kũ + ra + rĩ)           (kũ + a + rĩ)",
+   "grammarRef": "4.1",
+   "xpReward": 5
+  },
+  {
+   "id": "4.1_slide5",
+   "lessonId": "4.1",
+   "order": 4,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "84 Anaí Navarro & Jessica Li\n\nTable 26: Negative copula forms in Gĩkũyũ",
+   "grammarRef": "4.1",
+   "xpReward": 5
+  },
+  {
+   "id": "4.1_slide6",
+   "lessonId": "4.1",
+   "order": 5,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "PRESENT                PRESENT (PRED.      BRP               RECENT PAST           PAST\n                                   NOM., PRED. ATR.)\n1SG         ndirĩ                  ndirĩ               ndiuma            ndirarĩ               ndiarĩ\n            (N + ti + rĩ)          (N + ti + rĩ)       (N + ti + uma)    (N + ti + ra + rĩ)    (N + ti + a + rĩ)\n2SG         ndũrĩ                  ndũrĩ               nduma             ndũrarĩ               ndũarĩ\n            (nd + ũ + rĩ)          (nd + ũ + rĩ)       (nd + ũ + uma)    (nd + ũ + ra + rĩ)    (nd + ũ + a + rĩ)\n1PL         tũtirĩ                 tũtirĩ              tũtiuma           tũtirarĩ              tũtiarĩ\n            (tũ + ti + rĩ)         (tũ + ti + rĩ)      (tũ + ti +uma)    (tũ + ti + ra + rĩ)   (tũ + ti + a + rĩ)\n2PL         mũtirĩ                 mũtirĩ              mũtiuma           mũtirarĩ              mũtiarĩ\n            (mũ + ti + rĩ)         (mũ + ti + rĩ)      (mũ + ti + uma)   (mũ + ti + ra + rĩ)   (mũ + ti + a + rĩ)\nNC1         ndarĩ                  ti                  ndauma            ndararĩ               ndarĩ\n            (nd + a + rĩ)          (FOC.NEG)           (nd + a + uma)    (nd + a + ra + rĩ)    (nd + a + a + rĩ)\nNC2         matirĩ                 ti                  matiuma           matirarĩ              matiarĩ\n            (ma + ti + rĩ)         (FOC.NEG)           (ma + ti + uma)   (ma + ti + ra + rĩ)   (ma + ti + a + rĩ)\nNC3         ndũrĩ                  ti                  nduma             ndũrarĩ               ndũarĩ\n            (nd + ũ + rĩ)          (FOC.NEG)           (nd + ũ + uma)    (nd + ũ + ra + rĩ)    (nd + ũ + a + rĩ)\nNC4         ndĩrĩ                  ti                  ndiuma            ndĩrarĩ               ndĩarĩ\n            (nd + ĩ + rĩ)          (FOC.NEG)           (nd + ĩ + uma)    (nd + ĩ + ra + rĩ)    (nd + ĩ + a + rĩ)\nNC5         rĩtirĩ                 ti                  rĩtiuma           rĩtirarĩ              rĩtiarĩ\n            (rĩ + ti + rĩ)         (FOC.NEG)           (rĩ + ti + uma)   (rĩ + ti + ra + rĩ)   (rĩ + ti + a + rĩ)\nNC6         matirĩ                 ti                  matiuma           matirarĩ              matiarĩ\n            (ma + ti + rĩ)         (FOC.NEG)           (ma + ti + uma)   (ma + ti + ra + rĩ)   (ma + ti + a + rĩ)\nNC7         gĩtirĩ                 ti                  gĩtiuma           gĩtirarĩ              gĩtiarĩ\n            (gĩ + ti + rĩ)         (FOC.NEG)           (gĩ + ti + uma)   (gĩ + ti + ra + rĩ)   (gĩ + ti + a + rĩ)\nNC8         itirĩ                  ti                  itiuma            itirarĩ               itiarĩ\n            (i + ti + rĩ)          (FOC.NEG)           (i + ti + uma)    (i + ti + ra + rĩ)    (i + ti + a + rĩ)\nNC9         ndĩrĩ                  ti                  ndiuma            ndĩrarĩ               ndĩarĩ\n            (nd + ĩ + rĩ)          (FOC.NEG)           (nd + ĩ + uma)    (nd + ĩ + ra + rĩ)    (nd + ĩ + a + rĩ)\nNC10        itirĩ                  ti                  itiuma            itirarĩ               itiarĩ\n            (i + ti + rĩ)          (FOC.NEG)           (i + ti + uma)    (i + ti + ra + rĩ)    (i + ti + a + rĩ)\nNC11        rũtirĩ                 ti                  rũtiuma           rũtirarĩ              rũtiarĩ\n            (rũ + ti + rĩ)         (FOC.NEG)           (rũ + ti + uma)   (rũ + ti + ra + rĩ)   (rũ + ti + a + rĩ)\nNC12        gatirĩ                 ti                  gatiuma           gatirarĩ              gatiarĩ\n            (ga + ti + rĩ)         (FOC.NEG)           (ga + ti + uma)   (ga + ti + ra + rĩ)   (ga + ti + a + rĩ)\nNC13        tũtirĩ                 ti                  tũtiuma           tũtirarĩ              tũtiarĩ\n            (tũ + ti + rĩ)         (FOC.NEG)           (tũ + ti + uma)   (tũ + ti + ra + rĩ)   (tũ + ti + a + rĩ)\nNC14        ndũrĩ                  ti                  nduma             ndũrarĩ               ndũarĩ\n            (nd + ũ + rĩ)          (FOC.NEG)           (nd + ũ + uma)    (nd + ũ + ra + rĩ)    (nd + ũ + a + rĩ)\nNC15        gũtirĩ                 ti                  gũtiuma           gũtirarĩ              gũtiarĩ\n            (gũ + ti + rĩ)         (FOC.NEG)           (gũ + ti + uma)   (gũ + ti + ra + rĩ)   (gũ + ti + a + rĩ)\nNC16        hatirĩ                 ti                  hatiuma           hatirarĩ              hatiarĩ\n            (ha + ti + rĩ)         (FOC.NEG)           (ha + ti + uma)   (ha + ti + ra + rĩ)   (ha + ti + a + rĩ)\nNC17        gũtirĩ                 ti                  gũtiuma           gũtirarĩ              gũtiarĩ\n            (gũ + ti + rĩ)         (FOC.NEG)           (gũ + ti + uma)   (gũ + ti + ra + rĩ)   (gũ + ti + a + rĩ)",
+   "grammarRef": "4.1",
+   "xpReward": 5
+  },
+  {
+   "id": "4.1_slide7",
+   "lessonId": "4.1",
+   "order": 6,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "Copular Clauses 85\n\nNegation of the copula follows the same pattern of negation as other verbs in Gĩkũyũ, as\ndescribed in 3.2.3 and 6.3. Table 26 shows the negative-inflected forms of the copula.\n        It is interesting to note that when the present and past forms are orthographically\nidentical (see Table 1), as in Noun Classes 1, 2, 6, 12, and 16, the pronunciation is not the same,\nas the first vowel in the past form is a double vowel, and therefore long. This can be seen in the\nfollowing examples:\n\n(244) kana karĩ nyũmba\n    ka- ana ka- rĩ N- nyũmba\n   NC12- child SC12- COP NC9- house\n   ‘The small child is in the house.’\n\n(245) kana karĩ nyũmba\n    ka- ana ka- a- rĩ N- nyũmba\n   NC12- child SC12- PST- COP NC9- house\n   ‘The small child was in the house (before yesterday).’",
+   "grammarRef": "4.1",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 7
+}

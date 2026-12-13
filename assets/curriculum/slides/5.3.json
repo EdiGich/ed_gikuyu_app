@@ -1,0 +1,27 @@
+{
+ "lessonId": "5.3",
+ "title": "Obliques                                                                            Lisa Jeon",
+ "slides": [
+  {
+   "id": "5.3_slide1",
+   "lessonId": "5.3",
+   "order": 0,
+   "type": "concept",
+   "title": "Obliques                                                                            Lisa Jeon",
+   "contentMarkdown": "5.3 Obliques                                                                            Lisa Jeon\n\nObliques are noun phrases that do not bear a grammatical relation to the verb and\ntherefore are not core arguments. In Gĩkũyũ, there may be multiple obliques in a sentence. In\nunmarked constructions with normal word order, obliques occur following any objects. There\nare several different types of obliques in Gĩkũyũ. One type of oblique noun phrase occurs\nimmediately following the preposition na ‘and/with/by’. These obliques are usually\ncomitatives as in (360) or instruments as in (361) below.\n\n(360) mũtimia nĩaracokire mũciĩ na ciana.\n    mũ- timia nĩ- a- ra-   cok -ir        -e mũ- ciĩ           na ci- ana\n   NC1- woman FOC- SC1- NR.PST- return -COMPL -FV NC3- home with NC8- child\n   ‘The woman returned home with the children (yesterday).’\n\nGrammatical Relations and Argument Structure 111\n\n(361) kũruga irio ndicĩhiũhagia na mwaki. n\n    kũ- rug -a i- rio N- cĩ- hiũh -ag –i              -a na mũ- aki\n   NC15- cook -FV NC8- food 1SG- OC8- warm -HAB -TRNS -FV with NC3- fire\n   ‘To cook the food, I warm it up with fire (habitually).’",
+   "grammarRef": "5.3",
+   "xpReward": 5
+  },
+  {
+   "id": "5.3_slide2",
+   "lessonId": "5.3",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "Locatives that express spatial relations are another oblique type in Gĩkũyu and are marked\nwith the general locative suffix -inĩ ‘in/on/at/by’, or by associative constructions such as igũrũ\n‘above/over/on’, and rungu ‘under/below’. These obliques are exemplified in (362)-(364).\n\n(362) njĩkĩrire thitembũ mbahaca-inĩ.\n    N- Ø-      ĩk -ir    -e thitembũ m- bahaca -inĩ\n   1SG- CR.PST- put -COMPL -FV NC9.stamp NC9- envelope -LOC\n   ‘I put the stamp in/on/at/by the envelope (today).’\n\n(363) njĩkĩrire thitembũ igũrũ rĩa mbahaca.\n    N- Ø-      ĩk -ir    -e thitembũ i- gũrũ rĩ- a               m- bahaca\n   1SG- CR.PST- put -COMPL -FV NC9.stamp NC5- above AC5- ASSOC NC9- envelope.\n   ‘I put the stamp above/over/on the envelope (today).’\n\n(364) njĩkĩrire thitembũ rungu rwa mbahaca.\n    N- Ø-      ĩk -ir    -e thitembũ rũ- ungu rũ- a               m- bahaca.\n   1SG- CR.PST- put -COMPL -FV NC9.stamp NC11- below AC11- ASSOC NC9- envelope\n   ‘I put the stamp under/below the envelope (today).’",
+   "grammarRef": "5.3",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 2
+}

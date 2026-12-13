@@ -1,0 +1,32 @@
+3.4.4 Reversive
+
+        The Concise Oxford Dictionary of Linguistics (2014) defines the function of a ‘reversive’
+as “indicating the reversal of an action. Thus the prefix un- in English has a reversive meaning
+in untie.” Muriungi (2009) discusses the reversive suffix in Kĩtharaka, another Bantu language
+of Kenya. The same reversive suffix is found in Gĩkũyũ. Gĩkũyũ and Kĩtharaka are both
+classified by Ethnologue as “Kikuyu-Kamba” languages, of which there are eight in total; when
+comparing data from Muriungi (2009) with data elicited from our consultant, it appears the
+two languages may be closely related.
+        Compare the following Gĩkũyũ verbs:
+
+(208) hinga
+    hing -a
+   close -FV
+   ‘close!’
+
+(209) hingũra
+    hing -ũr  -a
+   close -REVERS -FV
+   ‘Open!’ (Lit. ‘Unclose!’)
+
+(210) hingũka
+    hing -ũr  -ĩk -a
+   close -REVERS -MID -FV
+   ‘come open’ (Lit. ‘become unclosed’)
+
+In (209), the reversive suffix reverses the action of the stem: ‘close’ becomes ‘open’. Example
+(210) also contains the reversive suffix. However, the meaning ‘become unclosed’ involves a
+“process undergone by the [semantic] patient, rather than an action carried out by an agent”
+(Payne, 1997: 216). As we see, there is also an underlying middle voice morpheme; the
+reversive and middle voice morphemes together become one imbricated form: -ũk. See
+example (211):

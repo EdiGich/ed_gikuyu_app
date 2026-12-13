@@ -1,0 +1,27 @@
+{
+ "lessonId": "4.3",
+ "title": "Predicate Attributives",
+ "slides": [
+  {
+   "id": "4.3_slide1",
+   "lessonId": "4.3",
+   "order": 0,
+   "type": "concept",
+   "title": "Predicate Attributives",
+   "contentMarkdown": "4.3 Predicate Attributives\n\nPredicate attributives are formed in the same way as predicate nominals: subject,\nfollowed by the copula (or the focus particle for noun class subjects in the present tense),\nfollowed by the attributive predicate. Following are some examples of non-present predicate\nattributives.\n\n(262) uma mũrũaru\n    ũ- uma mũ- rũaru\n    2SG- COP.BRP JC1- sick\n    ‘You (sg.) were just sick (today).’\n\n(263) tũtirarĩ arũaru\n    tũ- ti- ra-    rĩ a- rũaru\n    1PL- NEG- NR.PST- COP JC2- sick\n    ‘We were not sick (yesterday).’\n\n(264) mĩaki ndĩrarĩ mĩnene\n    mĩ- aki nd- ĩ- ra-   rĩ mĩ- nene\n    NC4- fire NEG- SC4- NR.PST- COP JC4- big\n    ‘The fires were not big (yesterday).’\n\n(265) kĩrĩma kĩarĩ kĩnene\n    kĩ- rĩma   kĩ- a- rĩ kĩ- nene\n    NC7- mountain SC7- PST- COP JC7- big\n    ‘The mountain was big (before yesterday).’\n\nCopular Clauses 89\n\nJust as with predicate nominals, in predicate attributives, the focus particle and the negative\nfocus particle are only used in present predicate attributives in which the subject is a noun\nclass and not 1st or 2nd person. This is shown in the following examples.\n\n(266) tũrĩ arũaru\n    tũ- rĩ a- rũaru\n   1PL- COP JC2- sick\n   ‘We are sick.’",
+   "grammarRef": "4.3",
+   "xpReward": 5
+  },
+  {
+   "id": "4.3_slide2",
+   "lessonId": "4.3",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(267) ndũrĩ mũrũaru\n    nd- ũ- rĩ mũ- rũaru\n   NEG- 2SG- COP JC1- sick\n   ‘You (sg.) are not sick.’\n\n(268) kĩrĩma nĩ kĩnene\n    kĩ- rĩma   nĩ kĩ- nene\n   NC7- mountain FOC JC7- big\n   ‘The mountain is big.’\n\n(269) mĩaki ti mĩnene\n    mĩ- aki ti    mĩ- nene\n   NC4- fire FOC.NEG JC4- big\n   ‘The fires are not big.’",
+   "grammarRef": "4.3",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 2
+}

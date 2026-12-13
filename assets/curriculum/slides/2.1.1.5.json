@@ -1,0 +1,47 @@
+{
+ "lessonId": "2.1.1.5",
+ "title": "Classes 9/10",
+ "slides": [
+  {
+   "id": "2.1.1.5_slide1",
+   "lessonId": "2.1.1.5",
+   "order": 0,
+   "type": "concept",
+   "title": "Classes 9/10",
+   "contentMarkdown": "2.1.1.5 Classes 9/10\n\nClasses 9 and 10 do not seem to have a clear semantic motivation. However, most\nanimals and a few body parts belong to this class. This class also seems to be the default class\nfor words borrowed into Gĩkũyũ. Because of the borrowed words, there are inconsistencies in\nthis class.\n        The prefixes proposed for Classes 9 and 10 are nasalization, indicated with N-. This is\nproposed for three main reasons:\n\nNouns and Noun Phrases 23",
+   "grammarRef": "2.1.1.5",
+   "xpReward": 5
+  },
+  {
+   "id": "2.1.1.5_slide2",
+   "lessonId": "2.1.1.5",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "1) Most words in these noun classes begin either with a) a nasalized consonant (mb,\n          nd, ng, nj, m, n, ny, ng’), or b) a consonant in a place of articulation for which a\n          nasalized alternative does not exist (th, w, h). The words that do not begin with\n          these consonants are mostly, if not all, borrowed words such as batĩ ‘party’, karati\n          ‘carrot’, and cukuru ‘school’.\n       2) When a different class prefix, such as the diminutive class, is attached to these noun\n          stems, the prenasalized consonants (mb, nd, ng) seem to “lose” their nasality to\n          become b, t, and g, for example:\n              a) mbata ‘duck’ > kabata ‘small duck’\n              b) ndaa ‘louse’ > gataa ‘small louse’\n              c) ngui ‘dog’ > kagui ‘small dog’\n       3) The concord form for this noun class of an adjective beginning with a vowel, such as\n          ingĩ ‘many’ is nyingĩ.\n\nThus, Classes 9 and 10 are formed as follows:\n\nClass 9: N- + stem\n       Class 10: N- + stem\n\nIf there is no nasalized alternative at the specific place of articulation, the nasalization does\nnot change the stem. Some examples are given below:",
+   "grammarRef": "2.1.1.5",
+   "xpReward": 5
+  },
+  {
+   "id": "2.1.1.5_slide3",
+   "lessonId": "2.1.1.5",
+   "order": 2,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(64) mbakũri, mbakũri\n    N- bakũri                 N-     bakũri\n   NC9- bowl                  NC10- bowl\n   ‘bowl, bowls’\n\n(65) ndahi, ndahi\n    N- dahi                         N-   dahi\n   NC9 -grasshopper                 NC10- grasshopper\n   ‘grasshopper, grasshoppers’\n\n(66) nyamũ, nyamũ\n    N- nyamũ                   N-    nyamũ\n   NC9- animal                 NC10- animal\n   ‘animal, animals’\n\n24 Jessica Li\n\n(67) thia, thia\n    N- thia                      N-       thia\n    NC9- antelope                NC10- antelope\n    ‘antelope, antelopes’\n\nMost borrowed words fall under Noun Classes 9 and 10, and some of these borrowed words\nbegin with a non-nasalized consonant that may violate the above rules because of their status\nas borrowings. However, other than the lack of nasalization prefix, they pattern exactly the\nsame as the other words in the class. It is clear that these borrowed words, while being\nborrowed into this noun class, are still unique in the fact that they do not take the nasalization\nprefix. These can be seen as Classes 9a and 10a, and as they do not take prefixes, they are\nformed as follows:\n\nClass 9a: Ø- + stem\n        Class 10a: Ø- + stem\n\nSome examples are given below:",
+   "grammarRef": "2.1.1.5",
+   "xpReward": 5
+  },
+  {
+   "id": "2.1.1.5_slide4",
+   "lessonId": "2.1.1.5",
+   "order": 3,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(68) batĩ, batĩ\n    Ø- batĩ                    Ø-        batĩ\n    NC9a- party                NC10a- party\n    ‘party, parties’\n\n(69) cerobu, cerobu\n    Ø- cerobu                       Ø-     cerobu\n    NC9a- shelf                     NC10a- shelf\n    ‘shelf, shelves’",
+   "grammarRef": "2.1.1.5",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 4
+}

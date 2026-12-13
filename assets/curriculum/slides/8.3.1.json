@@ -1,0 +1,37 @@
+{
+ "lessonId": "8.3.1",
+ "title": "Class 1 / 2 (Human) Agreement Marking",
+ "slides": [
+  {
+   "id": "8.3.1_slide1",
+   "lessonId": "8.3.1",
+   "order": 0,
+   "type": "concept",
+   "title": "Class 1 / 2 (Human) Agreement Marking",
+   "contentMarkdown": "8.3.1 Class 1 / 2 (Human) Agreement Marking\n\nAn interesting phenomenon in Gĩkũyũ is that when animals are personified,\ngrammatical noun class marking can be overridden by semantic factors. One strategy for\nexpressing personified animals is to use human agreement marking for the personified subject\nor object rather than the noun concord marking that agrees with its grammatical class. This is\nexemplified in (579)-(580).\n\n(579) nyau nĩyonire ngũkũ.\n    N- nyau nĩ- ĩ- Ø-      on -ir          -e N- gũkũ.\n   NC9- cat   FOC- SC9- CR.PST- see -COMPL -FV NC9- chicken\n   ‘The cat saw the chicken (today).’ (non-personified)\n\n(580) nyau nĩonire ngũkũ.\n    N- nyau nĩ- a- Ø-     on -ir           -e N- gũkũ.\n   NC9- cat   FOC- SC1- CR.PST- see -COMPL -FV NC9- chicken\n   ‘The (personified) cat saw the chicken (today).’",
+   "grammarRef": "8.3.1",
+   "xpReward": 5
+  },
+  {
+   "id": "8.3.1_slide2",
+   "lessonId": "8.3.1",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "In (579), we see that animals receive noun concord agreement marking according to the\ngrammatical class that they belong to. Thus, the verb ona ‘see’ in (579) agrees with the\ngrammatical class of the animal subject nyau ‘cat’. This agreement is indexed on the verb with\nthe Class 9 subject prefix ĩ-.\n        However, when an animal is personified as in (580), human agreement marking can be\nused for the personified subject or object rather than the concord marking that agrees with its\ngrammatical class. We see this in (580), where subject agreement is marked on the verb ona\n‘see’ using Class 1 human marking with the subject prefix a- rather than with the expected\nClass 9 subject prefix ĩ-. Therefore, the verb can take agreement morphology used for humans\nto accomplish semantic agreement, despite the fact that the subject is, grammatically, a non-\nhuman noun of a different class.\n\n178 Lisa Jeon\n\nIn addition, both full-NP subject and object arguments that are personified can be\nellipted and indexed on the verb using human agreement marking instead of agreeing with the\ngrammatical class of the subject or object. This is illustrated in (581)-(582) below.",
+   "grammarRef": "8.3.1",
+   "xpReward": 5
+  },
+  {
+   "id": "8.3.1_slide3",
+   "lessonId": "8.3.1",
+   "order": 2,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(581) nĩonire ngũkũ.\n    nĩ- a- Ø-    on -ir           -e N- gũkũ.\n   FOC- SC1- CR.PST- see -COMPL -FV NC9- chicken\n   ‘S/he saw the chicken (today).’\n\n(582) nĩamwonire.\n    nĩ- a- Ø-   mũ- on -ir             -e\n   FOC- SC1- CR.PST- OC1- see -COMPL -FV\n   ‘S/he saw her/him (today).’\n\nIn (581), we see that when the full-NP subject nyau ‘cat’ is personified and ellipted, it is indexed\non the verb ona ‘see’ using Class 1 human agreement marking with the subject prefix a- instead\nof the expected Class 9 subject prefix ĩ-. Similarly, in (582), when the full-NP object ngũkũ\n‘chicken’ is personified and ellipted, it is indexed on the verb ona ‘see’ using Class 1 human\nagreement marking with the object prefix mũ- rather than with the expected Class 9 object\nprefix mĩ-.\n        Thus, when human agreement marking is used to index personified animals in Gĩkũyũ,\ngrammatical noun class marking is overridden by semantics.",
+   "grammarRef": "8.3.1",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 3
+}

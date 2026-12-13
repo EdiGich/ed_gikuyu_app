@@ -1,0 +1,27 @@
+{
+ "lessonId": "3.6",
+ "title": "Summary",
+ "slides": [
+  {
+   "id": "3.6_slide1",
+   "lessonId": "3.6",
+   "order": 0,
+   "type": "concept",
+   "title": "Summary",
+   "contentMarkdown": "3.6 Summary\n\nIn this chapter I have discussed the position classes for various grammatical functions\nin Gĩkũyũ verbs. Although these are the only classes I have evidence of, there could be more.\nClements (1984: 291) makes mention of a ‘directive prefix,’ but we have not found evidence in\n\nVerbs 81\n\nour work to support this. Mugane (1997: 59) refers to ‘static’ morpheme -am in the word rũg-\nam-a ‘stand’. This is in fact the only example of a possible ‘static’ morpheme in our data:\n\n(242) rũga\n    rũg -a\n   jump -FV\n   ‘jump!’\n\n(243) rũgama\n    rũg -am -a\n   jump -STAT -FV\n   ‘stand’\n\nAnother major area for further in-depth investigation is tone, which this sketch grammar only\nmentions superficially.\n\n82\n\nChapter 4\nCopular Clauses                                               Jessica Li & Anaí Navarro",
+   "grammarRef": "3.6",
+   "xpReward": 5
+  },
+  {
+   "id": "3.6_slide2",
+   "lessonId": "3.6",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "Gĩkũyũ has a verbal copula, which inflects for tense and is marked to agree with the\nsubject in terms of noun class, person, and number. The Gĩkũyũ copula differentiates between\nfirst person and second person, and singular and plural. Third person singular and plural\ncorrespond to Noun Classes 1 and 2, respectively, and pattern in the same way. The copula is\nused in predicate nominals, predicate attributives, locative clauses, possessive clauses, and\nexistential clauses. The only exception to this is the present tense, where noun classes—\nincluding the people noun classes 1 and 2—instead use the focus particle nĩ and the negative\nfocus particle ti in predicate nominals and predicate attributives.",
+   "grammarRef": "3.6",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 2
+}

@@ -1,0 +1,47 @@
+{
+ "lessonId": "5.1",
+ "title": "Grammatical Relations",
+ "slides": [
+  {
+   "id": "5.1_slide1",
+   "lessonId": "5.1",
+   "order": 0,
+   "type": "concept",
+   "title": "Grammatical Relations",
+   "contentMarkdown": "5.1 Grammatical Relations\n\nGĩkũyũ has a nominative-accusative system as illustrated in (313)-(314) below. Gĩkũyũ\nmakes use of participant reference marking on verbs and constituent order to indicate\ngrammatical relations. Gĩkũyũ nouns are not marked for case.\n\n(313) Ciana nĩciraikara thĩ.                                          (Intransitive)\n    ci- ana nĩ- ci- ra-      ikar -a thĩ.\n   NC8- child FOC- SC8- CR.PRES- sit   -FV down\n        S                        V\n   ‘The children are sitting down.’\n\n(314) ciana nĩciraringa ngui.                                         (Transitive)\n    ci- ana nĩ- ci- ra-     ring -a n- gui.\n   NC8- child FOC- SC8- CR.PRES- hit   -FV NC9- dog\n        A                        V              P\n   ‘The children are hitting the dog.’\n\nGrammatical Relations and Argument Structure 99",
+   "grammarRef": "5.1",
+   "xpReward": 5
+  },
+  {
+   "id": "5.1_slide2",
+   "lessonId": "5.1",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "The verb ikara ‘sit’ agrees with the S argument ciana ‘children’ in (313) and the verb ringa ‘hit’\nagrees with the A argument ciana ‘children’ in (314). This agreement is marked with the Class 8\nsubject prefix ci- in both (313) and (314) and illustrates that S and A are treated the same\nmorphologically. On the other hand, in (314) , there is no participant reference prefix on the\nverb that indexes the P argument (ngui ‘dog’). This shows that when a P argument occurs as a\nfull noun phrase, it is not morphologically marked on the verb unlike the S and A arguments,\nwhich are. Thus, S and A are treated as morphologically “the same” by the participant\nreference marking system of Gĩkũyũ, whereas P is treated as morphologically “different.”\nFurther, in terms of constituent order, S, A and P occur in different positions. The full-NP S\nargument in (313) and the full-NP A argument in (314) both occur in pre-verbal position. By\ncontrast, the full-NP P argument in (314) occurs in post-verbal position.\n        Sentences in Gĩkũyũ do not always contain full-NP subject or object arguments. When\nthey are ellipted, they are indexed on the verb using noun concord markers. This is\nexemplified in (315)-(316) below.",
+   "grammarRef": "5.1",
+   "xpReward": 5
+  },
+  {
+   "id": "5.1_slide3",
+   "lessonId": "5.1",
+   "order": 2,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(315) nĩciraikara thĩ.                                                          (Intransitive)\n    nĩ- ci- ra-     ikar -a thĩ\n   FOC- SC8- CR.PRES- sit   -FV down\n   ‘They (the children) are sitting down.’\n\n(316) nĩciramĩringa.                                                            (Transitive)\n    nĩ- ci- ra-    mĩ- ring -a\n   FOC- SC8- CR.PROG- OC9- hit   -FV\n   ‘They (the children) are hitting it (the dog).’",
+   "grammarRef": "5.1",
+   "xpReward": 5
+  },
+  {
+   "id": "5.1_slide4",
+   "lessonId": "5.1",
+   "order": 3,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "There are no full-NP arguments in (315) and (316). Rather, both the ellipted S and A are\nindexed on the verb ikara ‘sit’ in (315) and ringa ‘hit’ in (316) by the Class 8 subject prefix ci-.\nThis S and A agreement marking occurs before the tense prefix in the verb template. In (316),\nthere is no full-NP object and the object is indexed on the verb ringa ‘hit’ by means of the Class\n9 object prefix mĩ-. Unlike S and A agreement marking, which occurs in the slot before the\ntense prefix, P agreement marking occurs after the tense prefix in the verb template. This\nprovides further evidence for a nominative-accusative system in Gĩkũyũ. Subjects are indexed\non the verb using noun concord marking that treats S and A alike morphologically. Objects are\nalso indexed on the verb, but with noun concord marking that occurs in a different slot in the\nverb template.\n\n100 Lisa Jeon",
+   "grammarRef": "5.1",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 4
+}

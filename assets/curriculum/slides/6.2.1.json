@@ -1,0 +1,37 @@
+{
+ "lessonId": "6.2.1",
+ "title": "‘Who’",
+ "slides": [
+  {
+   "id": "6.2.1_slide1",
+   "lessonId": "6.2.1",
+   "order": 0,
+   "type": "concept",
+   "title": "‘Who’",
+   "contentMarkdown": "6.2.1 ‘Who’\n\nThe base question word for ‘who’ is ũ, while a derived form is nũũ. Nũũ is a combination\nof the focus particle nĩ and ũ.\n        The base question word ũ is used in situ. When the question word occurs in situ at the\nbeginning of a clause, or if a focus question is formed wherein the question word is moved to\nthe front of the clause, the focused variant of the question word nũũ is used.\n        Following are some examples of ‘who’ questions in which the base question word ũ is\nused.\n\n(380) Nĩwe ũ?\n    nĩ- we    ũ\n   FOC- 2SG.PRO who\n   ‘Who are you?’\n\n(381) Wangũi nũũ?\n    Wangũi nĩ- ũ\n   PROP     FOC- who\n   ‘Who is Wangũi?’\n\n(382) Wangũi nĩwe ũ?\n    Wangũi nĩ- we    ũ\n   PROP     FOC- 3SG.PRO who\n   ‘Who is Wangũi?’\n\n(383) Mwarimũ waku nũũ?\n    mũ- arimũ ũ- aku  nĩ- ũ\n   NC1- teacher AC1- 2SG.POS FOC- who\n   ‘Who is your teacher?’\n\n(384) Mwarimũ waku nĩwe ũ?\n    mũ- arimũ ũ- aku  nĩ- we             ũ\n   NC1- teacher AC1- 2SG.POS FOC- 3SG.PRO who\n   ‘Who is your teacher?’\n\n(385) Ũraikĩria mũbira ũ?\n    ũ-     ra-     ik    -ĩr -i         -a mũ- bira ũ\n   2SG.SUBJ- CR.PRES- throw -APP -TRNS -FV NC3- ball who\n   ‘Who are you throwing the ball to?’\n\n118 Jessica Li",
+   "grammarRef": "6.2.1",
+   "xpReward": 5
+  },
+  {
+   "id": "6.2.1_slide2",
+   "lessonId": "6.2.1",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(386) Ndĩrahĩmbĩria ũ?\n    N-     ra-    hĩmb -ĩr -i            -a ũ\n    1SG.SUBJ- CR.PRES- hug   -APP -TRNS -FV who\n    ‘Who am I hugging?'\n\nAs can be seen in the above examples, the question word occurs in situ, and when it is\npreceded by a focus particle—which acts in place of a copula, as discussed in 4.2—it becomes\nnũũ.\n       The following examples show that when a question word occurs in situ at the\nbeginning of a clause, it becomes nũũ.\n\n(387) Nũũ ũragũikĩria mũbira?\n    nĩ- ũ ũ- ra-      gũ-     ik          -ĩr -i       -a mũ- bira\n    FOC- who RC1- CR.PRES- 2SG.OBJ- throw -APP -TRNS -FV NC3- ball\n    ‘Who is throwing you the ball?’\n\n(388) Nũũ ũraikia mũbira?\n    nĩ- ũ ũ- ra-      ik  -i             -a mũ- bira\n    FOC- who RC1- CR.PRES- throw -TRNS -FV NC3- ball\n    ‘Who is throwing the ball?’\n\n(389) Nũũ ũrahĩmbĩria?\n    nĩ- ũ ũ- ra-      hĩmb -ĩr -i            -a\n    FOC- who RC1- CR.PRES- hug   -APP -TRNS -FV\n    ‘Who is hugging me?’",
+   "grammarRef": "6.2.1",
+   "xpReward": 5
+  },
+  {
+   "id": "6.2.1_slide3",
+   "lessonId": "6.2.1",
+   "order": 2,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "As can be seen in the previous examples, the question word, which would occur at the\nbeginning of the clause in situ, is made into a focus question word.\n       The following examples show focus questions in which the question word does not\nremain in situ but instead is focused and moved to the beginning of the clause.\n\n(390) Nũũ mwarimũ waku?\n    nĩ- ũ mũ- arimũ ũ- aku\n    FOC- who NC1- teacher AC1- 2SG.POS\n    ‘Who is it who is your teacher?’\n\n(391) Nũũ ũraikĩria mũbira?\n    nĩ- ũ ũ- ra-      ik    -ĩr -i           -a mũ- bira\n    FOC- who 2SG- CR.PRES- throw -APP -TRNS -FV NC3- ball\n    ‘Who is it that you’re throwing the ball to?’\n\nContent Questions 119\n\n(392) Nũũ ndĩrahĩmbĩria?\n    nĩ- ũ N- ra- hĩmb -ĩr -i                  -a\n   FOC- who 1SG- PRES- hug        -APP -TRNS -FV\n   ‘Who is it that I’m hugging?’",
+   "grammarRef": "6.2.1",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 3
+}

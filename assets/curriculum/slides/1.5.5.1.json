@@ -1,0 +1,17 @@
+{
+ "lessonId": "1.5.5.1",
+ "title": "N + Fricatives",
+ "slides": [
+  {
+   "id": "1.5.5.1_slide1",
+   "lessonId": "1.5.5.1",
+   "order": 0,
+   "type": "concept",
+   "title": "N + Fricatives",
+   "contentMarkdown": "1.5.5.1 N + Fricatives\n\n       The combination of prefix N- and a fricative results in the fricative’s respective\nprenasalized stop or affricate counterpart if available. When combined with fricatives that do\nnot have a prenasalized counterpart, the prefix is unrealized.\n\n(45)   N + b = mb     ma-buku (n.)     N-buku = mbuku                   ‘book’\n                      rũ-baru (n.)     N-baru = mbaru                   ‘rib’\n\n       N + g = ng     ma-gathĩti (n.) N-gathĩti = ngathĩti              ‘newspaper’\n                      ka-gui (n.)     N-gui = ngui                      ‘dog’\n                      kĩ-gũatu (adj.) N-gũatu = ngũatu                  ‘saturated’\n\n       N + c = nj     ka-cata (n.)     N-cata = njata                   ‘star’\n                      cora (v.)        N-cora = njora                   ‘draw me’\n\n       N + th = th    ma-thibitarĩ (n.) N-thibitarĩ = thibitarĩ         ‘hospital’\n                      gĩ-thaka (adj.) N-thaka = thaka                   ‘beautiful’\n                      thoma (v.)        nĩ-N-thom-aga = nĩthomaga       ‘I read’\n\n       N+h=h          ma-hekaru (n.) N-hekaru = hekaru                  ‘temple’\n\n\n\n\n\n16 Anaí Navarro",
+   "grammarRef": "1.5.5.1",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

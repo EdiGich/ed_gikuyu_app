@@ -1,0 +1,37 @@
+{
+ "lessonId": "5.1.1",
+ "title": "Subjects",
+ "slides": [
+  {
+   "id": "5.1.1_slide1",
+   "lessonId": "5.1.1",
+   "order": 0,
+   "type": "concept",
+   "title": "Subjects",
+   "contentMarkdown": "5.1.1 Subjects\n\nThe most prominent grammatical relation in Gĩkũyũ is the subject. Keenan (1976)\npresents properties that subjects exhibit cross-linguistically. Gĩkũyũ subjects demonstrate\nseveral of the most central of these characteristics: (i) subjects exist independently from the\naction denoted by the predicate; (ii) the subject typically expresses the agent, if a sentence\ncontains one; and (iii) subjects usually express the topic of a sentence. Gĩkũyũ subjects\ngenerally display these properties when they occur in semantically basic (unmarked) clauses\nand have basic (SV or SVO) word order. Note that these are prototypical characteristics of\nsubjects and therefore not all subjects in Gĩkũyũ will exhibit these properties. In general,\nhowever, the NP in a given sentence that exhibits the most subject properties will be the\nsubject.\n       As exemplified in (317)-(318), subjects are indexed in the subject-marking slot of the\nverb template, and this is obligatory in all finite verb forms.\n\n(317) kana nĩgaraikaire thĩ.\n    ka- ana nĩ- ka- ra-      ikar -ir           -e thĩ\n   NC12- child FOC- SC12- NR.PST- sit    -COMPL -FV down\n   ‘The little child was sitting down (yesterday).’",
+   "grammarRef": "5.1.1",
+   "xpReward": 5
+  },
+  {
+   "id": "5.1.1_slide2",
+   "lessonId": "5.1.1",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(318) ciana nĩciraikaire thĩ.\n    ci- ana nĩ- ci- ra-      ikar -ir          -e thĩ.\n   NC8- child FOC- SC8- NR.PST- sit     -COMPL -FV down\n   ‘The children were sitting down (yesterday).’\n\nIn (317), the full-NP subject argument of the clause, kana ‘little child’, is indexed in the subject-\nmarking slot on the verb by means of the Class 12 diminutive subject prefix ka-. Similarly, in\n(318), the full NP subject argument of the clause, ciana ‘children’, is indexed in the subject-\nmarking slot on the verb with the Class 8 subject prefix ci-.\n        In Gĩkũyũ, an active subject can also be demoted to oblique in passive constructions,\nwhere it is marked by the preposition nĩ. This is illustrated in the pair of active and passive\nclauses in (319) and (320).\n\n(319) mũtimia nĩararugire irio.\n    mũ- timia nĩ- a- ra-     rug -ir             -e i-     rio.\n   NC1- woman FOC- SC1- NR.PST- cook -COMPL -FV NC8- food\n        S                       V                    O\n   ‘The woman cooked food (yesterday).’\n\nGrammatical Relations and Argument Structure 101",
+   "grammarRef": "5.1.1",
+   "xpReward": 5
+  },
+  {
+   "id": "5.1.1_slide3",
+   "lessonId": "5.1.1",
+   "order": 2,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(320) irio nĩirarugirwo nĩ mũtimia.\n    i- rio nĩ- i- ra-      rug -ir          -wo nĩ mũ- timia.\n   NC8- food FOC- SC8- NR.PST- cook -COMPL -PV by NC1- woman\n        S                      V                       OBL\n   ‘The food was cooked by the woman.’\n\nIn the active transitive clause in (319), the full-NP A argument and active subject is mũtimia\n‘woman’ and the full-NP P argument and object is irio ‘food’. In the equivalent passive\n(intransitive) clause in (320), the former object irio ‘food’ has been promoted to subject\nposition and is now indexed by the Class 8 subject prefix i- in the subject-marking slot on the\nverb. And after undergoing passivization in (320), the former subject mũtimia ‘woman’ is\ndemoted to an oblique, as shown by the prepositional phrase nĩ mũtimia ‘by the woman’, and is\nnot indexed by participant reference marking on the verb.",
+   "grammarRef": "5.1.1",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 3
+}

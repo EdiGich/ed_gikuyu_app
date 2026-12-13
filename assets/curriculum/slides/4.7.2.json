@@ -1,0 +1,17 @@
+{
+ "lessonId": "4.7.2",
+ "title": "Locative Clauses with Koragwo",
+ "slides": [
+  {
+   "id": "4.7.2_slide1",
+   "lessonId": "4.7.2",
+   "order": 0,
+   "type": "concept",
+   "title": "Locative Clauses with Koragwo",
+   "contentMarkdown": "4.7.2 Locative Clauses with Koragwo\n\n       In locative clauses with koragwo, the copula is optional and the meaning is the same\nwith or without it.\n\n(306) nĩngoragwo (ndĩ) cukuru\n    nĩ- N- kor -ag -wo N- rĩ N- cukuru\n    FOC- 1SG- find -HAB -PV 1SG- COP NC9- school\n    ‘I am usually at school.’\n\nOblique marker na can also be added for a directional meaning. However, this also results in a\npossessive clause:\n\n(307) nĩngoragwo (ndĩ) na cukuru\n    nĩ- N- kor -ag -wo N- rĩ na N- cukuru\n    FOC- 1SG- find -HAB -PV 1SG- COP OBL NC9- school\n    ‘I am usually towards (in the direction of) the school.’ ‘I have a school.’\n\n\n\n\n\n                                                                           Copular Clauses 97",
+   "grammarRef": "4.7.2",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

@@ -1,0 +1,17 @@
+{
+ "lessonId": "1.5.5.2",
+ "title": "N + Voiceless Stops",
+ "slides": [
+  {
+   "id": "1.5.5.2_slide1",
+   "lessonId": "1.5.5.2",
+   "order": 0,
+   "type": "concept",
+   "title": "N + Voiceless Stops",
+   "contentMarkdown": "1.5.5.2 N + Voiceless Stops\n\n      When the prefix N- combines with a voiceless stop, the resulting segment is the voiced\nprenasalized stop at the same place of articulation.\n\n(46)   N + t = nd       ma-tuka (n.)    N-tuka = nduka                   ‘store’\n                        kĩ-tungu (adj.) N-tungu = ndungu                 ‘thick’\n                        tema (v.)       N-tema = ndema                   ‘cut me’\n\n       N + k = ng       ma-kari (n.)      N-kari = ngari                 ‘car’\n                        ha-kuhĩ (adj.)    N-kuhĩ = nguhĩ                 ‘short distance’\n                        ku:a (v.)         N-ku:a = ngu:a                 ‘carry me’",
+   "grammarRef": "1.5.5.2",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

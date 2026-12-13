@@ -1,0 +1,17 @@
+{
+ "lessonId": "4.7.1",
+ "title": "Predicate Nominals and Attributives with koragwo",
+ "slides": [
+  {
+   "id": "4.7.1_slide1",
+   "lessonId": "4.7.1",
+   "order": 0,
+   "type": "concept",
+   "title": "Predicate Nominals and Attributives with koragwo",
+   "contentMarkdown": "4.7.1 Predicate Nominals and Attributives with koragwo\n\n        When koragwo constructions are used in predicate nominals and attributives, the copula\nis necessary. Some examples of this construction at use in predicate nominals and attributives\nare as follows.\n\n(301) tũkoragwo tũrĩ arimũ\n    tũ- kor -ag -wo tũ- rĩ a- arimũ\n   1PL- find -HAB -PV 1PL- COP NC2- teacher\n   ‘We are usually teachers.’\n\n\n\n\n\n96 Anaí Navarro & Jessica Li\n\n\n\n(302) twakoragwo tũrĩ arimũ\n    tũ- a- kor -ag -wo tũ- rĩ a- arimũ\n    1PL- PST- find -HAB -PV 1PL- COP NC2- teacher\n    ‘We had been teachers (before yesterday).’\n\n(303) ihũa rĩkoragwo rĩrĩ rĩthaka\n    i- hũa rĩ- kor -ag -wo rĩ- rĩ rĩ- thaka\n    NC5- flower SC5- find -HAB -PV SC5- COP JC5- beautiful\n    ‘The flower is usually beautiful.’\n\nWhen forming the negative of the koragwo construction, either the koragwo verb or the copula\nmay be in the negative form. This is shown in the following examples.\n\n(304) ihũa rĩkoragwo rĩtarĩ rĩthaka\n    i- hũa rĩ- kor -ag -wo rĩ- ta- rĩ rĩ- thaka\n    NC5- flower SC5- find -HAB -PV SC5- NEG- COP JC5- beautiful\n    ‘The flower is not usually beautiful.’\n\n(305) ihũa rĩtikoragwo rĩrĩ rĩthaka\n    i- hũa rĩ- ti- kor -ag -wo rĩ- rĩ rĩ- thaka\n    NC5- flower SC5- NEG- find -HAB -PV SC5- COP JC5- beautiful\n    ‘The flower is not usually beautiful.’",
+   "grammarRef": "4.7.1",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

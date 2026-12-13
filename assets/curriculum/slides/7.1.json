@@ -1,0 +1,57 @@
+{
+ "lessonId": "7.1",
+ "title": "Relative Clauses                                                    Robert Englebretson",
+ "slides": [
+  {
+   "id": "7.1_slide1",
+   "lessonId": "7.1",
+   "order": 0,
+   "type": "concept",
+   "title": "Relative Clauses                                                    Robert Englebretson",
+   "contentMarkdown": "7.1 Relative Clauses                                                    Robert Englebretson\n\nA relative clause (RC) is a clause that occurs as part of a noun phrase, generally\nidentifying or restricting the referent of the head noun. Consider the following pair of\nexamples. (464) is an elicited main clause based on the RC that occurs in (465) as part of a\nhistorical narrative our consultant recounted about Mũgo wa Kĩbirũ (a famous 19th-century\nGĩkũyũ prophet). Here and throughout this section, the head noun will be underlined and the\nRC will be enclosed in square brackets.\n\n(464) A Simple Main Clause\n    Mũthuri nĩarotaga iroto.\n    mũ- thuri nĩ- a- a-      rot    -ag -a i-    rot   -o\n   NC1- man FOC- SC1- RM.PST- dream -HAB -FV NC8- dream NMZ\n   ‘A man used to dream dreams (before yesterday).’\n\n(465) A Subject RC (“Mũgo wa Kĩbirũ” #002)\n    Mũgo wa Kĩbirũ arĩ mũthuri [warotaga iroto.]\n    Mũgo wa Kĩbirũ a- a-      rĩ mũ- thuri [ũ- a-           rot   -ag -a i-   rot   -o]\n   PROP             sc1- RM.PST- COP NC1- man RC1- RM.PST- dream -HAB -FV NC8- dream -NMZ\n   ‘Mũgo wa Kĩbirũ was a man who used to dream dreams (before yesterday).’",
+   "grammarRef": "7.1",
+   "xpReward": 5
+  },
+  {
+   "id": "7.1_slide2",
+   "lessonId": "7.1",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "Example (464) illustrates a simple transitive main clause consisting of the subject mũthuri\n‘man’, the verb rota ‘dream’, and the object iroto ‘dreams’. The verb is focused with nĩ-, agrees\nwith the subject, and is inflected for tense and aspect. Example (465) consists of a predicate\nnominal clause with the subject Mũgo wa Kĩbirũ and the predicate noun-phrase headed by\nmũthuri ‘man’. This predicate NP in turn is subsequently modified by a relative clause. This RC\nstructurally forms one large NP with the head, and functionally restricts the head noun’s\npossible referents by identifying a specific (type of) man—one who habitually dreamed dreams.\n\n138 Robert Englebretson",
+   "grammarRef": "7.1",
+   "xpReward": 5
+  },
+  {
+   "id": "7.1_slide3",
+   "lessonId": "7.1",
+   "order": 2,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "This example thus illustrates the two defining properties of a relative clause: (1) an RC is a\nclause embedded within a larger NP; and (2) an RC modifies the head noun in order to restrict\nor identify the set of referents to which that head noun refers.\n        Right away we can observe three structural differences between the main clause in\n(464) and its RC equivalent in (465). First, as is required for Gĩkũyũ main clause predicates that\nhave human subjects, the verb in (464) is prefixed with the third-singular (SC1) human subject\nconcord marker a-. However, this subject concord marker is not found in the RC in (465).\nInstead, we see a different subject concord marker on the RC verb, namely the relativizing\nprefix ũ-. This ũ- prefix is required for all class 1 nouns that occur as the subject of a relative\nclause. And in fact it is ungrammatical to attempt to use the a- prefix in this context. Relative\nsubject concord will be taken up further in 7.1.3 below. Second, we see that the focus prefix nĩ-,\nwhich appears in the main clause in (464), does not appear in the RC in (465). Thirdly, we\nobserve that the subject argument in the relative clause is gapped, as it is coreferential with\nthe head noun. In other words the relative clause in (465) only consists of a verb and its object;\nthe relativized NP is the subject of the relative clause and is coreferential with the head noun\nmũthuri ‘man’, although it is not found inside the clause itself.\n        (466) provides a second example of a relative clause, excerpted from another\nspontaneous text proffered by our consultant (a procedural text explaining how to make a\ntraditional Gĩkũyũ food called mataha—a mash stew of beans, potatoes, corn, bananas, and\npumpkin greens). This RC differs from the RC shown above in (465) in two ways. First, the RC in\n(466) is an object relative (not a subject relative), and second, it is introduced by a relative\npronoun.",
+   "grammarRef": "7.1",
+   "xpReward": 5
+  },
+  {
+   "id": "7.1_slide4",
+   "lessonId": "7.1",
+   "order": 3,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(466) An Object RC with a Relative Pronoun (“Mataha” #001)\n    Irio ciakwa [iria nyendete mũno] ciĩtagwo mataha.\n    i- rio ci- akwa [i- ria n- end -et -e mũno] ci- ĩt -ag -wo ma- taha\n   NC8- food AC8- 1SG.POS AC8- REL 1SG- like -PERF -FV very   SC8- call -HAB -PV NC6- taha\n   ‘My favorite food (Lit. ‘The food that I like very much’) is called mataha.’\n\n(Note that the variation between i- and ci- in noun-class 8 prefixes is phonologically\nconditioned by whether the following phoneme is a consonant or a vowel, respectively, as\ndiscussed in section 2.1.1.4.) This example consists of the head noun irio ‘food’ modified by a\npossessive pronoun and a post-head relative clause. The relative clause essentially consists of\nthe verb enda ‘like/love/want’, marked with a 1SG subject and inflected for aspect, and\nupgraded by the adverb mũno ‘very’. The relativized object NP is gapped and is coreferential\nwith the head irio ‘food’. It does not occur inside the RC and is not indexed on the RC’s verb. In\naddition, we also notice that the RC is introduced by the relative pronoun iria, which consists\n\nRelative Clauses 139",
+   "grammarRef": "7.1",
+   "xpReward": 5
+  },
+  {
+   "id": "7.1_slide5",
+   "lessonId": "7.1",
+   "order": 4,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "of the agreement-class prefix i- for the head noun plus the relativizer rĩa (rĩa > ria because of\nvowel harmony with the prefix). This relative pronoun appears to be grammatically optional\nwhen the head of the RC is definite, but generally not allowed when the head of the RC is\nindefinite. From this point forward, the relative pronoun will be included in each example of a\nrelative clause when allowable, but will be enclosed in parentheses to indicate its grammatical\noptionality according to our consultant. We will take up the matter of relative pronouns in\nmore depth in 7.1.2 below.\n         The rest of this section explores relative clauses based on our textual data and in-class\nelicitation sessions. We will discuss the structure of Gĩkũyũ RCs, the formation and use of\nrelative pronouns, subject concord on RC verbs, negation of the RC predicate, the types of NPs\nthat can be relativized in light of the relative clause accessibility hierarchy, and the status of\n‘headless’ RCs. The section will conclude with a brief overview of pseudoclefts and related\nfocus constructions.",
+   "grammarRef": "7.1",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 5
+}

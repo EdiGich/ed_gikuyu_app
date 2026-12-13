@@ -1,0 +1,845 @@
+{
+ "version": 1,
+ "lessons": [
+  {
+   "id": "1.1",
+   "title": "Consonants",
+   "slideCount": 1
+  },
+  {
+   "id": "1.1.1",
+   "title": "Stops and Affricate",
+   "slideCount": 3
+  },
+  {
+   "id": "1.1.2",
+   "title": "Nasals",
+   "slideCount": 1
+  },
+  {
+   "id": "1.1.3",
+   "title": "Tap",
+   "slideCount": 1
+  },
+  {
+   "id": "1.1.4",
+   "title": "Fricatives",
+   "slideCount": 1
+  },
+  {
+   "id": "1.1.5",
+   "title": "Approximants",
+   "slideCount": 1
+  },
+  {
+   "id": "1.2",
+   "title": "Vowels",
+   "slideCount": 1
+  },
+  {
+   "id": "1.2.1",
+   "title": "Front Vowels",
+   "slideCount": 1
+  },
+  {
+   "id": "1.2.2",
+   "title": "Back Vowels",
+   "slideCount": 1
+  },
+  {
+   "id": "1.2.3",
+   "title": "Low Central Vowel",
+   "slideCount": 1
+  },
+  {
+   "id": "1.2.4",
+   "title": "Diphthongs",
+   "slideCount": 3
+  },
+  {
+   "id": "1.2.5",
+   "title": "Triphthongs",
+   "slideCount": 1
+  },
+  {
+   "id": "1.2.6",
+   "title": "Vowel Length",
+   "slideCount": 1
+  },
+  {
+   "id": "1.3",
+   "title": "Syllable Structure",
+   "slideCount": 1
+  },
+  {
+   "id": "1.4",
+   "title": "Tone",
+   "slideCount": 1
+  },
+  {
+   "id": "1.5",
+   "title": "Morphophonology",
+   "slideCount": 1
+  },
+  {
+   "id": "1.5.1",
+   "title": "Dahl’s Law: Velar Stop and Fricative Alternation",
+   "slideCount": 1
+  },
+  {
+   "id": "1.5.2",
+   "title": "Combining Vowels Across Morpheme Boundaries",
+   "slideCount": 4
+  },
+  {
+   "id": "1.5.3",
+   "title": "Syllable Initial Approximant Formation",
+   "slideCount": 1
+  },
+  {
+   "id": "1.5.4",
+   "title": "Avoiding Sequences of Three Vowels",
+   "slideCount": 1
+  },
+  {
+   "id": "1.5.4.1",
+   "title": "Blocking Lengthening",
+   "slideCount": 1
+  },
+  {
+   "id": "1.5.4.2",
+   "title": "Using the Palatal Approximant to Split Up Syllables",
+   "slideCount": 2
+  },
+  {
+   "id": "1.5.4.3",
+   "title": "Postalveolar Fricative Epenthesis",
+   "slideCount": 2
+  },
+  {
+   "id": "1.5.5",
+   "title": "Attaching Nasal Prefix N-",
+   "slideCount": 1
+  },
+  {
+   "id": "1.5.5.1",
+   "title": "N + Fricatives",
+   "slideCount": 1
+  },
+  {
+   "id": "1.5.5.2",
+   "title": "N + Voiceless Stops",
+   "slideCount": 1
+  },
+  {
+   "id": "1.5.5.3",
+   "title": "N + r",
+   "slideCount": 1
+  },
+  {
+   "id": "1.5.5.4",
+   "title": "N + Nasals",
+   "slideCount": 1
+  },
+  {
+   "id": "1.5.5.5",
+   "title": "N + Vowels",
+   "slideCount": 1
+  },
+  {
+   "id": "1.5.5.6",
+   "title": "Exceptions in NC9, NC10",
+   "slideCount": 1
+  },
+  {
+   "id": "2.1",
+   "title": "Nominal Morphology",
+   "slideCount": 1
+  },
+  {
+   "id": "2.1.1",
+   "title": "Noun Classes",
+   "slideCount": 3
+  },
+  {
+   "id": "2.1.1.1",
+   "title": "Classes 1/2",
+   "slideCount": 2
+  },
+  {
+   "id": "2.1.1.2",
+   "title": "Classes 3/4",
+   "slideCount": 1
+  },
+  {
+   "id": "2.1.1.3",
+   "title": "Classes 5/6",
+   "slideCount": 2
+  },
+  {
+   "id": "2.1.1.4",
+   "title": "Classes 7/8",
+   "slideCount": 1
+  },
+  {
+   "id": "2.1.1.5",
+   "title": "Classes 9/10",
+   "slideCount": 4
+  },
+  {
+   "id": "2.1.1.6",
+   "title": "Class 11",
+   "slideCount": 2
+  },
+  {
+   "id": "2.1.1.7",
+   "title": "Classes 12/13",
+   "slideCount": 1
+  },
+  {
+   "id": "2.1.1.8",
+   "title": "Class 14",
+   "slideCount": 1
+  },
+  {
+   "id": "2.1.1.9",
+   "title": "Class 15",
+   "slideCount": 1
+  },
+  {
+   "id": "2.1.1.10",
+   "title": "Classes 16/17",
+   "slideCount": 1
+  },
+  {
+   "id": "2.1.2",
+   "title": "Semantics Of Gĩkũyũ Noun Classes",
+   "slideCount": 1
+  },
+  {
+   "id": "2.1.3",
+   "title": "Singular/Plural Pairings",
+   "slideCount": 3
+  },
+  {
+   "id": "2.1.4",
+   "title": "Noun-Noun Derivation",
+   "slideCount": 1
+  },
+  {
+   "id": "2.1.4.1",
+   "title": "Diminution",
+   "slideCount": 1
+  },
+  {
+   "id": "2.1.4.2",
+   "title": "Augmentation",
+   "slideCount": 1
+  },
+  {
+   "id": "2.2",
+   "title": "Components Of The Noun Phrase",
+   "slideCount": 6
+  },
+  {
+   "id": "2.2.1",
+   "title": "Pronouns",
+   "slideCount": 1
+  },
+  {
+   "id": "2.2.1.1",
+   "title": "Personal Pronouns",
+   "slideCount": 3
+  },
+  {
+   "id": "2.2.1.2",
+   "title": "Dependent Pronouns",
+   "slideCount": 2
+  },
+  {
+   "id": "2.2.1.3",
+   "title": "Possessive Pronouns",
+   "slideCount": 4
+  },
+  {
+   "id": "2.2.1.4",
+   "title": "Relative Pronouns",
+   "slideCount": 2
+  },
+  {
+   "id": "2.2.1.5",
+   "title": "Demonstrative Pronouns",
+   "slideCount": 1
+  },
+  {
+   "id": "2.2.2",
+   "title": "Adjectives",
+   "slideCount": 2
+  },
+  {
+   "id": "2.2.3",
+   "title": "Demonstratives",
+   "slideCount": 5
+  },
+  {
+   "id": "2.2.4",
+   "title": "Numerals",
+   "slideCount": 1
+  },
+  {
+   "id": "2.2.4.1",
+   "title": "Cardinal Numerals",
+   "slideCount": 6
+  },
+  {
+   "id": "2.2.4.2",
+   "title": "Ordinal Numerals",
+   "slideCount": 2
+  },
+  {
+   "id": "2.2.5",
+   "title": "Quantifiers",
+   "slideCount": 1
+  },
+  {
+   "id": "2.2.6",
+   "title": "Associative Construction",
+   "slideCount": 1
+  },
+  {
+   "id": "2.2.6.1",
+   "title": "Possession",
+   "slideCount": 1
+  },
+  {
+   "id": "2.2.6.2",
+   "title": "Location",
+   "slideCount": 1
+  },
+  {
+   "id": "2.2.6.3",
+   "title": "Attributive",
+   "slideCount": 1
+  },
+  {
+   "id": "3.1",
+   "title": "Introduction",
+   "slideCount": 2
+  },
+  {
+   "id": "3.2",
+   "title": "Prefixes",
+   "slideCount": 1
+  },
+  {
+   "id": "3.2.1",
+   "title": "Focus Particle",
+   "slideCount": 3
+  },
+  {
+   "id": "3.2.2",
+   "title": "Subject Concord Marker",
+   "slideCount": 1
+  },
+  {
+   "id": "3.2.2.1",
+   "title": "Person",
+   "slideCount": 3
+  },
+  {
+   "id": "3.2.2.2",
+   "title": "Noun Class",
+   "slideCount": 3
+  },
+  {
+   "id": "3.2.3",
+   "title": "Negative",
+   "slideCount": 3
+  },
+  {
+   "id": "3.2.4",
+   "title": "Tense",
+   "slideCount": 4
+  },
+  {
+   "id": "3.2.5",
+   "title": "Tone",
+   "slideCount": 3
+  },
+  {
+   "id": "3.2.6",
+   "title": "Object Concord Marker",
+   "slideCount": 3
+  },
+  {
+   "id": "3.2.7",
+   "title": "Reflexive",
+   "slideCount": 1
+  },
+  {
+   "id": "3.3",
+   "title": "Stem",
+   "slideCount": 1
+  },
+  {
+   "id": "3.3.1",
+   "title": "Reduplication",
+   "slideCount": 4
+  },
+  {
+   "id": "3.4",
+   "title": "Suffixes",
+   "slideCount": 1
+  },
+  {
+   "id": "3.4.1",
+   "title": "Reciprocal",
+   "slideCount": 3
+  },
+  {
+   "id": "3.4.2",
+   "title": "Intensive",
+   "slideCount": 1
+  },
+  {
+   "id": "3.4.3",
+   "title": "Middle Voice",
+   "slideCount": 3
+  },
+  {
+   "id": "3.4.4",
+   "title": "Reversive",
+   "slideCount": 5
+  },
+  {
+   "id": "3.4.5",
+   "title": "Causative",
+   "slideCount": 2
+  },
+  {
+   "id": "3.4.6",
+   "title": "Applicative",
+   "slideCount": 2
+  },
+  {
+   "id": "3.4.7",
+   "title": "Aspect",
+   "slideCount": 1
+  },
+  {
+   "id": "3.4.7.1",
+   "title": "Processual",
+   "slideCount": 1
+  },
+  {
+   "id": "3.4.7.2",
+   "title": "Imperfective / Habitual",
+   "slideCount": 1
+  },
+  {
+   "id": "3.4.7.3",
+   "title": "Perfect",
+   "slideCount": 1
+  },
+  {
+   "id": "3.4.7.4",
+   "title": "Completive",
+   "slideCount": 1
+  },
+  {
+   "id": "3.4.7.5",
+   "title": "Progressive",
+   "slideCount": 1
+  },
+  {
+   "id": "3.4.7.6",
+   "title": "Sequential",
+   "slideCount": 1
+  },
+  {
+   "id": "3.4.8",
+   "title": "Transitivizer",
+   "slideCount": 2
+  },
+  {
+   "id": "3.4.9",
+   "title": "Passive",
+   "slideCount": 2
+  },
+  {
+   "id": "3.5",
+   "title": "Final Vowel",
+   "slideCount": 1
+  },
+  {
+   "id": "3.6",
+   "title": "Summary",
+   "slideCount": 2
+  },
+  {
+   "id": "4.1",
+   "title": "Copula",
+   "slideCount": 7
+  },
+  {
+   "id": "4.2",
+   "title": "Predicate Nominals",
+   "slideCount": 4
+  },
+  {
+   "id": "4.3",
+   "title": "Predicate Attributives",
+   "slideCount": 2
+  },
+  {
+   "id": "4.4",
+   "title": "Locative Clauses",
+   "slideCount": 3
+  },
+  {
+   "id": "4.5",
+   "title": "Possessive Clauses",
+   "slideCount": 3
+  },
+  {
+   "id": "4.6",
+   "title": "Existential Clauses",
+   "slideCount": 2
+  },
+  {
+   "id": "4.7",
+   "title": "Constructions with Koragwo",
+   "slideCount": 1
+  },
+  {
+   "id": "4.7.1",
+   "title": "Predicate Nominals and Attributives with koragwo",
+   "slideCount": 1
+  },
+  {
+   "id": "4.7.2",
+   "title": "Locative Clauses with Koragwo",
+   "slideCount": 1
+  },
+  {
+   "id": "4.7.3",
+   "title": "Possessive Clauses with Koragwo",
+   "slideCount": 1
+  },
+  {
+   "id": "4.7.4",
+   "title": "Existential Clauses with Koragwo",
+   "slideCount": 2
+  },
+  {
+   "id": "5.1",
+   "title": "Grammatical Relations",
+   "slideCount": 4
+  },
+  {
+   "id": "5.1.1",
+   "title": "Subjects",
+   "slideCount": 3
+  },
+  {
+   "id": "5.1.2",
+   "title": "Transitive Objects",
+   "slideCount": 1
+  },
+  {
+   "id": "5.2",
+   "title": "Ditransitive Clauses and Double Objects                     Lisa Jeon & Samantha Mauney",
+   "slideCount": 1
+  },
+  {
+   "id": "5.2.1",
+   "title": "Ditransitive Clauses",
+   "slideCount": 12
+  },
+  {
+   "id": "5.2.2",
+   "title": "Verbs with Two Object Slots",
+   "slideCount": 3
+  },
+  {
+   "id": "5.3",
+   "title": "Obliques                                                                            Lisa Jeon",
+   "slideCount": 2
+  },
+  {
+   "id": "5.4",
+   "title": "Summary",
+   "slideCount": 3
+  },
+  {
+   "id": "6.1",
+   "title": "Yes/No Questions                                                          Anaí Navarro",
+   "slideCount": 1
+  },
+  {
+   "id": "6.1.1",
+   "title": "Asking Yes/No Questions",
+   "slideCount": 1
+  },
+  {
+   "id": "6.1.2",
+   "title": "Tag Questions",
+   "slideCount": 2
+  },
+  {
+   "id": "6.1.3",
+   "title": "Answering Yes/No Questions",
+   "slideCount": 1
+  },
+  {
+   "id": "6.2",
+   "title": "Content Questions                                                                 Jessica Li",
+   "slideCount": 1
+  },
+  {
+   "id": "6.2.1",
+   "title": "‘Who’",
+   "slideCount": 3
+  },
+  {
+   "id": "6.2.2",
+   "title": "‘What’",
+   "slideCount": 2
+  },
+  {
+   "id": "6.2.3",
+   "title": "‘When’",
+   "slideCount": 1
+  },
+  {
+   "id": "6.2.4",
+   "title": "‘Where’ (Definite and Indefinite)",
+   "slideCount": 4
+  },
+  {
+   "id": "6.2.5",
+   "title": "‘Why’",
+   "slideCount": 1
+  },
+  {
+   "id": "6.2.6",
+   "title": "‘How’",
+   "slideCount": 1
+  },
+  {
+   "id": "6.2.7",
+   "title": "‘How Many’",
+   "slideCount": 1
+  },
+  {
+   "id": "6.2.8",
+   "title": "‘Which’",
+   "slideCount": 1
+  },
+  {
+   "id": "6.2.9",
+   "title": "‘Whose’",
+   "slideCount": 1
+  },
+  {
+   "id": "6.3",
+   "title": "Negation                                                               Samantha Mauney",
+   "slideCount": 6
+  },
+  {
+   "id": "6.4",
+   "title": "Imperatives                                                            Samantha Mauney",
+   "slideCount": 3
+  },
+  {
+   "id": "6.5",
+   "title": "Focus and Topicalization Constructions                               Robert Englebretson",
+   "slideCount": 1
+  },
+  {
+   "id": "6.5.1",
+   "title": "Constituent Focus with nĩ",
+   "slideCount": 4
+  },
+  {
+   "id": "6.5.2",
+   "title": "Topicalization",
+   "slideCount": 3
+  },
+  {
+   "id": "7.1",
+   "title": "Relative Clauses                                                    Robert Englebretson",
+   "slideCount": 5
+  },
+  {
+   "id": "7.1.1",
+   "title": "Structure of the Relative Clause",
+   "slideCount": 2
+  },
+  {
+   "id": "7.1.2",
+   "title": "Relative Pronouns",
+   "slideCount": 3
+  },
+  {
+   "id": "7.1.3",
+   "title": "Relative Subject Concord",
+   "slideCount": 3
+  },
+  {
+   "id": "7.1.4",
+   "title": "Negation of the Relative Clause Predicate",
+   "slideCount": 2
+  },
+  {
+   "id": "7.1.5",
+   "title": "Relativization and the Accessibility Hierarchy",
+   "slideCount": 8
+  },
+  {
+   "id": "7.1.6",
+   "title": "‘Headless’ Relative Clauses",
+   "slideCount": 2
+  },
+  {
+   "id": "7.1.7",
+   "title": "Pseudoclefts and Related Constructions",
+   "slideCount": 3
+  },
+  {
+   "id": "7.1.8",
+   "title": "Summary",
+   "slideCount": 1
+  },
+  {
+   "id": "7.2",
+   "title": "Object Complements                                                                 Lisa Jeon",
+   "slideCount": 4
+  },
+  {
+   "id": "7.2.1",
+   "title": "Finite Indicative (S-like) Complement Clauses",
+   "slideCount": 7
+  },
+  {
+   "id": "7.2.2",
+   "title": "Less Finite Subjunctive Complements",
+   "slideCount": 3
+  },
+  {
+   "id": "7.2.3",
+   "title": "Non-Finite Complements",
+   "slideCount": 3
+  },
+  {
+   "id": "7.2.4",
+   "title": "CTPs and Their Complements",
+   "slideCount": 4
+  },
+  {
+   "id": "7.2.5",
+   "title": "Summary",
+   "slideCount": 2
+  },
+  {
+   "id": "7.3",
+   "title": "Adverbial Clauses and Converbs                                        Samantha Mauney",
+   "slideCount": 3
+  },
+  {
+   "id": "7.3.1",
+   "title": "Time",
+   "slideCount": 1
+  },
+  {
+   "id": "7.3.1.1",
+   "title": "‘Before’",
+   "slideCount": 2
+  },
+  {
+   "id": "7.3.1.2",
+   "title": "‘After’",
+   "slideCount": 3
+  },
+  {
+   "id": "7.3.1.3",
+   "title": "Simultaneity",
+   "slideCount": 5
+  },
+  {
+   "id": "7.3.2",
+   "title": "Location",
+   "slideCount": 1
+  },
+  {
+   "id": "7.3.3",
+   "title": "Manner",
+   "slideCount": 2
+  },
+  {
+   "id": "7.3.4",
+   "title": "Purpose/Reason",
+   "slideCount": 5
+  },
+  {
+   "id": "7.3.5",
+   "title": "Concessive",
+   "slideCount": 3
+  },
+  {
+   "id": "7.3.6",
+   "title": "Conditionals",
+   "slideCount": 1
+  },
+  {
+   "id": "7.3.7",
+   "title": "Substitutive",
+   "slideCount": 1
+  },
+  {
+   "id": "7.3.8",
+   "title": "Additive",
+   "slideCount": 1
+  },
+  {
+   "id": "7.3.9",
+   "title": "Absolutive",
+   "slideCount": 1
+  },
+  {
+   "id": "7.3.10",
+   "title": "Summary",
+   "slideCount": 1
+  },
+  {
+   "id": "8.1",
+   "title": "Ideophones                                                           Robert Englebretson",
+   "slideCount": 5
+  },
+  {
+   "id": "8.2",
+   "title": "Color Terms                                                   Jonas Wittke & Jessica LI",
+   "slideCount": 6
+  },
+  {
+   "id": "8.3",
+   "title": "Personified Animals                                                               Lisa Jeon",
+   "slideCount": 1
+  },
+  {
+   "id": "8.3.1",
+   "title": "Class 1 / 2 (Human) Agreement Marking",
+   "slideCount": 3
+  },
+  {
+   "id": "8.3.2",
+   "title": "The wama- Prefix",
+   "slideCount": 3
+  },
+  {
+   "id": "8.4",
+   "title": "Landscape Topography and Body Metaphors                                           Jonas Wittke",
+   "slideCount": 80
+  }
+ ]
+}

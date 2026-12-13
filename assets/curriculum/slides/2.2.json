@@ -1,0 +1,67 @@
+{
+ "lessonId": "2.2",
+ "title": "Components Of The Noun Phrase",
+ "slides": [
+  {
+   "id": "2.2_slide1",
+   "lessonId": "2.2",
+   "order": 0,
+   "type": "concept",
+   "title": "Components Of The Noun Phrase",
+   "contentMarkdown": "2.2 Components Of The Noun Phrase\n\nThe remainder of this chapter is dedicated to other components of the noun phrase,\nand the structure of the noun phrase. Gĩkũyũ is a head-initial language, which means that\nwithin a noun phrase, the head noun occurs first and is followed by any modifiers. When a\nhead noun is followed by multiple modifiers, the order of the modifiers is generally relatively\nflexible.\n        These modifiers are bound stems that require concord prefixes. There are two sets of\nconcord prefixes—noun class prefixes and agreement class prefixes—which will be discussed\nlater in this section.\n        Demonstrative pronouns generally occur right after the head noun, and numerals\ngenerally occur at the end of a noun phrase, but adjectives, possessive pronouns, and\nquantifiers can occur in any order, as shown in the following diagram:\n\nNoun               Poss. pronoun       Adjective\n                                               Dem. pronoun        Quantifier\n                                                                   Numeral\n\nNouns and Noun Phrases 33",
+   "grammarRef": "2.2",
+   "xpReward": 5
+  },
+  {
+   "id": "2.2_slide2",
+   "lessonId": "2.2",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "Though a noun can be followed by all of the modifiers listed in the diagram on the previous\npage, it is more common for nouns to be modified by one or two noun phrase constituents. In\nGĩkũyũ, a noun phrase can include both a demonstrative pronoun and a possessive pronoun.\n        Gĩkũyũ’s noun class system governs a system of concord, in which other components of\nthe noun phrase agree with the head noun. Each noun class has two concord markers which\nmark concord on different types of modifiers.\n        The following table shows both types of concord markers for all 17 noun classes.\n\nTable 4: Concord markers for noun classes",
+   "grammarRef": "2.2",
+   "xpReward": 5
+  },
+  {
+   "id": "2.2_slide3",
+   "lessonId": "2.2",
+   "order": 2,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "CLASS   ADJECTIVE      AGREEMENT\n                                             CLASS PREFIX   CLASS PREFIX\n                                     1       mũ-            ũ-\n                                     2       a-             a-\n                                     3       mũ-            ũ-\n                                     4       mĩ-            ĩ-\n                                     5       rĩ-/i-         rĩ-/i-\n                                     6       ma-            ma-\n                                     7       kĩ-/gĩ-        kĩ-/gĩ-\n                                     8       N-             ci-/i-\n                                     9       N-             ĩ-\n                                     10      N-             ci-/i-\n                                     11      rũ-            rũ-\n                                     12      ka-/ga-        ka-/ga-\n                                     13      tũ-            tũ-\n                                     14      mũ-            ũ-\n                                     15      kũ-/gũ-        kũ-/gũ-\n                                     16      ha-            ha-\n                                     17      kũ-/gũ-        kũ-/gũ-",
+   "grammarRef": "2.2",
+   "xpReward": 5
+  },
+  {
+   "id": "2.2_slide4",
+   "lessonId": "2.2",
+   "order": 3,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "The first type of concord marker is the adjective class prefix. For all classes except 8 and 14,\nthe adjective class prefix is identical to the prefix that prefixes nouns of that particular class.\nThe adjective class prefix marks adjectives and some quantifiers that seem to be considered\nadjectives: nini ‘a few’, ingĩ ‘many’.\n       The second type of concord marker is the agreement class prefix. The agreement class\nprefix marks cardinal numerals, demonstratives, possessives, the associative, and some\nquantifiers that do not seem to be considered adjectives: othe ‘all’, ĩngĩ ‘other’, mwe ‘some’, mwe\nna mwe ‘a few’.\n       Following are some noun phrases that illustrate the order of modifiers and the concord\nmarking on modifiers.\n\n34 Jessica Li\n\nThe following example must have the demonstrative pronoun and possessive pronoun\nin the order given, which shows that demonstrative pronouns can come before possessive\npronouns in the noun phrase:\n\n(92) mahũa maya makwa\n    ma- hũa maya  ma- akwa\n    NC6- flower PROX.DEM6 AC6- 1SG.POS\n    ‘these flowers of mine’",
+   "grammarRef": "2.2",
+   "xpReward": 5
+  },
+  {
+   "id": "2.2_slide5",
+   "lessonId": "2.2",
+   "order": 4,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "The following example must have the adjective and numeral in the order given, which shows\nthat numerals can come after adjectives in the noun phrase:\n\n(93) mahũa manene matano\n    ma- hũa ma- nene ma- tano\n    NC6- flower JC6- big   AC6- five\n    ‘five big flowers’\n\nThe following two examples show that again, the demonstrative pronoun can occur\nimmediately after the head noun. These examples also show that the possessive pronoun and\nthe adjective are interchangeable in a noun phrase in terms of sequence:\n\n(94) mahũa maya manene makwa\n    ma- hũa maya  ma- nene ma- akwa\n    NC6- flower PROX.DEM6 JC6- big      AC6- 1SG.POS\n    ‘these big flowers of mine’\n\n(95) mahũa maya makwa manene\n    ma- hũa maya  ma- akwa ma- nene\n    NC6- flower PROX.DEM6 AC6- 1SG.POS JC6- big\n    ‘these big flowers of mine’\n\nThe following two examples show that, in a noun phrase, quantifiers and adjectives are\ninterchangeable in terms of sequence:\n\n(96) mahũa makwa mothe manene\n    ma- hũa ma- akwa ma- othe ma- nene\n    NC6- flower AC6- 1SG.POS AC6- all    JC6- big\n    ‘all my big flowers’\n\nNouns and Noun Phrases 35",
+   "grammarRef": "2.2",
+   "xpReward": 5
+  },
+  {
+   "id": "2.2_slide6",
+   "lessonId": "2.2",
+   "order": 5,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(97) mahũa makwa manene mothe\n    ma- hũa ma- akwa ma- nene ma- othe\n    NC6- flower AC6- 1SG.POS JC6- big         AC6- all\n    ‘all my big flowers’\n\nThe next example below shows that order of constituents in Gĩkũyũ does not seem to be\ncompletely fixed. The order of constituents in a noun phrase is fairly flexible.\n\n(98) mahũa maya makwa mothe matano manene\n    ma- hũa maya  ma- akwa ma- othe ma- tano ma- nene\n    NC6- flower PROX.DEM6 AC6- 1SG.POS AC6- all          AC6- five AC6- big\n    ‘all five of these big flowers of mine’",
+   "grammarRef": "2.2",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 6
+}

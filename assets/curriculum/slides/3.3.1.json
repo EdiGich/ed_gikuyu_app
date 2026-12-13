@@ -1,0 +1,47 @@
+{
+ "lessonId": "3.3.1",
+ "title": "Reduplication",
+ "slides": [
+  {
+   "id": "3.3.1_slide1",
+   "lessonId": "3.3.1",
+   "order": 0,
+   "type": "concept",
+   "title": "Reduplication",
+   "contentMarkdown": "3.3.1 Reduplication\n\nAs illustrated in the examples throughout this section, reduplicated verb stems\ngenerally indicate either a decrease in intensity of action, the continuance of an action, or a\ncombination of both. Formally, the reduplicant typically consists of the first two syllables of\nthe stem, ends in a, and is then followed by the stem itself. Example (185) shows the\nreduplicant thoma- appearing before the verb stem thom ‘read’, followed by the final vowel -e.\nThis form indicates the continuance of an action (‘reading’) to a lesser degree of intensity.\n\n(184) gũthoma\n    kũ- thom -a\n   NC15- read   -FV\n   ‘to read’\n\n(185) thomathome\n    N-    ∅-     thoma- thom -e\n   1SG.SUBJ- RM.FUT- REDUP- read    -FV\n   ‘so that I will read a little more (today)’\n\nExample (186), below, is similar in form and function:\n\n(186) ambaambata\n    amba- ambat -a\n   REDUP- ascend -FV\n   ‘ascend a little’\n\nHere the reduplicant is amba-, consisting of the first two syllables of the stem ambat ‘ascend’,\nlosing the final t so that it ends in a. This form indicates a decrease in intensity of an action,\n'ascend a little' as contrasted with 'ascend'.\n\n66 Jonas Wittke",
+   "grammarRef": "3.3.1",
+   "xpReward": 5
+  },
+  {
+   "id": "3.3.1_slide2",
+   "lessonId": "3.3.1",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "Even when the final vowel of the original root is not a, the reduplicant must always end\nin a, as in the following example. Compare (187) and (188), and note that the final vowel of the\nroot is ĩ, but the reduplicant nonetheless ends in a:\n\n(187) thiĩ\n    thi -ĩ\n   go -FV\n   ‘Go!’\n\n(188) thiathia\n    thia- thi -a\n   REDUP- go -FV\n   ‘Go a little!’ / ‘Move a little!’ (as when asking someone to scoot over to make room on a\n   seat.)\n\nAs in the above example where the final vowel of the root changed from ĩ to a, some\nreduplicated verbs also involve modifications to the final vowel of the root as well as to the\nreduplicant. Other morphophonemic processes are often at work as well, as observed in the\nfollowing pair of examples:\n\n(189) irima nĩrĩrenjirwo\n    i- rima nĩ- rĩ- ra-       enj -ir    -wo\n   NC5- hole FOC- SC5- NR.PST- dig -COMPL -PV\n   ‘The hole was dug (yesterday).’\n\n(190) irima nĩrĩrenjenjirwo\n    i- rima nĩ- rĩ- ra-     enja- enj -ir       -wo\n   NC5- hole FOC- SC5- NR.PST- REDUP- dig -COMPL -PV\n   ‘The hole was deepened (yesterday).’ (Lit. ‘the hole was dug a little more.’)",
+   "grammarRef": "3.3.1",
+   "xpReward": 5
+  },
+  {
+   "id": "3.3.1_slide3",
+   "lessonId": "3.3.1",
+   "order": 2,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "In (190), the final a of reduplicated morpheme enja coalesces with the initial e of the stem enj\n‘dig’, resulting in the form enjenj, as seen in nĩrĩrenjenjirwo.\n         In cases where the initial consonant of the reduplicated stem assimilates with the 1SG\nsubject prefix N-, the assimilated consonant does not carry over to the main verb stem. That is,\nultimately, the reduplicated form does not always exactly match the stem. The below examples\nillustrate this:\n\nVerbs 67\n\n(191) cora\n    cor -a\n   draw -FV\n   ‘Draw!’\n\n(192) coracora\n    cora- cor -a\n   REDUP- draw -FV\n   ‘Draw a little!’\n\n(193) nĩnjoraga\n    nĩ- N-      cor -ag -a\n   FOC- 1SG.SUBJ- draw -IMPF -FV\n   ‘I draw (habitually).’\n\n(194) nĩnjoracoraga\n    nĩ- N-     cora- cor -ag -a\n   FOC- 1SG.SUBJ- REDUP- draw -IMPF -FV\n   ‘I draw a little (habitually).’",
+   "grammarRef": "3.3.1",
+   "xpReward": 5
+  },
+  {
+   "id": "3.3.1_slide4",
+   "lessonId": "3.3.1",
+   "order": 3,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "Reduplication is prefixal in Gĩkũyũ. That is, the reduplicated form appears to the left of the\nverb stem. It follows that any additional prefixes (e.g. 1SG subject prefix N-, as in (194) above)\naffix to the reduplicated form; any morphophonemic processes resulting from affixation will\naffect only the reduplicated form. Therefore, in (194), we see nĩnjoracoraga rather than\n*nĩnjorajoraga; the original stem remains intact. Only the reduplicated form (which appears\nfirst) takes the form jora.",
+   "grammarRef": "3.3.1",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 4
+}

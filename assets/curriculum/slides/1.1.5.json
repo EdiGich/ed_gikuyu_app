@@ -1,0 +1,17 @@
+{
+ "lessonId": "1.1.5",
+ "title": "Approximants",
+ "slides": [
+  {
+   "id": "1.1.5_slide1",
+   "lessonId": "1.1.5",
+   "order": 0,
+   "type": "minimalPair",
+   "title": "Approximants",
+   "contentMarkdown": "1.1.5 Approximants\n\n       Gĩkũyũ has two approximants: (w) and (y).\n\n(14)   wa       ‘of’ (NC3)                     ya         ‘of’ (NC9)\n       ndawa    ‘medicine’                     ruoya      ‘feather’\n       nĩwomĩte ‘it had dried’                 thayũ      ‘peace’\n\nBoth can be optionally inserted between some heterosyllabic vowels. w can insert when the\nfirst of the two vowels is u or ũ, and y can insert when the first vowel is i. The acoustic\ndifference is minimal.\n\n\n\n\n\n6 Anaí Navarro\n\n\n\n(15)   ngu.o ~ ngu.wo         ‘hippopotamus’\n       riũ.a ~ riũ.wa         ‘sun’\n       ki.a ~ ki.ya           ‘ferment!’",
+   "grammarRef": "1.1.5",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

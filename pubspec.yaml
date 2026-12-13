@@ -1,0 +1,43 @@
+name: gikuyu_app
+description: Gĩkũyũ learning app - offline-first, no sign-in, hybrid Gemini/Gemma tutor.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.6.1
+  drift: ^2.34.4
+  sqlite3_flutter_libs: ^0.5.28
+  path_provider: ^2.1.5
+  path: ^1.9.0
+  connectivity_plus: ^6.1.0
+  dio: ^5.7.0
+  device_info_plus: ^11.2.0
+  google_fonts: ^6.2.1
+  just_audio: ^0.9.42
+  google_generative_ai: ^0.4.6
+  share_plus: ^10.1.2
+  flutter_secure_storage: ^9.2.2
+  # Local inference: add ONE of flutter_gemma / llama_cpp_dart and wire it in
+  # lib/domain/tutor_engine.dart -> LocalGemmaTutorEngine._generate()
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  build_runner: ^2.4.13
+  drift_dev: ^2.34.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/audio/
+    - assets/curriculum/
+    - assets/curriculum/v1/
+    - assets/grammar/excerpts/
+    - assets/proverbs/
+    - assets/lessons/

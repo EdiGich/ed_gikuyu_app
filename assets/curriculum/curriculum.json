@@ -1,0 +1,959 @@
+{
+  "version": 1,
+  "orthography": {
+    "rules": [
+      "Use precomposed ĩ (U+0129) and ũ (U+0169), not combining tildes",
+      "Use curly apostrophe ng' (U+2019) for ng', not straight apostrophe",
+      "Never mark tone; standard orthography does not represent it",
+      "Vowel length is phonemic but not written"
+    ]
+  },
+  "units": [
+    {
+      "id": 1,
+      "titleKikuyu": "Matare ma Gĩkũyũ",
+      "titleEn": "Sounds of Gĩkũyũ",
+      "titleSw": "Sauti za Gĩkũyũ",
+      "level": "A1",
+      "lessons": [
+        {
+          "id": "u1l1",
+          "title": "The 7 Vowels",
+          "objectives": [
+            "Distinguish i/ĩ, u/ũ in minimal pairs",
+            "Pronounce all 7 vowel qualities correctly"
+          ],
+          "sourceSections": [
+            "1.2.1",
+            "1.2.2",
+            "1.2.3"
+          ],
+          "seedItems": [
+            {
+              "kikuyu": "ini",
+              "en": "liver"
+            },
+            {
+              "kikuyu": "ĩnĩ",
+              "en": "in/at/by"
+            },
+            {
+              "kikuyu": "mũno",
+              "en": "much"
+            },
+            {
+              "kikuyu": "mũnõ",
+              "en": "small (diminutive)"
+            },
+            {
+              "kikuyu": "kũra",
+              "en": "to grow old"
+            },
+            {
+              "kikuyu": "kũrã",
+              "en": "to run away"
+            },
+            {
+              "kikuyu": "mwega",
+              "en": "good/thank you"
+            },
+            {
+              "kikuyu": "mwẽga",
+              "en": "sharp/pointed"
+            }
+          ],
+          "cardTypes": [
+            "vocab",
+            "sound",
+            "grammar",
+            "phrase"
+          ],
+          "cardBudget": 16,
+          "needsNativeReview": false,
+          "dependsOn": [],
+          "teachingNotes": "Focus on minimal pairs: ini/ĩnĩ, mũno/mũnõ, kũra/kũrã, mwega/mwẽga. The dot changes the vowel quality completely."
+        },
+        {
+          "id": "u1l2",
+          "title": "Consonants & Prenasalized Sounds",
+          "objectives": [
+            "Identify prenasalized consonants mb, nd, ng, nj",
+            "Distinguish fricatives b, th, c, g, h"
+          ],
+          "sourceSections": [
+            "1.1.1",
+            "1.1.4",
+            "1.1.5"
+          ],
+          "seedItems": [
+            {
+              "kikuyu": "mbũri",
+              "en": "goat"
+            },
+            {
+              "kikuyu": "ndũri",
+              "en": "piercer"
+            },
+            {
+              "kikuyu": "njũri",
+              "en": "always gets lost"
+            },
+            {
+              "kikuyu": "ngũũri",
+              "en": "tweezer"
+            },
+            {
+              "kikuyu": "mbata",
+              "en": "duck"
+            },
+            {
+              "kikuyu": "ndoro",
+              "en": "mud"
+            },
+            {
+              "kikuyu": "njogoo",
+              "en": "rooster"
+            },
+            {
+              "kikuyu": "mbogo",
+              "en": "buffalo"
+            },
+            {
+              "kikuyu": "maitho",
+              "en": "eyes"
+            }
+          ],
+          "cardTypes": [
+            "vocab",
+            "sound",
+            "grammar"
+          ],
+          "cardBudget": 14,
+          "needsNativeReview": false,
+          "dependsOn": [
+            "u1l1"
+          ],
+          "teachingNotes": "Prenasalized consonants are single segments (mb, nd, ng, nj). Contrast with plain nasals (m, n, ny, ng') and fricatives (b, th, c, g, h)."
+        },
+        {
+          "id": "u1l3",
+          "title": "Syllable Structure & Tone Basics",
+          "objectives": [
+            "Recognize open syllable patterns (CV, CVV, CVVV)",
+            "Understand tone is phonemic but unwritten"
+          ],
+          "sourceSections": [
+            "1.3",
+            "1.4"
+          ],
+          "seedItems": [
+            {
+              "kikuyu": "i.ge.go",
+              "en": "tooth"
+            },
+            {
+              "kikuyu": "ũi.ru",
+              "en": "jealousy"
+            },
+            {
+              "kikuyu": "mbu.ra",
+              "en": "rain"
+            },
+            {
+              "kikuyu": "rĩa",
+              "en": "eat!"
+            },
+            {
+              "kikuyu": "nĩai.na.ga",
+              "en": "he/she sings"
+            },
+            {
+              "kikuyu": "mata",
+              "en": "saliva (LH tone)"
+            },
+            {
+              "kikuyu": "thũra",
+              "en": "hate (LL tone)"
+            }
+          ],
+          "cardTypes": [
+            "vocab",
+            "sound",
+            "grammar"
+          ],
+          "cardBudget": 12,
+          "needsNativeReview": false,
+          "dependsOn": [
+            "u1l2"
+          ],
+          "teachingNotes": "Gĩkũyũ allows only open syllables. Tone distinguishes meaning (e.g., thũra LL = hate, thũra LH = hate me) but is not written."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "titleKikuyu": "Matoki na Sauti Maalum",
+      "titleEn": "Consonants & Special Sounds",
+      "titleSw": "Matoki na Sauti Maalum",
+      "level": "A1",
+      "lessons": [
+        {
+          "id": "u2l1",
+          "title": "Dahl's Law & Consonant Alternations",
+          "objectives": [
+            "Apply Dahl's Law: k → g before t, k, c, th",
+            "Predict consonant alternations in noun class prefixes"
+          ],
+          "sourceSections": [
+            "1.5.1"
+          ],
+          "seedItems": [
+            {
+              "kikuyu": "guoko",
+              "en": "arm"
+            },
+            {
+              "kikuyu": "gũtara",
+              "en": "to count"
+            },
+            {
+              "kikuyu": "gĩkere",
+              "en": "calf"
+            },
+            {
+              "kikuyu": "gĩtĩ",
+              "en": "chair"
+            },
+            {
+              "kikuyu": "gacũcũ",
+              "en": "young grandchild"
+            },
+            {
+              "kikuyu": "gathugumĩra",
+              "en": "gnat"
+            }
+          ],
+          "cardTypes": [
+            "vocab",
+            "grammar",
+            "sound"
+          ],
+          "cardBudget": 12,
+          "needsNativeReview": false,
+          "dependsOn": [
+            "u1l3"
+          ],
+          "teachingNotes": "Dahl's Law: voiceless k becomes voiced g before t, k, c, th. Affects noun class prefixes kũ-, kĩ-, ka-."
+        },
+        {
+          "id": "u2l2",
+          "title": "Vowel Coalescence & Approximant Formation",
+          "objectives": [
+            "Predict vowel combinations across morpheme boundaries",
+            "Apply approximant formation (ũ→w, ĩ→y)"
+          ],
+          "sourceSections": [
+            "1.5.2",
+            "1.5.3",
+            "1.5.4"
+          ],
+          "seedItems": [
+            {
+              "kikuyu": "mai.nabu",
+              "en": "pineapples"
+            },
+            {
+              "kikuyu": "rĩi.thori",
+              "en": "tear"
+            },
+            {
+              "kikuyu": "ko:ra",
+              "en": "small frog"
+            },
+            {
+              "kikuyu": "me:kũ",
+              "en": "where are they?"
+            },
+            {
+              "kikuyu": "wa",
+              "en": "of (NC3)"
+            },
+            {
+              "kikuyu": "ya",
+              "en": "of (NC9)"
+            }
+          ],
+          "cardTypes": [
+            "vocab",
+            "grammar",
+            "sound"
+          ],
+          "cardBudget": 14,
+          "needsNativeReview": false,
+          "dependsOn": [
+            "u2l1"
+          ],
+          "teachingNotes": "Vowel coalescence rules: a+ũ=o:, a+ĩ=e:, a+e=e:, a+o=o:, e+ĩ=e:, ũ+u=u:, ũ+o=uo, ĩ+u=iu. Exceptions in demonstratives."
+        },
+        {
+          "id": "u2l3",
+          "title": "Nasal Prefix N- Assimilation",
+          "objectives": [
+            "Predict N- prefix assimilation before consonants",
+            "Identify exceptions in borrowed words"
+          ],
+          "sourceSections": [
+            "1.5.5"
+          ],
+          "seedItems": [
+            {
+              "kikuyu": "mbuku",
+              "en": "book"
+            },
+            {
+              "kikuyu": "ngathĩti",
+              "en": "newspaper"
+            },
+            {
+              "kikuyu": "njata",
+              "en": "star"
+            },
+            {
+              "kikuyu": "thibitarĩ",
+              "en": "hospital"
+            },
+            {
+              "kikuyu": "nduka",
+              "en": "store"
+            },
+            {
+              "kikuyu": "ngari",
+              "en": "car"
+            },
+            {
+              "kikuyu": "bunda",
+              "en": "donkey (exception)"
+            },
+            {
+              "kikuyu": "cukuru",
+              "en": "school (exception)"
+            }
+          ],
+          "cardTypes": [
+            "vocab",
+            "grammar",
+            "sound"
+          ],
+          "cardBudget": 16,
+          "needsNativeReview": false,
+          "dependsOn": [
+            "u2l2"
+          ],
+          "teachingNotes": "N- assimilates: N+b=mb, N+g=ng, N+c=nj, N+th=th, N+h=h, N+t=nd, N+k=ng, N+r=nd, N+n=n, N+ny=ny, N+m=m. Before vowels: N+V=njV, N+VN=nyVN. Exceptions for borrowed words."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "titleKikuyu": "Ngeli 1-2: Andũ",
+      "titleEn": "Noun Classes 1-2: People",
+      "titleSw": "Ngeli 1-2: Watu",
+      "level": "A1",
+      "lessons": [
+        {
+          "id": "u3l1",
+          "title": "Class 1/2: Human Nouns & Prefixes",
+          "objectives": [
+            "Form singular/plural with mũ-/a- prefixes",
+            "Apply correct subject concord (a-/ma-)"
+          ],
+          "sourceSections": [
+            "2.1.1.1"
+          ],
+          "seedItems": [
+            {
+              "kikuyu": "mũndũ",
+              "en": "person"
+            },
+            {
+              "kikuyu": "andũ",
+              "en": "people"
+            },
+            {
+              "kikuyu": "mwarĩ",
+              "en": "daughter"
+            },
+            {
+              "kikuyu": "arĩ",
+              "en": "daughters"
+            },
+            {
+              "kikuyu": "mũtimia",
+              "en": "woman"
+            },
+            {
+              "kikuyu": "atĩmia",
+              "en": "women"
+            },
+            {
+              "kikuyu": "mũrimi",
+              "en": "farmer"
+            },
+            {
+              "kikuyu": "arimi",
+              "en": "farmers"
+            }
+          ],
+          "cardTypes": [
+            "vocab",
+            "noun_class",
+            "grammar"
+          ],
+          "cardBudget": 14,
+          "needsNativeReview": false,
+          "dependsOn": [
+            "u2l3"
+          ],
+          "teachingNotes": "Class 1: mũ- + stem (sg), Class 2: a- + stem (pl). Some kinship terms are Class 1a/2a with no prefix (baba, tata). Subject concord: SC1=a-, SC2=ma-."
+        },
+        {
+          "id": "u3l2",
+          "title": "Classes 3/4 & 5/6: Nature & Plants",
+          "objectives": [
+            "Distinguish mũ-/mĩ- (3/4) and rĩ-/ma- (5/6) pairs",
+            "Identify semantic tendencies: landscape/nature (3/4), plants (5/6)"
+          ],
+          "sourceSections": [
+            "2.1.1.2",
+            "2.1.1.3"
+          ],
+          "seedItems": [
+            {
+              "kikuyu": "mũri",
+              "en": "root"
+            },
+            {
+              "kikuyu": "mĩri",
+              "en": "roots"
+            },
+            {
+              "kikuyu": "mũaki",
+              "en": "fire"
+            },
+            {
+              "kikuyu": "mĩaki",
+              "en": "fires"
+            },
+            {
+              "kikuyu": "rĩinabu",
+              "en": "pineapple"
+            },
+            {
+              "kikuyu": "mainabu",
+              "en": "pineapples"
+            },
+            {
+              "kikuyu": "ihũa",
+              "en": "flower"
+            },
+            {
+              "kikuyu": "mahũa",
+              "en": "flowers"
+            }
+          ],
+          "cardTypes": [
+            "vocab",
+            "noun_class",
+            "grammar"
+          ],
+          "cardBudget": 14,
+          "needsNativeReview": false,
+          "dependsOn": [
+            "u3l1"
+          ],
+          "teachingNotes": "Class 3: mũ-, Class 4: mĩ-. Class 5: rĩ-/i-, Class 6: ma-. Class 6 is a productive plural for many classes. Class 5 rĩ- before vowels, i- before consonants."
+        },
+        {
+          "id": "u3l3",
+          "title": "Classes 7/8, 9/10, 11: Augmentatives, Animals, Strings",
+          "objectives": [
+            "Use kĩ-/gĩ- (7) and ci-/i- (8) for augmentatives",
+            "Recognize N- prefix for animals (9/10)",
+            "Identify rũ- (11) for string-like objects"
+          ],
+          "sourceSections": [
+            "2.1.1.4",
+            "2.1.1.5",
+            "2.1.1.6"
+          ],
+          "seedItems": [
+            {
+              "kikuyu": "kĩimba",
+              "en": "corpse"
+            },
+            {
+              "kikuyu": "cimba",
+              "en": "corpses"
+            },
+            {
+              "kikuyu": "kĩboko",
+              "en": "whip"
+            },
+            {
+              "kikuyu": "iboko",
+              "en": "whips"
+            },
+            {
+              "kikuyu": "mbata",
+              "en": "duck"
+            },
+            {
+              "kikuyu": "nyamũ",
+              "en": "animal"
+            },
+            {
+              "kikuyu": "ruoya",
+              "en": "feather"
+            },
+            {
+              "kikuyu": "njoya",
+              "en": "feathers"
+            }
+          ],
+          "cardTypes": [
+            "vocab",
+            "noun_class",
+            "grammar"
+          ],
+          "cardBudget": 16,
+          "needsNativeReview": false,
+          "dependsOn": [
+            "u3l2"
+          ],
+          "teachingNotes": "Class 7/8: augmentatives (kĩ-/gĩ-, ci-/i-). Class 9/10: N- prefix for animals, body parts, borrowings. Class 11: rũ- for string-like objects (plural in 10 or 6)."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "titleKikuyu": "Ngeli 12-17: Diminutives, Abstracts, Locatives",
+      "titleEn": "Noun Classes 12-17: Diminutives, Abstracts, Locatives",
+      "titleSw": "Ngeli 12-17",
+      "level": "A1",
+      "lessons": [
+        {
+          "id": "u4l1",
+          "title": "Classes 12/13: Diminutives",
+          "objectives": [
+            "Form diminutives with ka-/ga- (12) and tũ- (13)",
+            "Distinguish inherent vs. derived diminutives"
+          ],
+          "sourceSections": [
+            "2.1.1.7",
+            "2.1.4.1"
+          ],
+          "seedItems": [
+            {
+              "kikuyu": "kahiu",
+              "en": "knife"
+            },
+            {
+              "kikuyu": "tũhiu",
+              "en": "knives"
+            },
+            {
+              "kikuyu": "kahĩĩ",
+              "en": "little boy"
+            },
+            {
+              "kikuyu": "tũhĩĩ",
+              "en": "little boys"
+            },
+            {
+              "kikuyu": "gakwa",
+              "en": "small yam"
+            },
+            {
+              "kikuyu": "tũkwa",
+              "en": "small yams"
+            }
+          ],
+          "cardTypes": [
+            "vocab",
+            "noun_class",
+            "grammar"
+          ],
+          "cardBudget": 12,
+          "needsNativeReview": false,
+          "dependsOn": [
+            "u3l3"
+          ],
+          "teachingNotes": "Class 12: ka-/ga-, Class 13: tũ-. Used for diminutives of any noun. Inherent diminutives (kahĩĩ 'little boy') also exist."
+        },
+        {
+          "id": "u4l2",
+          "title": "Classes 14/15: Abstracts & Infinitives",
+          "objectives": [
+            "Recognize Class 14 (Ø-) for abstract concepts",
+            "Use Class 15 (kũ-/gũ-) for body parts & infinitives"
+          ],
+          "sourceSections": [
+            "2.1.1.8",
+            "2.1.1.9"
+          ],
+          "seedItems": [
+            {
+              "kikuyu": "thiriti",
+              "en": "friendship"
+            },
+            {
+              "kikuyu": "mothiriti",
+              "en": "friendships"
+            },
+            {
+              "kikuyu": "wendi",
+              "en": "wish"
+            },
+            {
+              "kikuyu": "cukari",
+              "en": "sugar"
+            },
+            {
+              "kikuyu": "gũtũ",
+              "en": "ear"
+            },
+            {
+              "kikuyu": "matũ",
+              "en": "ears"
+            },
+            {
+              "kikuyu": "kũgũa",
+              "en": "to fall"
+            },
+            {
+              "kikuyu": "gũtheka",
+              "en": "to laugh"
+            }
+          ],
+          "cardTypes": [
+            "vocab",
+            "noun_class",
+            "grammar"
+          ],
+          "cardBudget": 14,
+          "needsNativeReview": false,
+          "dependsOn": [
+            "u4l1"
+          ],
+          "teachingNotes": "Class 14: Ø- prefix, abstract concepts (often start with ũ). Class 15: kũ-/gũ- for body parts and verbal infinitives. Plural of both is Class 6 (ma-)."
+        },
+        {
+          "id": "u4l3",
+          "title": "Classes 16/17: Locatives",
+          "objectives": [
+            "Use ha- (16) for definite locations",
+            "Use kũ-/gũ- (17) for indefinite locations"
+          ],
+          "sourceSections": [
+            "2.1.1.10"
+          ],
+          "seedItems": [
+            {
+              "kikuyu": "handũ",
+              "en": "place (definite)"
+            },
+            {
+              "kikuyu": "kũndũ",
+              "en": "place (indefinite)"
+            }
+          ],
+          "cardTypes": [
+            "vocab",
+            "noun_class",
+            "grammar"
+          ],
+          "cardBudget": 8,
+          "needsNativeReview": false,
+          "dependsOn": [
+            "u4l2"
+          ],
+          "teachingNotes": "Only two nouns: handũ (definite) and kũndũ (indefinite). Used in locative clauses with associative constructions."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "titleKikuyu": "Mĩambo: Ngeli na Mĩendero",
+      "titleEn": "Verbs: Concord & Tense",
+      "titleSw": "Mĩambo: Ngeli na Tense",
+      "level": "A2",
+      "lessons": [
+        {
+          "id": "u5l1",
+          "title": "Subject Concord & Person Markers",
+          "objectives": [
+            "Apply person markers (N-, tũ-, ũ-, mũ-) and noun class SC",
+            "Distinguish SC from OC prefixes"
+          ],
+          "sourceSections": [
+            "3.2.2"
+          ],
+          "seedItems": [
+            {
+              "kikuyu": "nĩainaga",
+              "en": "he/she sings (habitually)"
+            },
+            {
+              "kikuyu": "nĩndĩrora",
+              "en": "I am running away"
+            },
+            {
+              "kikuyu": "tũtiũkaga",
+              "en": "we don't come (habitually)"
+            },
+            {
+              "kikuyu": "arĩmaga",
+              "en": "he/she grew pears"
+            }
+          ],
+          "cardTypes": [
+            "vocab",
+            "grammar",
+            "phrase"
+          ],
+          "cardBudget": 12,
+          "needsNativeReview": false,
+          "dependsOn": [
+            "u4l3"
+          ],
+          "teachingNotes": "1SG: N- (surfaces as ndĩ- before ra-), 1PL: tũ-, 2SG: ũ-, 2PL: mũ-. Noun class SC matches noun class (Table 20). 3rd person uses noun class SC, not person markers."
+        },
+        {
+          "id": "u5l2",
+          "title": "Tense System: 7 Tenses",
+          "objectives": [
+            "Distinguish Remote/Near/Current Past, Present, Future",
+            "Understand tense+aspect combinations"
+          ],
+          "sourceSections": [
+            "3.2.4"
+          ],
+          "seedItems": [
+            {
+              "kikuyu": "nĩnjũkaga",
+              "en": "I come (habitually)"
+            },
+            {
+              "kikuyu": "nĩndĩroka",
+              "en": "I am coming"
+            },
+            {
+              "kikuyu": "nĩaro:kire",
+              "en": "he/she came early this morning"
+            },
+            {
+              "kikuyu": "nĩaro:kire",
+              "en": "he/she came yesterday (different tone)"
+            }
+          ],
+          "cardTypes": [
+            "vocab",
+            "grammar",
+            "phrase"
+          ],
+          "cardBudget": 14,
+          "needsNativeReview": false,
+          "dependsOn": [
+            "u5l1"
+          ],
+          "teachingNotes": "7 tenses: Remote Past (a-), Near Past (ra-), Current Past (kũ-/a-), Current Present (∅/ka-), Current Future (kũ-), Near Future (rĩĩ-), Remote Future (kaa-). Tone distinguishes some pairs (e.g., nĩaro:kire HHLH vs HHHL)."
+        },
+        {
+          "id": "u5l3",
+          "title": "Negation & Imperatives",
+          "objectives": [
+            "Form negatives with nd- (single vowel SC) or ti- (CV SC)",
+            "Form imperative (verb stem + -a)"
+          ],
+          "sourceSections": [
+            "3.2.3",
+            "6.4"
+          ],
+          "seedItems": [
+            {
+              "kikuyu": "ndũthiaga",
+              "en": "you don't go (habitually)"
+            },
+            {
+              "kikuyu": "ndaroka",
+              "en": "he/she is not coming"
+            },
+            {
+              "kikuyu": "tũtiũkaga",
+              "en": "we don't come"
+            },
+            {
+              "kikuyu": "ina",
+              "en": "sing! (imperative)"
+            },
+            {
+              "kikuyu": "thiĩ",
+              "en": "go!"
+            }
+          ],
+          "cardTypes": [
+            "vocab",
+            "grammar",
+            "phrase"
+          ],
+          "cardBudget": 12,
+          "needsNativeReview": false,
+          "dependsOn": [
+            "u5l2"
+          ],
+          "teachingNotes": "Negative formative: nd- before single-vowel SC (N-, ũ-, a-), ti- after CV SC (tũ-, mũ-, ma-). Imperative = stem + -a (e.g., ina 'sing!')."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "titleKikuyu": "Mĩambo: Mĩendero ya Kĩambĩrĩria",
+      "titleEn": "Verbs: Aspect, Voice & Complex Constructions",
+      "titleSw": "Mĩambo: Aspect, Voice & Complex Constructions",
+      "level": "A2",
+      "lessons": [
+        {
+          "id": "u6l1",
+          "title": "Aspect: Perfective vs Imperfective",
+          "objectives": [
+            "Distinguish -ag (habitual/imperfective) vs -ĩt (perfect) vs -ir (completive)",
+            "Use progressive (unmarked) and processual -ĩr"
+          ],
+          "sourceSections": [
+            "3.4.7"
+          ],
+          "seedItems": [
+            {
+              "kikuyu": "arĩmaga",
+              "en": "he grew pears (habitual)"
+            },
+            {
+              "kikuyu": "nĩagũthiĩte",
+              "en": "he had gone (perfect)"
+            },
+            {
+              "kikuyu": "nĩainire",
+              "en": "he sang (completive)"
+            },
+            {
+              "kikuyu": "nĩmaraina",
+              "en": "they are singing (progressive)"
+            },
+            {
+              "kikuyu": "nĩndĩrathambĩra",
+              "en": "I am swimming (processual)"
+            }
+          ],
+          "cardTypes": [
+            "vocab",
+            "grammar",
+            "phrase"
+          ],
+          "cardBudget": 14,
+          "needsNativeReview": false,
+          "dependsOn": [
+            "u5l3"
+          ],
+          "teachingNotes": "-ag = habitual/imperfective, -ĩt = perfect (current relevance), -ir = completive, unmarked = progressive, -ĩr = processual (persistive events like swimming). Perfect always followed by -e, completive by -e."
+        },
+        {
+          "id": "u6l2",
+          "title": "Voice: Causative, Applicative, Reversive, Middle",
+          "objectives": [
+            "Form causatives with -ith (usually + transitivizer -i)",
+            "Apply applicative -ĩr for benefactive",
+            "Use reversive -ũr/-ũk and middle -ĩk"
+          ],
+          "sourceSections": [
+            "3.4.3",
+            "3.4.4",
+            "3.4.5",
+            "3.4.6"
+          ],
+          "seedItems": [
+            {
+              "kikuyu": "gakĩgũithia",
+              "en": "he dropped the bicycle (causative)"
+            },
+            {
+              "kikuyu": "nĩndĩramũthurĩra",
+              "en": "I am electing for him (applicative)"
+            },
+            {
+              "kikuyu": "hingũra",
+              "en": "open! (reversive of hinga)"
+            },
+            {
+              "kikuyu": "hingũka",
+              "en": "come open (reversive + middle)"
+            },
+            {
+              "kikuyu": "nĩethambirie",
+              "en": "he washed himself (middle)"
+            }
+          ],
+          "cardTypes": [
+            "vocab",
+            "grammar",
+            "phrase"
+          ],
+          "cardBudget": 14,
+          "needsNativeReview": false,
+          "dependsOn": [
+            "u6l1"
+          ],
+          "teachingNotes": "Causative -ith (+ transitivizer -i). Applicative -ĩr (benefactive). Reversive -ũr (hinga→hingũra 'open'). Middle -ĩk (gĩtĩ nĩkĩraunĩka 'chair is breaking'). Reversive+middle imbricated as -ũk (hinga→hingũka 'come open')."
+        },
+        {
+          "id": "u6l3",
+          "title": "Clause Combining: Relatives, Complements, Adverbials",
+          "objectives": [
+            "Form relative clauses with relative pronouns (ũrĩa, ĩrĩa, etc.)",
+            "Use associative construction for possession/location",
+            "Form adverbial clauses (time, condition, purpose)"
+          ],
+          "sourceSections": [
+            "7.1",
+            "7.2",
+            "7.3"
+          ],
+          "seedItems": [
+            {
+              "kikuyu": "mwarĩ wa maitũ",
+              "en": "my sister (lit. daughter of my mother)"
+            },
+            {
+              "kikuyu": "rungu rũa metha",
+              "en": "under the table"
+            },
+            {
+              "kikuyu": "nyamũ ĩrĩa nĩ mũthaka",
+              "en": "the animal that is beautiful"
+            }
+          ],
+          "cardTypes": [
+            "vocab",
+            "grammar",
+            "phrase"
+          ],
+          "cardBudget": 12,
+          "needsNativeReview": false,
+          "dependsOn": [
+            "u6l2"
+          ],
+          "teachingNotes": "Associative: prefix a with AC (wa, ya, rĩa, ma, kĩa, cia, rũa, tũa, ha, kũa). Relative pronouns: AC + rĩa (ũrĩa, ĩrĩa, etc.). Adverbial clauses: kũrĩ 'when', nĩkũ 'if', gũcoka 'after'."
+        }
+      ]
+    }
+  ]
+}

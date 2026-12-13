@@ -1,0 +1,17 @@
+{
+ "lessonId": "1.2",
+ "title": "Vowels",
+ "slides": [
+  {
+   "id": "1.2_slide1",
+   "lessonId": "1.2",
+   "order": 0,
+   "type": "concept",
+   "title": "Vowels",
+   "contentMarkdown": "1.2 Vowels",
+   "grammarRef": "1.2",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

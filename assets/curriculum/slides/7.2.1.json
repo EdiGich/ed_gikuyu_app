@@ -1,0 +1,77 @@
+{
+ "lessonId": "7.2.1",
+ "title": "Finite Indicative (S-like) Complement Clauses",
+ "slides": [
+  {
+   "id": "7.2.1_slide1",
+   "lessonId": "7.2.1",
+   "order": 0,
+   "type": "concept",
+   "title": "Finite Indicative (S-like) Complement Clauses",
+   "contentMarkdown": "7.2.1 Finite Indicative (S-like) Complement Clauses\n\nThe first type of complement clause in Gĩkũyũ that will be described here is the fully\nfinite indicative complement. These complements are the least grammatically integrated with\nthe matrix verb. Since they are fully finite, they can be independent of the matrix verb in\nterms of both tense and aspect and have subjects that are different from the subject of the\nmatrix verb.\n        Finite complement clauses can optionally be preceded by the complementizer atĩ. Both\n(492) and (493) are grammatical, because the presence as in (492) or absence as in (493) of this\ncomplementizer is not grammatically determined. Further research is needed to determine\nwhat factors (e.g., the pragmatic status of the information contained in the complement)\ncorrelate with the use or non-use of this complementizer.\n\n(492) mũtimia agwĩtĩkĩtie [atĩ mũthuri nĩayire ngũkũ].\n    mũ- timia a- kũ-    ĩtĩk -ĩt -i       -e [atĩ mũ- thuri\n   NC1- woman SC1- CR.PST- believe -PERF -TRNS -FV COMP NC1- man\n   nĩ- a- Ø-        iy    -ir     -e N- gũkũ]\n   FOC- SC1- CR.PST- steal -COMPL -FV NC9- chicken.\n   ‘The woman believed (today) that the man stole the chicken.’",
+   "grammarRef": "7.2.1",
+   "xpReward": 5
+  },
+  {
+   "id": "7.2.1_slide2",
+   "lessonId": "7.2.1",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(493) mũtimia agwĩtĩkĩtie [mũthuri nĩayire ngũkũ].\n    mũ- timia a- kũ-    ĩtĩk -ĩt -i      -e [mũ- thuri\n   NC1- woman SC1- CR.PST- believe -PRF -TRNS -FV NC1- man\n   nĩ- a- Ø-        iy    -ir   -e N- gũkũ]\n   FOC- SC1- CR.PST- steal -IMPF -FV NC9- chicken\n   ‘The woman believed (today) the man stole the chicken.’\n\nObject Complements 151\n\nThe types of verbs that can serve as the matrix verb for finite complement clauses primarily\ninclude verbs of utterance, perception, and cognition. Finite complement clauses are\nexemplified in (494) and (495) below, and examples (496)-(497) show that these complement\nclauses can stand on their own and are thus S-like, since they are fully-fledged independent\nmain clauses on their own terms.\n\n(494) mũtimia aiguire [atĩ mũthuri nĩakũiya ngũkũ].\n    mũ- timia a- Ø-     igu -ir -e [atĩ mũ- thuri nĩ- a- kũ-               iy   -a N- gũkũ]\n   NC1- woman SC1- CR.PST- hear -IMPF -FV COMP NC1- man FOC- SC1- CR.FUT- steal -FV NC9- chicken\n   ‘The woman heard that the man will steal the chicken.’",
+   "grammarRef": "7.2.1",
+   "xpReward": 5
+  },
+  {
+   "id": "7.2.1_slide3",
+   "lessonId": "7.2.1",
+   "order": 2,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(495) mũtimia agwĩcirĩtie [atĩ kagui kaiyire ngũkũ].\n    mũ- timia a- kũ-    ĩcir -ĩt -i       e atĩ [ka- gui\n   NC1- woman SC1- CR.PST- think -PERF -TRNS -FV COMP NC12- dog\n   nĩ- ka- Ø-        iy   -ir     -e N- gũkũ]\n   FOC- SC12- CR.PST- steal -COMPL -FV NC9- chicken\n   ‘The woman had thought the little dog stole a chicken (today). (But it wasn’t true.)’\n\n(496) mũthuri nĩakũiya ngũkũ.\n    mũ- thuri nĩ- a- kũ-   iy -a N- gũkũ\n   NC1- man FOC- SC1- CR.FUT- steal -FV NC9- chicken\n   ‘The man will steal a chicken (today).’\n\n(497) kagui kaiyire ngũkũ.\n    ka- gui nĩ- ka- Ø-     iy       -ir     -e N- gũkũ\n   NC12- dog FOC- SC12- CR.PST- steal -COMPL -FV NC9- chicken\n   ‘The little dog stole a chicken (today).’",
+   "grammarRef": "7.2.1",
+   "xpReward": 5
+  },
+  {
+   "id": "7.2.1_slide4",
+   "lessonId": "7.2.1",
+   "order": 3,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "As examples (494) and (495) demonstrate, the predicate of finite indicative complements can\nbe independent of the matrix verb in both tense and aspect and have subjects that are\ndifferent from the subject of the matrix verb. In (494), the matrix verb igua ‘hear’ is unmarked\nfor tense (and thus is in the current past) and is marked for the completive aspect with the\nsuffix -ir. This TAM marking on the matrix verb is different from that of the complement verb,\niya ‘steal’, which is marked for current future tense with the prefix kũ- and has no aspect\nmarking. The subject of the matrix verb mũtimia ‘woman’ is also different from the subject of\nthe complement verb mũthuri ‘man’. Similarly, in (495), the matrix verb gwĩcira ‘think’ is\nunmarked for tense (and thus is in the current past) and is marked for the perfect aspect with\nthe suffix -ĩt. In this case, the complement verb iya ‘steal’ has the same tense as the matrix\nverb; however, it is marked for a different aspect with the completive suffix -ir. The subject of\n\n152 Lisa Jeon",
+   "grammarRef": "7.2.1",
+   "xpReward": 5
+  },
+  {
+   "id": "7.2.1_slide5",
+   "lessonId": "7.2.1",
+   "order": 4,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "the matrix verb mũtimia ‘woman’ also differs from the subject of the complement verb kagui\n‘little dog.’\n         Direct quotation is accomplished by using a quotative verb, e.g. uga ‘say’, followed by a\nfinite complement clause (the utterance) with no complementizer. This is exemplified in (498)\nand (499).\n\n(498) mũtimia augire, [“nĩnjiyire ngũkũ.”]\n    mũ- timia a- Ø-     ug -ir      -e\n    NC1- woman SC1- CR.PST- say -COMPL -FV\n    nĩ- N-          Ø-        iy    -ir   -e N- gũkũ\n    FOC- 1SG.SUBJ- CR.PST- steal -COMPL -FV NC9- chicken\n    ‘The woman said (today), “I stole the chicken (today).”\n\n(499) mũtimia augire, [“iya ngũkũ!”]\n    mũ- timia a- Ø-      ug -ir    -e iy            -a N- gũkũ\n    NC1- woman SC1- CR.PST- say -COMPL -FV steal -FV NC9- chicken\n    ‘The woman said, “Steal the chicken!”’\n\nIndirect quotation is accomplished by using a finite complement clause as in (500)-(501) and\nmay be optionally preceded by a complementizer as in (501).",
+   "grammarRef": "7.2.1",
+   "xpReward": 5
+  },
+  {
+   "id": "7.2.1_slide6",
+   "lessonId": "7.2.1",
+   "order": 5,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(500) Lisa anjĩra [nyuma na kĩrathi nake thaa inyanya].\n    Lisa a- Ø-      N-    ĩr -a N-        uma na kĩ- rathi nake\n    PROP SC1- CR.PST- 1SG.OBJ- tell -FV 1SG.SUBJ- COP.BRP with NC7- class NC1.POS\n    thaa     i-   nyanya\n    NC9.hour AC9- eight\n    ‘Lisa then told me I had a class with her at 22.’\n\n(501) cibũ anjĩra [atĩ nĩakũndũmĩra dokiumeniti ya mũcemanio wa ikotuarithimu].\n    cibũ  a- Ø-        N-     ĩr -a atĩ nĩ- a- kũ-     N-     dũm -ĩr -a\n    NC1.chief SC1- CR.PST- 1SG.OBJ- tell -FV COMP FOC- SC1- CR.FUT- 1SG.OBJ- send -APP -FV\n    dokiumeniti ĩ-        a        mũ- cemanio ũ- a        ikotuarithimu\n    NC9.document AC9- ASSOC NC3- meeting       AC3- ASSOC NC9.ecotourism\n    ‘The chief told me that he would send me the document of the ecotourism meeting.’\n\nComplements may be embedded within other complements as illustrated in (502).\n\n2\n In the Gĩkũyũ manner of telling time, the ‘zero’ hour of the day is (English) 6am. Thus the eighth hour in this\nexample corresponds to 2:00pm.\n\nObject Complements 153",
+   "grammarRef": "7.2.1",
+   "xpReward": 5
+  },
+  {
+   "id": "7.2.1_slide7",
+   "lessonId": "7.2.1",
+   "order": 6,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(502) augire [“ndaugire [atĩ ndona [atĩ mwarĩ wakwa nĩaratuĩkire mũtimia.”]]]\n    a- Ø-     ug -ir   -e N- a- ug -ir         -e atĩ N- Ø-       on -a\n   SC1- CR.PST- say -COMPL -FV 1SG- PST- say -COMPL -FV COMP 1SG- CR.PST- see -FV\n   atĩ     mũ- arĩ      ũ- akwa nĩ- a- ra-           tuĩk   -ir      -e mũ- timia\n   COMP NC1- daughter AC1- 1SG.POS FOC- SC1- NR.PST- become -COMPL -FV NC1- woman\n   ‘She said, “I said that I saw that my daughter had become a woman.”’",
+   "grammarRef": "7.2.1",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 7
+}

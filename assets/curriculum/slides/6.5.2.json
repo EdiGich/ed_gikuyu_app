@@ -1,0 +1,37 @@
+{
+ "lessonId": "6.5.2",
+ "title": "Topicalization",
+ "slides": [
+  {
+   "id": "6.5.2_slide1",
+   "lessonId": "6.5.2",
+   "order": 0,
+   "type": "concept",
+   "title": "Topicalization",
+   "contentMarkdown": "6.5.2 Topicalization\n\nFollowing are two examples of ‘as for’ topicalizations. In each case, the topicalized\nconstituent (an object and a verb, respectively, in the following two examples) occurs at the\nbeginning of the clause and is preceded by the topic marker harĩ. This topic marker may be\nanalyzable as the class 16 definite locative prefix ha- plus the copula stem rĩ. Our consultant\nspontaneously offered the gloss “the way things are” for harĩ (i.e. ha- indexes the known\ndiscourse universe, and the copula rĩ gives a locative sense; i.e. “it is in the known discourse\nuniverse that such and such thing is this way”).\n\n(462) Object topicalization\n    harĩ maembe nĩndĩmendete mũno\n    ha- rĩ ma- embe nĩ- N-      ma- end -et              -e mũno\n   NC16- COP NC6- mango FOC- 1SG.SUBJ- OC6- like -PERF -FV very\n   ‘As for mangos, I like them very much.’\n\n136 Robert Englebretson",
+   "grammarRef": "6.5.2",
+   "xpReward": 5
+  },
+  {
+   "id": "6.5.2_slide2",
+   "lessonId": "6.5.2",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "In this example, maembe ‘mangos’ is preceded by harĩ and topicalized in the first position of the\nclause. The rest of the clause comments on this topic, namely that the speaker likes them.\nUnlike in unmarked main clauses where object concord markers are not allowed if there is an\nobject NP in the clause, the object concord marker is in fact present here, to index the identity\nof the topic. This is considered a form of left dislocation, since the full NP precedes the clause\ncore, and is co-indexed on the verb as a copy. The following example shows that verbs can be\ntopicalized as well.\n\n(463) Infinitive topicalization\n    harĩ kũruga ndugaga o muthenya\n    ha- rĩ kũ- rug -a N-        rug -ag -a o             mu- thenya\n   NC16- COP NC15- cook -FV 1SG.SUBJ- cook -HAB -FV every NC3- day\n   ‘As for cooking, I (do it) every day.’ (Lit. ‘As for cooking, I cook every day.’)\n\nHere, the infinitive (NC15) form of the verb is topicalized, occurring clause initially preceded by\nthe topicalizer harĩ. Just as in the infinitive focus construction shown in (460) and (461), the\nclause core contains a finite form of the verb (i.e. the verb is copied rather than being replaced\nby a pro-form.)\n\n137",
+   "grammarRef": "6.5.2",
+   "xpReward": 5
+  },
+  {
+   "id": "6.5.2_slide3",
+   "lessonId": "6.5.2",
+   "order": 2,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "Chapter 7\n                                   Clause Combining\n\nThis chapter presents an overview of clause combining in Gĩkũyũ. 7.1 explores relative\nclauses, which are clauses that modify noun phrases. 7.2 discusses object complements, clauses\nwhich are embedded inside a main clause as an object argument. 7.3 deals with adverbial\nclauses and related constructions that situate a clause in time, place, manner, etc, or indicate\nother types of overt rhetorical relations between clauses.",
+   "grammarRef": "6.5.2",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 3
+}

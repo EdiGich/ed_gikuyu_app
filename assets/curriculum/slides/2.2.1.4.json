@@ -1,0 +1,27 @@
+{
+ "lessonId": "2.2.1.4",
+ "title": "Relative Pronouns",
+ "slides": [
+  {
+   "id": "2.2.1.4_slide1",
+   "lessonId": "2.2.1.4",
+   "order": 0,
+   "type": "concept",
+   "title": "Relative Pronouns",
+   "contentMarkdown": "2.2.1.4 Relative Pronouns\n\nAnother type of pronoun is the relative pronoun. Relative pronouns are used to\nrelativize nouns. Relative pronouns are formed by adding the relevant agreement class prefix\nto the relative stem rĩa. For classes 8 and 10, vowel harmony occurs and the ĩ in the stem is\nraised to i. The following table shows the forms of the relative pronoun for person and number\ncombinations, and all noun classes.\n\nTable 10: Relative pronouns\n\nCLASS        REL. PRONOUN   CLASS     REL. PRONOUN\n                      1            ũrĩa           10        iria\n                      2            arĩa           11        rũrĩa\n                      3            ũrĩa           12        karĩa\n                      4            ĩrĩa           13        tũrĩa\n                      5            rĩrĩa          14        ũrĩa\n                      6            marĩa          15        kũrĩa\n                      7            kĩrĩa          16        harĩa\n                      8            iria           17        kũrĩa\n                      9            ĩrĩa",
+   "grammarRef": "2.2.1.4",
+   "xpReward": 5
+  },
+  {
+   "id": "2.2.1.4_slide2",
+   "lessonId": "2.2.1.4",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "As can be seen from section 2.2.3, the relative pronouns have the same orthography as the\ndistal demonstratives. However, the two are distinguished in spoken Gĩkũyũ by vowel length,\nas the first syllable of the relative pronouns is a short vowel, while the first syllable of the\ndistal demonstratives is a long vowel.\n        Examples of relative pronouns can be found in section 7.1.2.\n\n40 Jessica Li",
+   "grammarRef": "2.2.1.4",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 2
+}

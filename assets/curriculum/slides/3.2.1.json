@@ -1,0 +1,37 @@
+{
+ "lessonId": "3.2.1",
+ "title": "Focus Particle",
+ "slides": [
+  {
+   "id": "3.2.1_slide1",
+   "lessonId": "3.2.1",
+   "order": 0,
+   "type": "concept",
+   "title": "Focus Particle",
+   "contentMarkdown": "3.2.1 Focus Particle\n\nThe focus particle nĩ- appears in first position in finite verbs. It serves to pragmatically\nmark (Payne, 1997: 268) or raise the pragmatic status of a verb or clause. Other sentence\nconstituents can be focused as well; in such cases there is no focus particle on the verb (see\nsection 6.5.1). The following examples show functions of the (verbal) focus particle in\ndescribing the events of an elicited “Pear Story” (see Appendix B).\n\n(148) nĩhokire kahĩĩ\n    nĩ- ha- ũk -ir          -e ka- hĩĩ\n   FOC- SC16- come -COMPL -FV NC12- boy\n   ‘There came a little boy (before yesterday).’\n\n(149) nĩguo tũhĩĩ twacokire\n    nĩ- guo tũ- hĩĩ tũ- a-            cok    -ir   -e\n   FOC- thus NC13- boy SC13- RM.PST- return -COMPL -FV\n   ‘That is when the boys returned (before yesterday).’\n\nIn (148), nĩ- focuses indefinite place as a presentative; in (149), nĩ focuses the moment of return.\nIn a narrative such as a pear story, where the consultant is describing sequences of events, the\nfocus particle is often used in conjunction with the introduction of new referents:\n\n(150) gagĩcemania\n    ka- kĩ- cem          -an    -i     -a\n   SC12- SEQ- cross.paths -RECIP -TRNS -FV\n   ‘He crossed paths’",
+   "grammarRef": "3.2.1",
+   "xpReward": 5
+  },
+  {
+   "id": "3.2.1_slide2",
+   "lessonId": "3.2.1",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "na tũhĩĩ tũngĩ tũtatũ\n   na tũ- hĩĩ tũ- ngĩ tũ- tatũ\n   with NC13- boy AC13- other AC13- three\n   ‘with three other little boys.’\n\n54 Jonas Wittke\n\ntũhĩĩ tũu nĩgwa—nĩtwahĩ--\n   tũ- hĩĩ tũ- u       nĩ- gwa-- nĩ- twahĩ--\n   NC13- boy AC13- ANA.DEM FOC- TRUNC FOC- TRUNC\n   ‘Those little boys, they- they p-’\n\nnĩtũahĩtũkire kahĩĩ kau\n   nĩ- tũ- a-      hĩt -ũr            -ĩk -ir       -e ka- hĩĩ ka- u\n   FOC- SC13- RM.PST- hunt -REVERS -MID -COMPL -FV NC12- boy AC12- ANA.DEM\n   ‘they passed that little boy (before yesterday).’\n\nThe events leading up to the section of the Pear Story shown in (150) discuss the actions of a\nlittle boy (the boy who crossed paths with three other little boys). The last line of example\n(150) shifts focus from the actions of the little boy to the actions of the three other little boys.\nThe focus marker serves the function of highlighting the three little boys as subject referents.\n         Our consultant commonly refers to focus particle nĩ- as “the affirmative [marker],” such\nas in situations when it affirms the occurrence of an event, as in example (151):",
+   "grammarRef": "3.2.1",
+   "xpReward": 5
+  },
+  {
+   "id": "3.2.1_slide3",
+   "lessonId": "3.2.1",
+   "order": 2,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(151) gũcoka kuona nĩkagwa\n    kũ- cok -a kũ- on -a nĩ- ka- gũ -a\n   NC15- return -FV NC15- see -FV FOC- SC12- fall -FV\n   ‘returned, and saw that the boy fell (before yesterday).’\n\n‘the boy fell’ is the focal point of (151); the focus particle affirms the event.",
+   "grammarRef": "3.2.1",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 3
+}

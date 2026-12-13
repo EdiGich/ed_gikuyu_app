@@ -1,0 +1,17 @@
+{
+ "lessonId": "1.5.5.5",
+ "title": "N + Vowels",
+ "slides": [
+  {
+   "id": "1.5.5.5_slide1",
+   "lessonId": "1.5.5.5",
+   "order": 0,
+   "type": "concept",
+   "title": "N + Vowels",
+   "contentMarkdown": "1.5.5.5 N + Vowels\n\n        When prefix N- precedes a morpheme starting with a vowel, it almost always surfaces\nas nj. This is not the case, however, when the consonant following the vowel is a nasal or\nprenasalized segment, in which cases N- instead becomes ny.\n\n(49)   N + V = njV      rũ-ũĩ (n.)       N-ũĩ = njũĩ                  ‘river’\n                        kĩ-ega (adj.)    N-ega = njega                ‘good’\n                        ũka (v.)         nĩ-N-ũk-aga = nĩnjũkaga      ‘I come’\n                        oya (v.)         nĩ-N-oy-aga = nĩnjoyaga      ‘I take’\n\n(50)   N + VN = nyVN    rũ-ĩmbo (n.)     N-ĩmbo = nyĩmbo              ‘songs’\n                        mĩ-ingĩ (adj.)   N-ingĩ = nyingĩ              ‘many’\n                        uma (v.)         nĩ-N-um-aga = nĩnyumaga      ‘I get out’\n                        ona (v.)         nĩ-N-on-aga = nĩnyonaga      ‘I see’\n                        ina (v.)         nĩ-N-in-aga = nĩnyinaga      ‘I sing’",
+   "grammarRef": "1.5.5.5",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

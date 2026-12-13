@@ -1,0 +1,27 @@
+{
+ "lessonId": "4.6",
+ "title": "Existential Clauses",
+ "slides": [
+  {
+   "id": "4.6_slide1",
+   "lessonId": "4.6",
+   "order": 0,
+   "type": "concept",
+   "title": "Existential Clauses",
+   "contentMarkdown": "4.6 Existential Clauses\n\nExistential clauses are formed using the same structure as possessive clauses, but the\npossessor is a place, either definite or indefinite, indicated by noun class prefixes ha- (NC16) or\nkũ- (NC17), respectively, on the copula.\n\n94 Anaí Navarro & Jessica Li\n\n(293) nĩkũarĩ na mũrĩmi mũbaranja\n    nĩ- kũ- a-    rĩ na mũ- rĩmi mũ- baranja\n    FOC- SC17- RM.PST- COP OBL NC1- farmer AC1- Frenchman\n    ‘There was a French farmer.’ (Lit. ‘INDEF.place was with French farmer.’)\n\nThe clause in (293) predicates the French farmer’s existence by prefixing the copula with kũ-,\nthe noun class marker indicating indefinite place. This, followed by the oblique marker and\nthen the possessed noun phrase, results in a literal meaning of ‘definite place is with French\nfarmer,’ which ultimately means ‘there was a French farmer.’\n        Kũrĩ is the more general existential predicate since it refers to an indefinite place, while\nharĩ is used to highlight existence in a known place since it refers to a definite location.\nCompare the examples in (294)-(297).\n\n(294) kũrĩ na ngoma\n    kũ- rĩ na N- koma\n    SC17- COP OBL NC10- spirit\n    ‘There are spirits.’ (Lit. ‘INDEF:place is with spirits.’)",
+   "grammarRef": "4.6",
+   "xpReward": 5
+  },
+  {
+   "id": "4.6_slide2",
+   "lessonId": "4.6",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(295) harĩ na ngoma\n    ha- rĩ na N- koma\n    SC16- COP OBL NC10- spirit\n    ‘There are spirits in that place.’ (Lit. ‘DEF:place is with spirits.’)\n\n(296) gũtirĩ na kahũa\n    kũ- ti- rĩ na ka- hũa\n    SC17- NEG- COP OBL NC12- coffee\n    ‘There is no coffee.’ (Lit. ‘INDEF:place is not with coffee.’)\n\n(297) hatirĩ na kahũa\n    ha- ti- rĩ na ka- hũa\n    SC16- NEG- COP OBL NC12- coffee\n    ‘There is no coffee (in this place).’ (Lit. ‘DEF:place is not with coffee.’)\n\n(294) and (296), which use kũrĩ, express the existence of the noun phrase, while (295) and (297),\nwhich instead use harĩ, express their existence in relation to a particular location.\n        The oblique marker na in existential clauses is optional. The examples in (298) and (299)\nbelow show that the omission of na does not result in a change in meaning, and all examples in\n(293)-(297) can also optionally omit na.\n\nCopular Clauses 95\n\n(298) harĩ na benjũ metha-inĩ\n    ha- rĩ na benjũ N- metha -inĩ\n   SC16- COP OBL NC9.pencil NC9- table   -LOC\n   ‘There is a pencil on the table.’\n\n(299) harĩ benjũ metha-inĩ\n    ha- rĩ benjũ N- metha -inĩ\n   SC16- COP NC9.pencil NC9- table   -LOC\n   ‘There is a pencil on the table.’",
+   "grammarRef": "4.6",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 2
+}

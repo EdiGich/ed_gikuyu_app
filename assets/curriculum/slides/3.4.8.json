@@ -1,0 +1,27 @@
+{
+ "lessonId": "3.4.8",
+ "title": "Transitivizer",
+ "slides": [
+  {
+   "id": "3.4.8_slide1",
+   "lessonId": "3.4.8",
+   "order": 0,
+   "type": "concept",
+   "title": "Transitivizer",
+   "contentMarkdown": "3.4.8 Transitivizer\n\nThe transitivizer is sometimes required based on particular verbs and meanings, and\nsometimes not required based on others. Consider example (233), in which the transitivizer is\nrequired:\n\n(233) nĩmethambanirie\n    nĩ- ma- ∅-  ĩ-    thamb -an           -ir    -i    -e\n   FOC- SC2- CR.PST- REFL- wash     -RECIP -COMPL -TRNS -FV\n   ‘They washed each other (today).’\n\nIn (233) agent and patient are different and distributed. Because ‘wash’ is not a lexical\ncausative in Gĩkũyũ, this construction cannot exist without the transitivizer. Compare (234)\nand (235):\n\n(234) nĩethambire\n    nĩ- a- ∅-    ĩ-       thamb -ir        -e\n   FOC- SC1- CR.PST- REFL- wash     -COMPL -FV\n   ‘He washed himself (today).’\n\nVerbs 79\n\n(235) nĩethambirie\n    nĩ- a- ∅-    ĩ-        thamb -ir       -i        -e\n   FOC- SC1- CR.PST- REFL- wash     -COMPL -TRNS -FV\n   ‘He washed himself (today).’",
+   "grammarRef": "3.4.8",
+   "xpReward": 5
+  },
+  {
+   "id": "3.4.8_slide2",
+   "lessonId": "3.4.8",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "Example (234) has no transitivizer. According to our consultant, the meaning of this\nconstruction involves the object being washed—‘himself’—being one and the same as the\nperson washing it. In example (235), however, according to our consultant, the object being\nwashed is conceptually separate from the person washing it. One way to think about the\ndifference in meaning between these two examples is to compare English ‘himself’ with ‘his\nself’. Both (234) and (235) employ the reflexive marker, which is a valence-decreasing operation\n(Payne, 1997). Yet, given the above analysis, (235) involves a detachment or sort of separation\nfrom agent and (reflexive) patient. Although the difference in meaning may be slight, given\nthe presence of the transitivizer, it can be understood that (235) is more transitive than (234).",
+   "grammarRef": "3.4.8",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 2
+}

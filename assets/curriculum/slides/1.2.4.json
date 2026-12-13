@@ -1,0 +1,37 @@
+{
+ "lessonId": "1.2.4",
+ "title": "Diphthongs",
+ "slides": [
+  {
+   "id": "1.2.4_slide1",
+   "lessonId": "1.2.4",
+   "order": 0,
+   "type": "concept",
+   "title": "Diphthongs",
+   "contentMarkdown": "1.2.4 Diphthongs\n\nMost VV combinations are possible diphthongs. Figure 5 is a matrix of all possible\nvowel combinations, with an example word for attested diphthongs. N/A is written in place of\n\nPhonology 7\n\ncombinations of the same vowel. Dashes represent unattested diphthongs, and it is unclear\nwhether these are impossible or just not present in the data we’ve collected. From the gaps in\nthe table, it appears that low and mid low vowels (e, a, o) are dispreferred in V1 position.\n\nFigure 5: Attested Gĩkũyũ diphthongs\n\nV+i               V+ĩ              V+e           V+a             V+o            V+ũ            V+u",
+   "grammarRef": "1.2.4",
+   "xpReward": 5
+  },
+  {
+   "id": "1.2.4_slide2",
+   "lessonId": "1.2.4",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "thiĩ             cie.ro        kĩũ.ria    cio.ngo ‘heads’      hiũ          kiu.mia\n  i+V          N/A\n                                 ‘go’            ‘thighs’     ‘question’                       ‘hot’         ‘week’\n         kĩi.mba ‘corpse’                         kĩe.ro         rĩa       kĩo.ngo ‘head’      kĩũ.ria          rĩu\n  ĩ+V                            N/A\n                                                 ‘thigh’        ‘eat!’                       ‘question’       ‘now’\n            ndei.thia             --                              --            i.heo            --              --\n  e+V                                             N/A\n            ‘help me’                                                          ‘gifts’\n             mai.ca               --                --                           --              --           nyau\n  a+V                                                              N/A\n              ‘life’                                                                                          ‘cat’\n                --                --           mũ.ti.ng’oe         --                            --             --\n  o+V                                                                           N/A\n                                                    ‘tail’\n         wa.mbũi ‘zebra’     mbũ.kũĩ.no            mbũe         tũa.na         kũo.na                          kũu\n  ũ+V                                                                                          N/A\n                             ‘this rabbit’          ‘fox’      ‘babies’        ‘to see’                    ‘that place’\n              ngui           mbu.kuĩ.no          i.thue.rĩ       nyua           ruo.ya         gĩ.kuũ\n  u+V                                                                                                         N/A\n              ‘dog’           ‘this book’      ‘both of us’    ‘drink!’       ‘feather’       ‘death’",
+   "grammarRef": "1.2.4",
+   "xpReward": 5
+  },
+  {
+   "id": "1.2.4_slide3",
+   "lessonId": "1.2.4",
+   "order": 2,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "Although Gĩkũyũ orthography treats ũ in V 1 position as w, our analysis of diphthongs includes\nno glides, instead using vowel-vowel sequences. One reason for this is that orthographic w and\nũ have the same pronunciation in this position (unless before o, in which case w equates with\nu). In addition, no other consonant clusters exist in Gĩkũyũ, and a VV analysis is consistent\nwith this. A third reason is that all kinds of VV sequences are possible as diphthongs, many of\nwhich have no clear glide, so it’s consistent to analyze them as VV throughout the language.\nWe do, however, maintain the orthographic w in place of diphthong-initial ũ throughout our\nexamples (excluding those in Figure 5).",
+   "grammarRef": "1.2.4",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 3
+}

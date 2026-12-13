@@ -1,0 +1,17 @@
+{
+ "lessonId": "1.1.3",
+ "title": "Tap",
+ "slides": [
+  {
+   "id": "1.1.3_slide1",
+   "lessonId": "1.1.3",
+   "order": 0,
+   "type": "concept",
+   "title": "Tap",
+   "contentMarkdown": "1.1.3 Tap\n\n       The alveolar tap (r) differs phonemically from the voiceless alveolar stop (t), and\npresumably from the alveolar fricative (th) and prenasalized stop (nd) due to similarity of\nenvironments.\n\n\n\n\n\n                                                                                        Phonology 5\n\n\n\n(11)   njara      ‘hand’             rũma       ‘bite!’                marĩa    ‘that’ (NC6)\n       njata      ‘star’             ndũũma     ‘taro’                 mathĩa   ‘nuns’\n\nThe tap can also be pronounced as voiceless [ɾ̥], trilled [r], bunched [ɹ], and lateral\napproximant [l], but there is no observed systematicity in these alternations, nor are they very\nfrequent.",
+   "grammarRef": "1.1.3",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

@@ -1,0 +1,17 @@
+{
+ "lessonId": "4.7",
+ "title": "Constructions with Koragwo",
+ "slides": [
+  {
+   "id": "4.7_slide1",
+   "lessonId": "4.7",
+   "order": 0,
+   "type": "concept",
+   "title": "Constructions with Koragwo",
+   "contentMarkdown": "4.7 Constructions with Koragwo\n\n        Koragwo, the habitual passive form of kora ‘find’, can be used instead of or in\nconjunction with the copula for a habitual meaning of each of the five aforementioned clause\ntypes. These constructions can be roughly translated as ‘be usually found,’ and can inflect for\ntense.\n\n(300) koragwo\n    kor -ag -wo\n   find -HAB -PV\n   ‘be usually found’\n\nIt appears that the reason koragwo is used in these cases is that the copula, rĩ, cannot inflect for\naspect. So in order to express habituality in any of the copular clauses, a serial verb\nconstruction must be used, where the first verb (koragwo) takes subject, tense, and aspect\nmarkers while the second (rĩ) inflects only for subject agreement.",
+   "grammarRef": "4.7",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

@@ -1,0 +1,37 @@
+{
+ "lessonId": "3.2.6",
+ "title": "Object Concord Marker",
+ "slides": [
+  {
+   "id": "3.2.6_slide1",
+   "lessonId": "3.2.6",
+   "order": 0,
+   "type": "concept",
+   "title": "Object Concord Marker",
+   "contentMarkdown": "3.2.6 Object Concord Marker\n\nThe object concord prefix follows any tense prefixes. Many object prefixes match the\nform of their respective subject concord prefix, but some do not. Table 23 and Table 24 show\nall class markers, subject prefixes, and object concord prefixes (‘OC’) for person classes and\nother noun classes, respectively. Following these tables is an example from the Pear Story of a\nverb with an object prefix.\n\nTable 23: Person object concord (OC) prefixes\n\n1SG      1PL 2SG              2PL     NC1        NC2\nSC    N-       tũ-       ũ-         mũ- a-             ma-\nOC    N-       tũ-       kũ-        mu- mũ- ma-\n\nTable 24: Noun class object concord (OC) prefixes",
+   "grammarRef": "3.2.6",
+   "xpReward": 5
+  },
+  {
+   "id": "3.2.6_slide2",
+   "lessonId": "3.2.6",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "#     1       2      3         4      5      6         7     8     9     10    11    12    13    14   15     16    17\nNC    mũ-     a-     mũ-       mĩ-    i-     ma-       kĩ-   i-/   N-    N-    rũ-   ka-   tũ-   ũ-   kũ-/   ha-   kũ-\n                                                             ci-                                      ku-\nSC    a-      ma-    ũ-        ĩ-     rĩ-    ma-       kĩ-   i-/   ĩ-    ci-   rũ-   ka-   tũ-   ũ-   kũ-    ha-   kũ-\n                                                             ci-\nOC    mũ-     ma-    mũ-       mĩ-    rĩ-    ma-       kĩ-   ci-   mĩ-   ci-   rũ-   ka-   tũ-   ũ-   kũ-/   ha-   kũ-\n                                                                                                      ku-\n\n(178) gakĩmageithia\n    ga- kĩ- ma- ge -ith -i                        -a\n     SC12- SEQ- OC6- have -CAUS -TRNS -FV\n     ‘Then the boy greeted them (before yesterday).’\n\n(179) twagateithia\n    tũ- a-    ka- te -ith -i                           -a\n     SC13- RM.PST- OC12- help -CAUS -TRNS -FV\n     ‘After they helped him… (before yesterday),’",
+   "grammarRef": "3.2.6",
+   "xpReward": 5
+  },
+  {
+   "id": "3.2.6_slide3",
+   "lessonId": "3.2.6",
+   "order": 2,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "As with other prefixes, vowels in object prefixes can coalesce across morpheme boundaries, as\ndiscussed in 1.5.2. In (180), a and o coalesce across the boundary of the prefix ka- and stem on to\nbecome o:\n\n64 Jonas Wittke\n\n(180) nĩarakona\n    nĩ- a- ra-        ka- on -a\n   FOC- SC1- CR.PRES- OC12- see -FV\n   ‘He/she is seeing him (the boy).’\n\nObject prefixes are used only in the absence of a full object noun phrase. In such cases it is up\nto the hearer to figure out which noun is the intended referent based on the class of the object\nprefix and previous discourse.\n        A small subset of verbs allows two object prefixes; see section 5.2.2 for further\ndiscussion.",
+   "grammarRef": "3.2.6",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 3
+}

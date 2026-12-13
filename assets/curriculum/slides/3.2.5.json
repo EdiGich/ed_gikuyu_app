@@ -1,0 +1,37 @@
+{
+ "lessonId": "3.2.5",
+ "title": "Tone",
+ "slides": [
+  {
+   "id": "3.2.5_slide1",
+   "lessonId": "3.2.5",
+   "order": 0,
+   "type": "concept",
+   "title": "Tone",
+   "contentMarkdown": "3.2.5 Tone\n\nDue to Dahl’s Law, and to other phonemic processes discussed in section 1.5 such as the\navoidance of three-vowel sequences, the morphology of Gĩkũyũ verbs is not always\ntransparent on the surface. What’s more, Gĩkũyũ orthography, which lacks a representation\nfor tone, obscures the underlying tense structure of verbs even further. For a thorough\ndiscussion of tone, see Clements 1984. Following are a couple of the relevant issues regarding\ntone and its role in Gĩkũyũ verbs. Generally speaking, verbs with no negative prefix begin with\nhigh tone and end with low tone, while negative-marked verbs begin with low tone and end\nwith high tone. See examples (172) and (173):\n\n(172) nĩmũũkaga\n    nĩ- mũ-   ∅-          ũk     -ag -a\n   H    H                  H    H    L\n   FOC- 2PL.SUBJ- CR.PRES- come -HAB -FV\n   ‘You all come (habitually).’\n\n(173) mũtiũkaga\n    mũ-   ti- ∅-           ũk    -ag -a\n   L         L             L    H    H\n   2PL.SUBJ- NEG- CR.PRES- come -HAB -FV\n   ‘You all don’t come (habitually).’\n\n62 Jonas Wittke",
+   "grammarRef": "3.2.5",
+   "xpReward": 5
+  },
+  {
+   "id": "3.2.5_slide2",
+   "lessonId": "3.2.5",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "As the phenomenon of downstep in Gĩkũyũ (see Clements 1984) is beyond the scope of this\nsketch grammar, I have used only high and low tone in my analysis (represented by ‘H’ and ‘L’,\nrespectively). The following pairs show alternation in tone patterns for some tense/aspect\ncombinations. Crucially, the tense distinctions within each pair is due to tone; tone serves to\ndifferentiate the otherwise (segmentally) identical pairs. Syllable boundaries—which do not\nnecessarily correlate with morpheme boundaries—are indicated with a period; as would be\nexpected, the number of tones matches the number of syllables in each example.\n\n(174) nĩa.ro.ki.re\n    nĩ- a- ra-     ũk     -ir        -e\n   H         L             H      H\n   FOC- SC1- CR.PRES- come -COMPL -FV\n   ‘He/she came (early this morning).’\n\n(175) nĩa.ro.ki.re\n    nĩ- a- ra-     ũk     -ir     -e\n   H         H            H      L\n   FOC- SC1- NR.PST- come -COMPL -FV\n   ‘He/she came (yesterday).’",
+   "grammarRef": "3.2.5",
+   "xpReward": 5
+  },
+  {
+   "id": "3.2.5_slide3",
+   "lessonId": "3.2.5",
+   "order": 2,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "The above examples differ only in terms of the tone on tense prefix ra-, with low tone in\nexample (174) and high tone in example (175). The same type of difference is seen between\nexamples (176) and (177), which are segmentally identical but tonally different:\n\n(176) nĩai.ni.re\n    nĩ- a- a-       in -ir       -e\n   H         L                   L\n   FOC- SC1- RM.PST- sing -COMPL -FV\n   ‘He/she sang (longer ago than yesterday).’\n\n(177) nĩai.ni.re\n    nĩ- a- a-       in -ir      -e\n   H         H                   L\n   FOC- SC1- CR.PST- sing -COMPL -FV\n   ‘He/she sang (an hour ago).’\n\nExamples (176) and (177) illustrate well the mismatch between syllable boundaries and\nmorpheme boundaries. Tones are represented in the examples as (underlyingly) associated\nwith morphemes, but in actuality tones instead associate directly with the syllable. Clements\n\nVerbs 63\n\n(1984) provides a thorough analysis of Gĩkũyũ tonology, which was not possible for this sketch\ngrammar given the constraints of our field methods class.",
+   "grammarRef": "3.2.5",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 3
+}

@@ -1,0 +1,27 @@
+{
+ "lessonId": "2.2.4.2",
+ "title": "Ordinal Numerals",
+ "slides": [
+  {
+   "id": "2.2.4.2_slide1",
+   "lessonId": "2.2.4.2",
+   "order": 0,
+   "type": "concept",
+   "title": "Ordinal Numerals",
+   "contentMarkdown": "2.2.4.2 Ordinal Numerals\n\nOrdinal numerals are formed using the associative construction, discussed in section\n2.2.6. The ordinal numeral is formed with the associative followed by the numeral. Class 12\nprefixes are used with inflecting numerals in ordinal numerals. Non-inflecting numerals still\ndo not change. Numerals 2-10 in ordinal numbers are as the following table shows:\n\nTable 16: Ordinal numerals 2-10\n\nNUM.           NC12\n                                          2              kerĩ\n                                          3              gatatũ\n                                          4              kana\n                                          5              gatano\n                                          6              gatandatũ\n                                          7              mũgwanja\n                                          8              kanana\n                                          9              kenda\n                                          10             ikũmi",
+   "grammarRef": "2.2.4.2",
+   "xpReward": 5
+  },
+  {
+   "id": "2.2.4.2_slide2",
+   "lessonId": "2.2.4.2",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "Instead of using the numeral kĩmwe ‘NC12-one’ in an ordinal numeral construction to indicate\n‘first’, there are two other words. Both of these words still occur after the associative in an\nassociative construction. The words in question are mbere and kĩambĩrĩria. The latter means\n‘beginning’.\n          Examples of these two constructions are as follows:\n\n(126) nyamũ ya mbere\n    N- nyamũ ĩ- a    mbere\n    NC9- animal AC9- ASSOC first\n    ‘the first animal’\n\n48 Jessica Li\n\n(127) nyamũ ya kĩambĩrĩria\n    N- nyamũ ĩ- a     kĩ- ambĩrĩria\n    NC9- animal AC9- ASSOC NC7- start\n    ‘the first animal’\n\nAnother construction is used to denote ‘last’. The word that occurs after the associative to give\nthis meaning is mũthia, which is formed as in the following example:\n\n(128) nyamũ ya mũthia\n    N- nyamũ ĩ- a     mũthia\n    NC9- animal AC9- ASSOC last\n    ‘the last animal’\n\nSome examples of other ordinal numbers are as follows:\n\n(129) kagui ga kerĩ\n    ka- gui ka- a         ka- ĩrĩ\n    NC12- dog AC12- ASSOC AC12- two\n    ‘the second puppy’\n\n(130) ũtukũ wa mĩrongo ĩrĩ\n    ũtukũ ũ- a      mĩ- rongo ĩ-               ĩrĩ\n    NC14.night AC14- ASSOC NC4- set.of.ten AC4- two\n    ‘the twentieth night’",
+   "grammarRef": "2.2.4.2",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 2
+}

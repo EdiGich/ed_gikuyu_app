@@ -1,0 +1,17 @@
+{
+ "lessonId": "3.5",
+ "title": "Final Vowel",
+ "slides": [
+  {
+   "id": "3.5_slide1",
+   "lessonId": "3.5",
+   "order": 0,
+   "type": "concept",
+   "title": "Final Vowel",
+   "contentMarkdown": "3.5 Final Vowel\n\n       All verb forms (aside from those with a passive suffix) end with a different “final vowel”\nwhich carries information about tense and/or mood. This final vowel is -a in most situations; it\nappears to have no synchronic meaning. The final vowel always becomes -e following\ncompletive morpheme -ir and perfect -ĩt:\n\n(239) nĩethambire\n    nĩ- a- ∅-    ĩ-       thamb -ir           -e\n   FOC- SC1- CR.PST- REFL- wash     -COMPL -FV\n   ‘He washed himself (today).’\n\n(240) nĩagũthiĩte\n    nĩ- a- kũ-    thi -ĩt     -e\n   FOC- SC1- CR.PST- go -PERF -FV\n   ‘He/she had gone (just now).’\n\nAnd, on the opposite end of the realis-irrealis continuum (Payne, 1997: 245), the final vowel\nalso takes the form of -e in the subjunctive (e.g., the verb in the complement of polite\nrequests):\n\n(241) nĩndĩrenda ũine\n    nĩ- N- ra-     end -a ũ- in -e\n   FOC- 1SG- CR.PRES- like -FV 2SG- sing -SJV\n   ‘I want you to sing (right now).’",
+   "grammarRef": "3.5",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

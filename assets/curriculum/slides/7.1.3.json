@@ -1,0 +1,37 @@
+{
+ "lessonId": "7.1.3",
+ "title": "Relative Subject Concord",
+ "slides": [
+  {
+   "id": "7.1.3_slide1",
+   "lessonId": "7.1.3",
+   "order": 0,
+   "type": "concept",
+   "title": "Relative Subject Concord",
+   "contentMarkdown": "7.1.3 Relative Subject Concord\n\nIn examples (464)-(465) we observed that relative clauses with human (noun-class 1)\nsubjects take a different subject concord marker on the verb than do verbs in main clauses.\nThe following set of three examples illustrates this further. In (471), the main-clause verb is\nmarked with a- to agree with the noun-class of its subject mũtimia ‘woman’. When used in a\nrelative clause in (472) however, the concord marker is ũ-, not a-, and the ungrammatical\nclause in (473) demonstrates that the prefix a- cannot be used. Thus we again see that NC 1\nsubjects of RC verbs are indexed using a different concord marker than are NC 1 subjects of\nmain-clause verbs.\n\n(471) NC1 subject concord a- on a main clause verb\n    mũtimia aratinirie nyama na kahiũ\n    mũ- timia a- ra-      tin -ir   -i   -e n- yama na ka- hiũ\n   NC1- woman SC1- NR.PST- cut -COMPL -TRNS -FV NC9- meat with NC12- knife\n   ‘The woman cut the meat with the knife (yesterday).’",
+   "grammarRef": "7.1.3",
+   "xpReward": 5
+  },
+  {
+   "id": "7.1.3_slide2",
+   "lessonId": "7.1.3",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(472) NC1 relative subject concord ũ- on a relative clause verb\n    mũtimia [(ũrĩa) ũratinirie nyama na kahiũ] nĩ mũrũngarũ mũno\n    mũ- timia [(ũ- rĩa) ũ- ra-     tin -ir   -i     -e n- yama na ka- hiũ]\n   NC1- woman AC1- REL RC1- NR.PST- cut -COMPL -TRNS -FV NC9- meat with NC12- knife\n   nĩ mũ- rũngarũ mũno\n   FOC NC1- beautiful very\n   ‘The woman who cut the meat with the knife (yesterday) is very beautiful.’\n\n142 Robert Englebretson\n\n(473) Ungrammatical use of NC1 subject concord a- on a relative clause verb\n    * mũtimia [(ũrĩa) aratinirie nyama na kahiũ] …\n     mũ- timia [(ũ- rĩa) a- ra-      tin -ir   -i  -e n- yama na ka- hiũ]\n     NC1- woman AC1- REL SC1- NR.PST- cut -COMPL -TRNS -FV NC9- meat with NC12- knife",
+   "grammarRef": "7.1.3",
+   "xpReward": 5
+  },
+  {
+   "id": "7.1.3_slide3",
+   "lessonId": "7.1.3",
+   "order": 2,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "The above three examples illustrate that noun-class 1 subject agreement works differently in\nrelative clauses than it does in main clauses: a- is used for human subject concord in main\nclauses, but ũ- is used for human subject concord in relative clauses. In our data, NC1 is the only\nnoun-class that does this. In all other Gĩkũyũ noun-classes, the subject concord is the same in\nboth types of clauses. The following pair of examples gives one such instance, demonstrating\nthat the identical NC12 subject concord marker ka- is used to index the subject of both a main\nclause and a relative clause verb.\n\n(474) NC12 subject concord ka- on a main clause verb\n    kora karagũire rũũĩ-inĩ\n    ka- ũra ka- ra-      gũ -ir   -e rũ- ũĩ -inĩ\n   NC12- frog SC12- NR.PST- fall -COMPL -FV NC11- river -LOC\n   ‘A little frog fell into the river (yesterday).’\n\n(475) NC12 subject concord ka- on a relative clause verb\n    kora [(karĩa) karagũire rũũĩ-inĩ] …\n    ka- ũra [(ka- rĩa) ka- ra-     gũ -ir   -e rũ- ũĩ -inĩ]\n   NC12- frog AC12- REL SC12- NR.PST- fall -COMPL -FV NC11- river -LOC\n   ‘the little frog that fell into the river (yesterday)…’",
+   "grammarRef": "7.1.3",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 3
+}

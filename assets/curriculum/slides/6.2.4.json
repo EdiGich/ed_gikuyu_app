@@ -1,0 +1,47 @@
+{
+ "lessonId": "6.2.4",
+ "title": "‘Where’ (Definite and Indefinite)",
+ "slides": [
+  {
+   "id": "6.2.4_slide1",
+   "lessonId": "6.2.4",
+   "order": 0,
+   "type": "concept",
+   "title": "‘Where’ (Definite and Indefinite)",
+   "contentMarkdown": "6.2.4 ‘Where’ (Definite and Indefinite)",
+   "grammarRef": "6.2.4",
+   "xpReward": 5
+  },
+  {
+   "id": "6.2.4_slide2",
+   "lessonId": "6.2.4",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "There are two question words in Gĩkũyũ for ‘where’: ha and kũ. Ha refers to a definite\nlocation and kũ refers to an indefinite location. Ha and kũ are also the noun class prefixes for\nNoun Classes 16 and 17, respectively. The definite location is used when a specific place is\nknown. The indefinite location is used when referring to thereabouts other than a specific\nplace. These question words can also be focused using nĩha and nĩkũ, in the same way as ‘who’,\n‘what’, and ‘when’.\n        Definite location and indefinite location are relative. In general, definite location is\nused when the speaker knows that what they are speaking about is in a specific location.\nIndefinite location is used when the speaker does not know the specifics about the location of\nthe object. For example, if a speaker knows specifically that the object is on Rice’s campus, as\nopposed to possibly being somewhere in Houston, the definite location is used. As another\nexample, if a speaker knows that the object is specifically in Houston, as opposed to possibly\nbeing anywhere in the United States, the definite location is used. The indefinite location is\nused when a more precise location is not known, but precise and imprecise are relative to each\nusage.\n        Following are some examples using indefinite location:",
+   "grammarRef": "6.2.4",
+   "xpReward": 5
+  },
+  {
+   "id": "6.2.4_slide3",
+   "lessonId": "6.2.4",
+   "order": 2,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(403) Marĩ kũ?\n    ma- rĩ kũ\n   SC2- COP where.INDEF\n   ‘Where (indefinite) are they (people)?’\n\n(404) Mbuku ciĩ kũ?\n    N- buku i- rĩ kũ\n   NC10- book SC10- COP where.INDEF\n   ‘Where (indefinite) are the books?’\n\n(405) Ciĩ kũ mbuku?\n    i- rĩ kũ        N-        buku\n   SC10- COP where.INDEF NC10- book\n   ‘Where (indefinite) are the books?’\n\n(406) Nĩkũ mbuku cirĩ?\n    nĩ- kũ      N- buku i-            rĩ\n   FOC- where.INDEF NC10- book SC10- COP\n   ‘Where (indefinite) is it that the books are?’\n\n122 Jessica Li\n\n(407) Wathiĩ kũ?\n    ũ-    a-               thi -ĩ kũ\n    2SG.SUBJ- IMMED.FUT- go -FV where.INDEF\n    ‘Where (indefinite) are you going?’\n\n(408) Nĩkũ wathiĩ\n    nĩ- kũ        ũ-           a-           thi -ĩ\n    FOC- where.INDEF 2SG.SUBJ- IMMED.FUT- go -FV\n    ‘Where (indefinite) is it that you are going?’\n\nFollowing are some examples using definite location:\n\n(409) Ciĩ ha?\n    i- rĩ ha\n    SC10- COP where.DEF\n    ‘Where (definite) are they (books)?’\n\n(410) Nĩha cirĩ?\n    nĩ- ha       i-       rĩ\n    FOC- where.DEF SC10- COP\n    ‘Where (definite) is it that they (books) are?’",
+   "grammarRef": "6.2.4",
+   "xpReward": 5
+  },
+  {
+   "id": "6.2.4_slide4",
+   "lessonId": "6.2.4",
+   "order": 3,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(411) Wathiĩ ha?\n    ũ-    a-               thi -ĩ ha\n    2SG.SUBJ- IMMED.FUT- go -FV where.DEF\n    ‘Where (definite) are you going?’",
+   "grammarRef": "6.2.4",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 4
+}

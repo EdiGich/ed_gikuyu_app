@@ -1,0 +1,37 @@
+{
+ "lessonId": "2.1.1",
+ "title": "Noun Classes",
+ "slides": [
+  {
+   "id": "2.1.1_slide1",
+   "lessonId": "2.1.1",
+   "order": 0,
+   "type": "concept",
+   "title": "Noun Classes",
+   "contentMarkdown": "2.1.1 Noun Classes\n\nGĩkũyũ participates in a noun class system of 17 classes, where noun class membership\nis marked by a prefix on the noun (except for nouns in noun class 14 and some exceptional\nnouns in noun classes 1, 2, 9, and 10). Number is also indicated by noun class, as some noun\nclasses are inherently plural, while others are inherently singular.\n\nTable 1: Summary of noun classes",
+   "grammarRef": "2.1.1",
+   "xpReward": 5
+  },
+  {
+   "id": "2.1.1_slide2",
+   "lessonId": "2.1.1",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "CLASS      PREFIX      EXAMPLE      EXAMPLE GLOSS\n                   1                mũ-         mũndũ           ‘person’\n                   2                 a-          andũ           ‘people’\n                   1a                 --         tata             ‘aunt’\n                   2a                 --         tata            ‘aunts’\n                   3                mũ-         mũaki               ‘fire’\n                   4                 mĩ-        mĩaki              ‘fires’\n                   5                rĩ-/i-       ihũa            ‘flower’\n                   6                 ma-        mahũa           ‘flowers’\n                   7               kĩ-/gĩ-      kĩrĩma         ‘mountain’\n                   8                ci-/i-      irĩma         ‘mountains’\n                   9                 N-         mbata             ‘duck’\n                   10                N-         mbata            ‘ducks’\n                   9a                 --         batĩ            ‘party’\n                   10a                --         batĩ           ‘parties’\n                   11                rũ-         rũĩgĩ            ‘eagle’\n                   12              ka-/ga-      kanua            ‘mouth’\n                   13                tũ-        tũnua           ‘mouths’\n                   14                 --        cukari            ‘sugar’\n                   15              kũ-/gũ-       gũtũ               ‘ear’\n                   16                ha-        handũ       ‘place (definite)’\n                   17              kũ-/gũ-      kũndũ      ‘place (indefinite)’",
+   "grammarRef": "2.1.1",
+   "xpReward": 5
+  },
+  {
+   "id": "2.1.1_slide3",
+   "lessonId": "2.1.1",
+   "order": 2,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "Nouns and Noun Phrases 19\n\nThe above table summarizes the 17 noun classes in Gĩkũyũ, and follows the numbering system\nset forth in Mugane’s grammar (Mugane 1997: 26). Nouns tend to pattern into pairs of singular\nand plural noun classes, with some more common than others. The singular/plural pairings\nwill be discussed in section 2.1.3.\n        Membership of nouns in noun classes is determined morphologically by the prefix\noccurring on the noun (if any) and the concord triggered by the noun as prefixes on other\nelements of the noun phrase and the verb.\n        The singular noun classes are noun classes 1, 3, 5, 7, 9, 11, 12, 14, and 15. The plural\nnoun classes are Noun Classes 2, 4, 6, 8, 10, and 13. Noun Classes 16 and 17 can be singular or\nplural depending on context.",
+   "grammarRef": "2.1.1",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 3
+}

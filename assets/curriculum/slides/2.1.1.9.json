@@ -1,0 +1,17 @@
+{
+ "lessonId": "2.1.1.9",
+ "title": "Class 15",
+ "slides": [
+  {
+   "id": "2.1.1.9_slide1",
+   "lessonId": "2.1.1.9",
+   "order": 0,
+   "type": "concept",
+   "title": "Class 15",
+   "contentMarkdown": "2.1.1.9 Class 15\n\n        Class 15 seems to contain only body parts and verbal infinitives. This class is more\nsemantically and syntactically motivated than other noun classes in Gĩkũyũ. If the plural form\nof a Class 15 noun is possible, it is in Class 6.\n        Class 15 is formed as follows:\n\n       Class 15: kũ-/gũ- + stem\n\nThe variation of kũ-/gũ- depends on the identity of the following consonant, as described in\n1.5.1. The three body part examples belonging to this noun class are as follows:\n\n(79) gũtũ, matũ\n    gũ- tũ                 ma- tũ\n   NC15- ear               NC6- ear\n   ‘ear, ears’\n\n(80) guoko, moko\n    gũ- oko                 ma- oko\n   NC15- arm                NC6- arm\n   ‘arm, arms’\n\n(81) kũgũrũ, magũrũ\n    kũ- gũrũ                 ma- gũrũ\n   NC15- leg                 NC6- leg\n   ‘leg, legs’\n\nSome examples of verbal infinitives are as follows:\n\n\n\n\n\n28 Jessica Li\n\n\n\n(82) kũgũa\n    kũ- gũa\n    NC15- fall\n    ‘to fall’\n\n(83) gũtheka\n    gũ- theka\n    NC15- laugh\n    ‘to laugh’",
+   "grammarRef": "2.1.1.9",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

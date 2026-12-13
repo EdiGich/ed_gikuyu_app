@@ -1,0 +1,27 @@
+{
+ "lessonId": "7.3.3",
+ "title": "Manner",
+ "slides": [
+  {
+   "id": "7.3.3_slide1",
+   "lessonId": "7.3.3",
+   "order": 0,
+   "type": "concept",
+   "title": "Manner",
+   "contentMarkdown": "7.3.3 Manner\n\nThe current data suggests that in Gĩkũyũ, manner is not expressed with an adverbial\nclause. Instead, it is expressed with the preposition ta which simply means ‘like’ or with the\nverb tara ‘be counted as.’ A relative clause can be constructed to convey a similar meaning, as\nshown in examples (534) and (535).\n        In examples (532) and (533), the preposition ta is used to reflect manner.\n\n(532) mũndũ aratariĩ ta mwana\n    mũ- ndũ a- ra-    tari  -ĩ ta mũ- ana\n   NC1- man SC1- NR.PST- count.as -FV like NC1- child\n   ‘The man behaved like a child (yesterday).’\n\nThe following example shows an interesting serial verb construction that lends itself to further\nresearch:\n\n(533) akwenda akorwo atariĩ ta mwana\n    a- kũ-  end -a a- kor -wo a- tari                -ĩ ta mũ- ana\n   SC1- CR.FUT- want -FV SC1- find -PV SC1- count.as -FV like NC1- child\n   ‘He wants to be counted as a child (today).’\n\nWhen tara is used with a verb instead of a noun, it must be followed by a relative clause.",
+   "grammarRef": "7.3.3",
+   "xpReward": 5
+  },
+  {
+   "id": "7.3.3_slide2",
+   "lessonId": "7.3.3",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(534) mwana arekire ũrĩa ndĩramwĩrire\n    mũ- ana a- rek -ir      -e ũ- rĩa N-                  ra-     mũ- ĩr -ir      -e\n   NC1- child SC1- behave -COMPL -FV AC1- REL 1SG.SUBJ- NR.PST- OC1- tell -COMPL -FV\n   ‘The child behaved like I told her to (yesterday).’\n\n(535) mwana aratariĩ ũrĩa ndĩramwĩrire\n    mũ- ana a- ra-    tari    -ĩ ũ- rĩa N-                 ra-     mũ- ĩr -ir      -e\n   NC1- child SC1- NR.PST- count.as -FV AC1- REL 1SG.SUBJ- NR.PST- OC1- tell -COMPL -FV\n   ‘The child was as I asked/told him to be (yesterday).’",
+   "grammarRef": "7.3.3",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 2
+}

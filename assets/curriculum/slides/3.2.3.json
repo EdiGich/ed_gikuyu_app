@@ -1,0 +1,37 @@
+{
+ "lessonId": "3.2.3",
+ "title": "Negative",
+ "slides": [
+  {
+   "id": "3.2.3_slide1",
+   "lessonId": "3.2.3",
+   "order": 0,
+   "type": "concept",
+   "title": "Negative",
+   "contentMarkdown": "3.2.3 Negative\n\nIn discussing negative formations, Clements (1984) refers to a “negative formative,” the\nprefix ti-. This prefix does appear following the subject in some negative formations, but not\nall. Below I discuss person-subject negative formatives, followed by noun-class subject\nnegative formatives. See also section 6.3.\n        In verbs with single-vowel subject forms, such as those seen in (158) and (159) below,\nthe negative formative appears word-initially as nd-, preceding the (single-vowel) subject\nprefix. Verbs with other subject forms are marked with negative formative ti-, which follows\nthe subject prefix. Examples (160)-(162) show this very clearly. Example (163) also shows\nnegative formative ti- in second position, although this is less obvious on the surface.\n\n(158) ndũthiaga\n    nd- ũ-     thi -ag -a\n   NEG- 2SG.SUBJ- go -HAB -FV\n   ‘You(sg) don’t go (habitually).’\n\n(159) ndaroka\n    nd- a- ra-        ũk   -a\n   NEG- SC1- CR.PRES- come -FV\n   ‘He/she is not coming (now).’\n\n(160) tũtiũkaga\n    tũ-    ti- ũk      -ag -a\n   1PL.SUBJ- NEG- come -HAB -FV\n   ‘We don’t come (habitually).’\n\n58 Jonas Wittke",
+   "grammarRef": "3.2.3",
+   "xpReward": 5
+  },
+  {
+   "id": "3.2.3_slide2",
+   "lessonId": "3.2.3",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(161) mũtiũkaga\n    mũ-   ti- ũk          -ag -a\n   2PL.SUBJ- NEG- come -HAB -FV\n   ‘You(pl) don’t come (habitually).’\n\n(162) matiũkaga\n    ma- ti- ũk -ag -a\n   SC2- NEG- come -HAB -FV\n   ‘They don’t come (habitually).’\n\n(163) ndigũthiĩ\n    N-     ti- kũ-           thi -ĩ\n   1SG.SUBJ- NEG- CR.FUT- go -FV\n   ‘I won’t go (today).’\n\nAbove I have shown examples of both of the person-subject negative formatives. Negative\nformatives pattern the same way among the 17 noun classes: When the subject marker is a\nsingle vowel, the negative formative will appear in first position as nd-; when the subject\nmarker has a CV structure, the negative formative appears in second position as ti-.\n\n(164) mũithikiri ndũagũire\n    mũ- ithikiri nd- ũ- a-             gũ -ir       e\n   NC3- bicycle NEG- SC3- RM.PST- fall -COMPL -FV\n   ‘The bicycle did not fall (before yesterday).’\n\n(165) mĩithikiri ndĩagũire\n    mĩ- ithikiri nd- ĩ- a-             gũ -ir   e\n   NC4- bicycle NEG- SC4- RM.PST- fall -COMPL -FV\n   ‘The bicycles did not fall (before yesterday).’",
+   "grammarRef": "3.2.3",
+   "xpReward": 5
+  },
+  {
+   "id": "3.2.3_slide3",
+   "lessonId": "3.2.3",
+   "order": 2,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(166) itunda rĩtiagũire\n    i- tunda rĩ- ti- a-               gũ -ir    e\n   NC5- fruit     SC5- NEG- RM.PST- fall -COMPL -FV\n   ‘The fruit (SG) did not fall (before yesterday).’\n\n(167) matunda matiagũire\n    ma- tunda ma- ti- a-              gũ -ir    -e\n   NC6- fruit     SC6- NEG- RM.PST- fall -COMPL -FV\n   ‘The fruit (PL) did not fall (before yesterday).’\n\nVerbs 59",
+   "grammarRef": "3.2.3",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 3
+}

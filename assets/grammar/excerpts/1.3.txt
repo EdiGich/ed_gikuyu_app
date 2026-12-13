@@ -1,0 +1,14 @@
+1.3 Syllable Structure
+
+      Gĩkũyũ allows only open syllables with no complex onsets, with seven syllable types. An
+example of each syllable type is shown in (23).
+
+(23)     V            i.ge.go        ‘tooth’
+         V:           ĩ:.tũ.rĩe.ga   ‘yes, we are good’
+         VV           ũi.ru          ‘jealousy’
+         CV           mbu.ra         ‘rain’
+         CV:          i.tu:.nda      ‘fruit’
+         CVV          rĩa            ‘eat!’
+         CVVV         nĩai.na.ga     ‘he/she sings’
+
+                                                                                     Phonology 9

@@ -1,0 +1,57 @@
+{
+ "lessonId": "3.4.4",
+ "title": "Reversive",
+ "slides": [
+  {
+   "id": "3.4.4_slide1",
+   "lessonId": "3.4.4",
+   "order": 0,
+   "type": "concept",
+   "title": "Reversive",
+   "contentMarkdown": "3.4.4 Reversive\n\nThe Concise Oxford Dictionary of Linguistics (2014) defines the function of a ‘reversive’\nas “indicating the reversal of an action. Thus the prefix un- in English has a reversive meaning\nin untie.” Muriungi (2009) discusses the reversive suffix in Kĩtharaka, another Bantu language\nof Kenya. The same reversive suffix is found in Gĩkũyũ. Gĩkũyũ and Kĩtharaka are both\nclassified by Ethnologue as “Kikuyu-Kamba” languages, of which there are eight in total; when\ncomparing data from Muriungi (2009) with data elicited from our consultant, it appears the\ntwo languages may be closely related.\n        Compare the following Gĩkũyũ verbs:\n\n(208) hinga\n    hing -a\n   close -FV\n   ‘close!’\n\n(209) hingũra\n    hing -ũr  -a\n   close -REVERS -FV\n   ‘Open!’ (Lit. ‘Unclose!’)\n\n(210) hingũka\n    hing -ũr  -ĩk -a\n   close -REVERS -MID -FV\n   ‘come open’ (Lit. ‘become unclosed’)",
+   "grammarRef": "3.4.4",
+   "xpReward": 5
+  },
+  {
+   "id": "3.4.4_slide2",
+   "lessonId": "3.4.4",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "In (209), the reversive suffix reverses the action of the stem: ‘close’ becomes ‘open’. Example\n(210) also contains the reversive suffix. However, the meaning ‘become unclosed’ involves a\n“process undergone by the [semantic] patient, rather than an action carried out by an agent”\n(Payne, 1997: 216). As we see, there is also an underlying middle voice morpheme; the\nreversive and middle voice morphemes together become one imbricated form: -ũk. See\nexample (211):\n\n72 Jonas Wittke\n\n(211) nĩtũahĩtũkire kahĩĩ kau\n    nĩ- tũ- a-     hĩt -ũk             -ir        -e ka- hĩĩ ka- u\n   FOC- SC13- RM.PST- hunt -REVERS.MID -COMPL -FV NC12- boy NC12- ANA.DEM\n   ‘They passed that little boy (before yesterday).’ (Lit. ‘They became no longer hunting the\n   boy.’)",
+   "grammarRef": "3.4.4",
+   "xpReward": 5
+  },
+  {
+   "id": "3.4.4_slide3",
+   "lessonId": "3.4.4",
+   "order": 2,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "In the Gĩkũyũ Pear Story, from which (211) is excerpted, a group of boys had been walking\ntoward a little boy. The verb nĩtũahĩtũkire contains verb stem hĩt, meaning ‘hunt’. The group of\nboys had not been literally hunting the little boy, but they were walking toward and\napproaching him, or perhaps pursuing the physical space in front of them that was occupied\nby the boy. According to our consultant, the meaning of ‘hunt’ can be metaphorically extended\nin this way. Imbricated reversive/middle-voice suffix -ũk indicates the reversal of this action:\nWhen the group of boys passed the little boy, they were no longer approaching (‘hunting’) him.\nThe boys became un-hunting the boy. Also from the Pear Story:\n\n(212) makĩinũka\n    ma- kĩ- in -ũk            -a\n   SC2- SEQ- sing -REVERS.MID -FV\n   ‘Then they went home (before yesterday).’ (Lit. ‘They became no longer singing.’)",
+   "grammarRef": "3.4.4",
+   "xpReward": 5
+  },
+  {
+   "id": "3.4.4_slide4",
+   "lessonId": "3.4.4",
+   "order": 3,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "Although inũka means ‘go home’, the stem of this construction is in, meaning ‘sing’. Our\nconsultant has suggested that this verb may have derived from the verb ‘sing’, and that inũka\nmeans something like ‘go home from singing’. In English, children having fun away from home\ncan be said to be ‘out playing’; in Gĩkũyũ, children are said to be ‘out singing’. Therefore, in the\nabove construction, the action of singing is undone by the reversive suffix: The children have\nbecome no longer singing (and have gone home).\n       In elicitation of fictive motion, our consultant also produced the following\nconstruction:\n\n(213) rũgiri rũthiũrũrũkĩirie nyũmba\n    rũ- giri rũ- thi -ũrũr -ũk               -ĩ    -ir   -i   -e N- yũmba\n   NC11- fence SC11- go -INTENS -REVERS.MID -APP -COMPL -TRNS -FV NC9- house\n   ‘The fence surrounds the house.’",
+   "grammarRef": "3.4.4",
+   "xpReward": 5
+  },
+  {
+   "id": "3.4.4_slide5",
+   "lessonId": "3.4.4",
+   "order": 4,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "The stem of the verb rũthiũrũrũkĩirie is thi ‘go’. Noun class prefix rũ- refers to the fence, which is\nthe subject and actor in this construction. As we can see from the applicative and the\ntransitivizer, the fence is (fictively) acting on the peripheral-made-central applied object. The\nreversive, then, somehow changes or undoes the fictive motion. The literal interpretation of\n\nVerbs 73\n\nthe above construction could be considered ‘the fence goes and returns upon the house\n(surrounding it)’. The middle voice indicates (logically) that the surrounding in this context is\nnot an action carried out by an agent.",
+   "grammarRef": "3.4.4",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 5
+}

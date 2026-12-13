@@ -1,0 +1,47 @@
+{
+ "lessonId": "7.2",
+ "title": "Object Complements                                                                 Lisa Jeon",
+ "slides": [
+  {
+   "id": "7.2_slide1",
+   "lessonId": "7.2",
+   "order": 0,
+   "type": "concept",
+   "title": "Object Complements                                                                 Lisa Jeon",
+   "contentMarkdown": "7.2 Object Complements                                                                 Lisa Jeon\n\nThis section follows Noonan’s (2007) definition of complementation: “the syntactic\nsituation that arises when a notional sentence or predication is an argument of a predicate”\n(Noonan 2007: 52). The term ‘argument’ refers to the subject or object of the predicate in the\nmain clause and the term ‘complement’ denotes the clause that functions as the subject or\nobject of that clause. When a predicate can take a complement clause as an argument, it is\nreferred to as a ‘complement-taking predicate’ (CTP). This section will focus on complements\n\nObject Complements 149\n\nthat function as the objects of verbs in Gĩkũyũ. For instance, the proper name Njamba, the\nobject of the verb ririkana ‘remember’ in (490) is a NP argument, while the object in (491) is a\ncomplement clause:\n\n(490) Wambũi nĩararirikanire Njamba.\n    Wambũi nĩ- a- ra-    ririkan -ir          -e Njamba\n   PROP     FOC- SC1- NR.PST- remember -COMPL -FV PROP\n   ‘Wambũi remembered Njamba (yesterday).’",
+   "grammarRef": "7.2",
+   "xpReward": 5
+  },
+  {
+   "id": "7.2_slide2",
+   "lessonId": "7.2",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "This NP can be replaced by a clause, e.g., atĩ Njamba nĩarathire ‘that Njamba left’, that also\nfunctions as the object of the matrix clause. This is illustrated in (491).\n\n(491) Wambũi nĩararirikanire [atĩ Njamba nĩarathire].\n    Wambũi nĩ- a- ra-    ririkan -ir      -e [atĩ Njamba nĩ- a- ra-             thi -ir    -e]\n   PROP     FOC- SC1- NR.PST- remember -COMPL -FV COMP PROP     FOC- SC1- NR.PST- go -COMPL -FV\n   ‘Wambũi remembered (yesterday) that Njamba left (yesterday).’",
+   "grammarRef": "7.2",
+   "xpReward": 5
+  },
+  {
+   "id": "7.2_slide3",
+   "lessonId": "7.2",
+   "order": 2,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "Noonan (2007) describes three main criteria for identifying complement types cross-\nlinguistically: (i) the morphology of the predicate—whether the verb form is finite and able to\nstand on its own, or nonfinite (lacking the expected argument and/or TAM-marking for a\ngiven language); (ii) types of arguments—whether the subject is the same or different from the\npredicate in the main clause (i.e., the matrix predicate) and whether co-referential arguments\nare required or may be omitted; and (iii) external syntactic relation—the grammatical relation\nof the complement to the main clause predicate. Complements may also co-occur with the\npresence of a complementizer (Givón 1980; Dixon 1995; Noonan 2007).\n        Complement clauses in Gĩkũyũ can contain verbs that are fully finite, less finite, or non-\nfinite. Gĩkũyũ thus has three types of complement clauses: finite indicative complements, less\nfinite subjunctive complements, and non-finite infinitival complements. Finite complements\nare the least integrated grammatically and are the most sentence-like (hereafter, S-like)\ncomplement type, i.e., they have the same syntactic form as a main clause (Noonan 2007: 59)\nand they can stand alone as an independent main clause. Thus, finite complement verbs can\nhave a subject, tense, and aspect that is independent of the matrix verb. Verbs in complement\nclauses are inflected for the indicative mood for situations that are taken to be fact and\ninflected for the subjunctive mood for situations that are not yet realized. Different from their\nindicative counterparts, subjunctive complement clauses are less grammatically integrated\nand take less fully finite verbs that are inflected for the subjunctive mood with the suffix -e.\nSubjunctive complement clauses cannot stand on their own as independent main clauses and\nare less finite; they can have a subject, tense, and aspect independent of the matrix verb but",
+   "grammarRef": "7.2",
+   "xpReward": 5
+  },
+  {
+   "id": "7.2_slide4",
+   "lessonId": "7.2",
+   "order": 3,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "150 Lisa Jeon\n\nmay be dependent on the CTP in terms of time reference. On the other hand, infinitival\ncomplements are the most tightly integrated grammatically. In contrast with the two other\ncomplement types, infinitival complement verbs are marked with the Class 15 noun class\nprefix kũ- and are non-finite. Non-finite complement clauses cannot stand on their own as\nindependent main clauses, must have the same subject as the matrix verb, and are not marked\nfor TAM and therefore are dependent on the matrix verb for both tense and aspect.\n        The subsequent three subsections provide a discussion of the three types of\ncomplement clauses in Gĩkũyũ. A description of finite (indicative) complement clauses is first\npresented and is followed by a description of less finite (subjunctive) and non-finite\n(infinitival) complement clauses. The final subsection describes different CTPs in Gĩkũyũ, their\nsemantic verb classes, and the complement types that each can take.",
+   "grammarRef": "7.2",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 4
+}

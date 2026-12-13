@@ -1,0 +1,49 @@
+7.2 Object Complements                                                                 Lisa Jeon
+
+        This section follows Noonan’s (2007) definition of complementation: “the syntactic
+situation that arises when a notional sentence or predication is an argument of a predicate”
+(Noonan 2007: 52). The term ‘argument’ refers to the subject or object of the predicate in the
+main clause and the term ‘complement’ denotes the clause that functions as the subject or
+object of that clause. When a predicate can take a complement clause as an argument, it is
+referred to as a ‘complement-taking predicate’ (CTP). This section will focus on complements
+
+                                                                       Object Complements 149
+
+that function as the objects of verbs in Gĩkũyũ. For instance, the proper name Njamba, the
+object of the verb ririkana ‘remember’ in (490) is a NP argument, while the object in (491) is a
+complement clause:
+
+(490) Wambũi nĩararirikanire Njamba.
+    Wambũi nĩ- a- ra-    ririkan -ir          -e Njamba
+   PROP     FOC- SC1- NR.PST- remember -COMPL -FV PROP
+   ‘Wambũi remembered Njamba (yesterday).’
+
+This NP can be replaced by a clause, e.g., atĩ Njamba nĩarathire ‘that Njamba left’, that also
+functions as the object of the matrix clause. This is illustrated in (491).
+
+(491) Wambũi nĩararirikanire [atĩ Njamba nĩarathire].
+    Wambũi nĩ- a- ra-    ririkan -ir      -e [atĩ Njamba nĩ- a- ra-             thi -ir    -e]
+   PROP     FOC- SC1- NR.PST- remember -COMPL -FV COMP PROP     FOC- SC1- NR.PST- go -COMPL -FV
+   ‘Wambũi remembered (yesterday) that Njamba left (yesterday).’
+
+Noonan (2007) describes three main criteria for identifying complement types cross-
+linguistically: (i) the morphology of the predicate—whether the verb form is finite and able to
+stand on its own, or nonfinite (lacking the expected argument and/or TAM-marking for a
+given language); (ii) types of arguments—whether the subject is the same or different from the
+predicate in the main clause (i.e., the matrix predicate) and whether co-referential arguments
+are required or may be omitted; and (iii) external syntactic relation—the grammatical relation
+of the complement to the main clause predicate. Complements may also co-occur with the
+presence of a complementizer (Givón 1980; Dixon 1995; Noonan 2007).
+        Complement clauses in Gĩkũyũ can contain verbs that are fully finite, less finite, or non-
+finite. Gĩkũyũ thus has three types of complement clauses: finite indicative complements, less
+finite subjunctive complements, and non-finite infinitival complements. Finite complements
+are the least integrated grammatically and are the most sentence-like (hereafter, S-like)
+complement type, i.e., they have the same syntactic form as a main clause (Noonan 2007: 59)
+and they can stand alone as an independent main clause. Thus, finite complement verbs can
+have a subject, tense, and aspect that is independent of the matrix verb. Verbs in complement
+clauses are inflected for the indicative mood for situations that are taken to be fact and
+inflected for the subjunctive mood for situations that are not yet realized. Different from their
+indicative counterparts, subjunctive complement clauses are less grammatically integrated
+and take less fully finite verbs that are inflected for the subjunctive mood with the suffix -e.
+Subjunctive complement clauses cannot stand on their own as independent main clauses and
+are less finite; they can have a subject, tense, and aspect independent of the matrix verb but

@@ -1,0 +1,37 @@
+{
+ "lessonId": "7.1.2",
+ "title": "Relative Pronouns",
+ "slides": [
+  {
+   "id": "7.1.2_slide1",
+   "lessonId": "7.1.2",
+   "order": 0,
+   "type": "concept",
+   "title": "Relative Pronouns",
+   "contentMarkdown": "7.1.2 Relative Pronouns\n\nAs illustrated in (466) and immediately above in (467), Gĩkũyũ relative clauses may be\nintroduced by a relative pronoun formed by the agreement-class prefix for the head noun plus\nthe relativizer rĩa. Table 10 in section 2.2.1.4 lists the relative pronoun for each of the noun\nclasses. Following are three examples of relative pronouns using the identical noun stem\nmũcuha ‘swing’ inflected in three different noun-classes—the diminutive (NC12), which is an\nattested example from a narrative; NC3, which is the typical class for this stem; and NC7, the\naugmentative class.\n\n(468) NC12 Relative Pronoun\n    kamũcuha [(karĩa) karĩ kega mũno]\n    ka- mũ- cuha [(ka- rĩa) ka- a- rĩ ka- ega mũno]\n   NC12- NC3- swing AC12- REL SC12- PST- COP AC12- good very\n   'the (little) swing that was very good'\n\n(469) NC3 Relative Pronoun\n    mũcuha [(ũrĩa) warĩ mwega mũno]\n    mũ- cuha [(ũ- rĩa) ũ- a- rĩ mũ- ega mũno]\n   NC3- swing AC3- REL SC3- PST- COP AC3- good very\n   ‘the swing that was very good’",
+   "grammarRef": "7.1.2",
+   "xpReward": 5
+  },
+  {
+   "id": "7.1.2_slide2",
+   "lessonId": "7.1.2",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(470) NC7 Relative Pronoun\n    kĩmũcuha [(kĩrĩa) kĩarĩ kĩega mũno]\n    kĩ- mũ- cuha [(kĩ- rĩa) kĩ- a- rĩ kĩ- ega mũno]\n   NC7- NC3- swing AC7- REL SC7- PST- COP AC7- good very\n   ‘the (big) swing that was very good’\n\nIn each of these three examples, the form of the relative pronoun is determined by the class-\nprefix of the head noun and is karĩa, ũrĩa, and kĩrĩa for classes 12, 3, and 7, respectively. These\nthree examples contain a definite head noun, implying that the identity of the ‘swing’ is\nalready known information. When the head of the RC is definite, as in the above examples,\nthen our consultant describes the use or absence of the relative pronoun to be a matter of\nspeaker choice and style. On the other hand, our consultant does not accept the presence of a\n\nRelative Clauses 141",
+   "grammarRef": "7.1.2",
+   "xpReward": 5
+  },
+  {
+   "id": "7.1.2_slide3",
+   "lessonId": "7.1.2",
+   "order": 2,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "relative pronoun in a relative clause whose head is indefinite (e.g. the above examples would\nnot be acceptable if ‘a little swing that was very good’ were being presented as discourse-new\ninformation). We have observed that most of the relative clauses produced during in-class\nelicitation sessions have relative pronouns, while most of the relative clauses found in the\nspontaneous textual data do not. It is a matter for future research (preferably employing\nquantitative methods and using spontaneous data from a variety of spoken and written genres\nof Gĩkũyũ) to assess what information-structuring, interactional, and stylistic considerations\nmay be motivating or inhibiting the use of relative pronouns.",
+   "grammarRef": "7.1.2",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 3
+}

@@ -1,0 +1,17 @@
+{
+ "lessonId": "3.4.7.5",
+ "title": "Progressive",
+ "slides": [
+  {
+   "id": "3.4.7.5_slide1",
+   "lessonId": "3.4.7.5",
+   "order": 0,
+   "type": "concept",
+   "title": "Progressive",
+   "contentMarkdown": "3.4.7.5 Progressive\n\n      Also a “subtype of imperfective” (Payne, 1997: 239), the progressive aspect “implies an\nongoing, dynamic process”. The progressive aspect is unmarked in Gĩkũyũ, as in (231):\n\n\n\n\n\n78 Jonas Wittke\n\n\n\n(231) nĩmaraina\n    nĩ- ma- ra-       in -∅       -a\n   FOC- SC2- CR.PRES- sing -PROG -FV\n   ‘They are singing (now).’",
+   "grammarRef": "3.4.7.5",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

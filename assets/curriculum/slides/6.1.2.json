@@ -1,0 +1,27 @@
+{
+ "lessonId": "6.1.2",
+ "title": "Tag Questions",
+ "slides": [
+  {
+   "id": "6.1.2_slide1",
+   "lessonId": "6.1.2",
+   "order": 0,
+   "type": "concept",
+   "title": "Tag Questions",
+   "contentMarkdown": "6.1.2 Tag Questions\n\nA secondary way to form yes/no questions is by adding a tag to the declarative\nstatement: kana, nĩguo, or kana tiguo. Kana ‘or,’ and nĩguo ‘is it so’, are used to request\nconfirmation of the preceding statement.\n\n(368) Wanjirũ nĩ mwarimũ, kana?\n    Wanjirũ nĩ mũ- arimũ kana\n   PROP      FOC NC1- teacher or\n   ‘Wanjirũ is a teacher, right?’\n\n(369) Wanjirũ nĩ mwarimũ, nĩguo?\n    Wanjirũ nĩ mũ- arimũ nĩ- guo\n   PROP      FOC NC1- teacher FOC- so\n   ‘Wanjirũ is a teacher, right?’\n\n(370) Wanjirũ ti mwarimũ, kana?\n    Wanjirũ ti mũ- arimũ kana\n   PRO       NEG NC1- teacher or\n   ‘Wanjirũ is not a teacher, right?’\n\n(371) Wanjirũ ti mwarimũ, nĩguo?\n    Wanjirũ ti mũ- arimũ nĩ- guo\n   PROP      NEG NC1- teacher FOC- so\n   ‘Wanjirũ is not a teacher, right?’\n\nKana tiguo ‘or is it not so,’ requests disconfirmation:\n\nYes/No Questions 115\n\n(372) Wanjirũ nĩ mwarimũ, kana tiguo?\n    Wanjirũ nĩ mũ- arimũ kana ti- guo\n   PROP     FOC NC1- teacher or       NEG- so\n   ‘Wanjirũ is a teacher, or is that not right?’\n\n(373) Wanjirũ ti mwarimũ, kana tiguo?\n    Wanjirũ ti mũ- arimũ kana ti- guo\n   PROP     NEG NC1- teacher or       NEG- so\n   ‘Wanjirũ is not a teacher, or is that not right?’",
+   "grammarRef": "6.1.2",
+   "xpReward": 5
+  },
+  {
+   "id": "6.1.2_slide2",
+   "lessonId": "6.1.2",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "As seen in examples (368)-(373), tags with both positive and negative polarity can be used\nfollowing a statement containing either the affirmative or negative copula. This is also true\nwith more prototypical verbs:\n\n(374) nĩmũrugĩte, nĩguo?\n    nĩ- mũ- rug -ĩt -e nĩ- guo\n   FOC- 2PL- cook -PERF -FV FOC- so\n   ‘You (PL) have cooked, right?’\n\n(375) nĩmũrugĩte, kana tiguo?\n    nĩ- mũ- rug -ĩt -e kana ti-          guo\n   FOC- 2PL- cook -PERF -FV or    NEG- so\n   ‘You (PL) have cooked, or is that not right?’\n\n(376) mũtirugĩte, nĩguo?\n    mũ- ti- rug -ĩt -e nĩ- guo\n   2PL- NEG- cook -PERF -FV FOC- so\n   ‘You (PL) have not cooked, right?’\n\n(377) mũtirugĩte, kana tiguo?\n    mũ- ti- rug -ĩt -e kana ti-          guo\n   2PL- NEG- cook -PERF -FV or    NEG- so\n   ‘You (PL) have not cooked, or is that not right?’",
+   "grammarRef": "6.1.2",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 2
+}

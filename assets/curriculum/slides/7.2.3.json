@@ -1,0 +1,37 @@
+{
+ "lessonId": "7.2.3",
+ "title": "Non-Finite Complements",
+ "slides": [
+  {
+   "id": "7.2.3_slide1",
+   "lessonId": "7.2.3",
+   "order": 0,
+   "type": "concept",
+   "title": "Non-Finite Complements",
+   "contentMarkdown": "7.2.3 Non-Finite Complements\n\nThe final type of complement clause is the infinitival complement, the most\nstructurally reduced type of complement. Different from the two other complement types,\ninfinitival complement verbs are marked with the Class 15 noun class prefix kũ- and are non-\nfinite; they may be considered nominalizations, since they are marked with a noun-class\nprefix. In non-finite complement clauses, the identity of the subject of the complement clause\nmust be identical to that of the matrix verb. In addition, non-finite complement verbs are not\nmarked for TAM and are therefore dependent on the matrix verb in terms of both tense and\naspect. The types of verbs that can serve as the matrix verb for non-finite complement clauses\ninclude aspectual verbs and verbs of desire and manipulation. This is exemplified in (507)-(512)\nbelow, where the ungrammatical examples ((508), (510), and (512)) demonstrate that non-\nfinite infinitival complements cannot stand on their own as independent main clauses.",
+   "grammarRef": "7.2.3",
+   "xpReward": 5
+  },
+  {
+   "id": "7.2.3_slide2",
+   "lessonId": "7.2.3",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(507) nĩndĩrambĩrĩrie [kũrĩa].\n    nĩ- N-    ra-      amb -ĩrĩr        -i      -e [kũ- rĩ -a]\n   FOC- 1SG.SUBJ- NR.PST- start -INTENS -TRNS -FV NC15- eat -FV\n   ‘I began to eat (yesterday).’\n\nObject Complements 155\n\n(508) *kũrĩa.\n    * kũ- rĩ -a\n     NC15- eat -FV\n\n(509) Wangware nĩerĩgĩrĩire [gũthoma mbuku].\n    Wangware nĩ- a- Ø-       ĩrĩgĩr -ĩ -ir   -e [kũ- thom -a N- buku]\n   PROP           FOC- SC1- RM.PST- intend -APP -COMPL -FV NC15- read   -FV NC9- book\n   ‘Wangware intended to read the book (before yesterday).’\n\n(510) *gũthoma mbuku.\n    * kũ- thom -a N- buku\n     NC15- read    -FV NC9- book\n\n(511) Wambũi nĩaretĩkĩririe [Mũturi kwĩruta rũrĩmĩ rũngĩ].\n    Wambũi nĩ- a- ra-     ĩtĩkĩr -ir   -i    -e\n   PROP      FOC- SC1- NR.PST- allow -COMPL -TRNS -FV\n   [Mũturi kũ- ĩ-         rut -a rũ- rĩmĩ rũ- ngĩ]\n   PROP     NC15- REFL- learn -FV NC11- tongue AC11- another\n   ‘Wambũi allowed Mũturi to learn another tongue (yesterday).’\n\n(512) *Mũturi kwĩruta rũrĩmĩ rũngĩ.\n    * Mũturi kũ- ĩ-  rut -a rũ- rĩmĩ rũ- ngĩ\n     PROP     NC15- REFL- learn -FV NC11- tongue AC11- another",
+   "grammarRef": "7.2.3",
+   "xpReward": 5
+  },
+  {
+   "id": "7.2.3_slide3",
+   "lessonId": "7.2.3",
+   "order": 2,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "In (509), the matrix verb ĩrĩgĩra ‘intend’ is in the remote past tense whereas the complement\nverb thoma ‘read’ is marked with the Class 15 infinitival prefix kũ- and receives no TAM\nmarking. Wangware, The subject indexed on the matrix verb with the noun class 1 subject\nprefix a-, has the same identity as the subject of the complement verb. Further, in (511), the\nmatrix verb ĩtĩkĩra ‘allow’ is marked for the near past tense with the prefix ra- and for the\ncompletive aspect with the suffix –ir. However, the complement verb ruta ‘learn’ is marked\ninstead with the Class 15 infinitival prefix kũ- and has no TAM marking. The subject of the\nmatrix verb Wambũi, differs from the subject of the complement verb Mũturi.",
+   "grammarRef": "7.2.3",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 3
+}

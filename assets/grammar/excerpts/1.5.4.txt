@@ -1,0 +1,46 @@
+1.5.4 Avoiding Sequences of Three Vowels
+
+         Although we have seen that Gĩkũyũ has at least one possible triphthong, (see section
+1.2.5), there are a number of processes that work to avoid a series of three vowels. This means
+that VVV, VV:, and V:V are all avoided, even across syllable boundaries.
+
+                                                                                     Phonology 13
+
+1.5.4.1 Blocking Lengthening
+
+        The vowel lengthening processes described throughout sections 1.5.2 are blocked when
+the otherwise long vowel becomes part of a syllable with another vowel. The vowels in the
+examples in (38), for example, still coalesce but do not undergo the compensatory lengthening
+we would expect. Rather than allow the vowels to lengthen and therefore form CVV: or CV:V
+syllables in conjunction with another vowel, the lengthening is blocked and bimoraic syllables
+are maintained. Similarly, instances of identical consecutive vowels, as seen in the examples in
+(39), collapse into only one instance of the vowel due to the presence of a third vowel in the
+same syllable.
+
+(38)   nĩ-a-ũk-aga = nĩo.kaga                 ‘he/she comes’
+       nĩ-a-ĩ-thamb-ire = nĩe.thambire        ‘he/she washed him/herself (today)’
+       nĩa-ega = nĩe.ga                       ‘they (NC2) are good’
+       kahĩ: nĩka-o-ũ = nĩkoũ                 ‘who is the boy?’
+
+(39)   ndi-ra-a-ina = ndirai.na               ‘I am not currently singing’
+
+1.5.4.2 Using the Palatal Approximant to Split Up Syllables
+
+        There are a couple of environments in which triple vowels are instead avoided by
+splitting instances of three consecutive vowels into two syllables. The first of these two makes
+use of the approximant formation described in section 1.5.3. When ĩ appears between two
+vowels, it becomes y so it is the onset of the syllable it forms with the following vowel. This
+occurs when the subject marker for noun class 9, ĩ, attaches to vowel-initial verb stems:
+
+(40)   V+ĩ+V = V.yV           nĩ-ĩ-ũk-aga = nĩ.yũkaga          ‘it (NC9) comes’
+                              nĩ-ĩ-eth-aga = nĩ.yethaga        ‘it (NC9) searches’
+                              nĩ-ĩ-um-aga = nĩ.yumaga          ‘it (NC9) gets out’
+                              nĩ-ĩ-oy-aga = nĩ.yoyaga          ‘it (NC9) takes’
+
+There are two exceptions to this. When the verb stem starts with ĩ, the three consecutive
+vowels collapse to two since they are all identical. When the verb stem starts with i, the subject
+marker stays as ĩ instead of surfacing as y. This is the only instance out of all of the examples in
+section 1.5.4 where all three vowels are maintained, though they are split into two different
+syllables.
+
+(41)   ĩ+ĩ+ĩ = ĩ:             nĩ-ĩ-ĩtĩkĩr-aga = nĩ:.tĩkĩraga          ‘it (NC9) agrees’

@@ -1,0 +1,23 @@
+# Files added or modified from v1.2.0
+
+- `CHANGELOG.md`
+- `DEVELOPMENT_ROADMAP.md`
+- `README.md`
+- `TEST_REPORT_v1.3.0.md`
+- `lib/domain/tutor_content.dart`
+- `lib/domain/tutor_engine.dart`
+- `lib/knowledge/knowledge_index.dart`
+- `lib/knowledge/personal_library.dart`
+- `lib/learning/learning_summary.dart`
+- `lib/providers.dart`
+- `lib/screens/app_shell.dart`
+- `lib/screens/home_screen.dart`
+- `lib/screens/lesson_screen.dart`
+- `lib/screens/library_screen.dart`
+- `lib/screens/proverbs_screen.dart`
+- `lib/screens/stories_screen.dart`
+- `lib/services/practice_service.dart`
+- `pubspec.yaml`
+- `test/v130_knowledge_test.dart`
+- `tools/verify_v130.py`
+- `MODIFIED_FILES_v1.3.0.md`

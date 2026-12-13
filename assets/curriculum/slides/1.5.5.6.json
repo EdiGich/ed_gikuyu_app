@@ -1,0 +1,17 @@
+{
+ "lessonId": "1.5.5.6",
+ "title": "Exceptions in NC9, NC10",
+ "slides": [
+  {
+   "id": "1.5.5.6_slide1",
+   "lessonId": "1.5.5.6",
+   "order": 0,
+   "type": "concept",
+   "title": "Exceptions in NC9, NC10",
+   "contentMarkdown": "1.5.5.6 Exceptions in NC9, NC10\n\n      For some nouns in classes 9 and 10, attaching the noun class prefix N- does not result in\nthe expected segment. Since these words are borrowed, it is not unusual that they don’t\nconform to the paradigms described in this section, though many borrowed words do in fact\nconform. Some examples of nouns in classes 9 and 10 where the N- is not realized:\n\n(51)   N + bunda = bunda          ‘donkey’         *mbunda\n       N + benjũ = benjũ          ‘pencil’         *mbenjũ\n       N + cukuru = cukuru        ‘school’         *njukuru\n       N + karati = karati        ‘carrot’         *ngarati\n\n\n\n\n\n                                                 18\n\n\n\n                                             Chapter 2\nNouns and Noun Phrases                                                            Jessica Li\n\n        The noun phrase in Gĩkũyũ consists of a noun and any modifiers. Section 2.1 and its\nsubsections deal with noun classes while section 2.2 and its subsections address the structure\nof the noun phrase and the modifiers that can occur within it.",
+   "grammarRef": "1.5.5.6",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

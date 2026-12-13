@@ -1,0 +1,47 @@
+{
+ "lessonId": "4.2",
+ "title": "Predicate Nominals",
+ "slides": [
+  {
+   "id": "4.2_slide1",
+   "lessonId": "4.2",
+   "order": 0,
+   "type": "concept",
+   "title": "Predicate Nominals",
+   "contentMarkdown": "4.2 Predicate Nominals\n\nIn predicate nominals, the copula links the subject to the nominal predicate. As\nmentioned in the introduction, in the case of noun classes in the present tense, the focus\nparticle nĩ is used instead of the copula. In negative predicate nominal clauses, the negative\nfocus particle ti is used instead of a negative copula.\n        Following are some examples of non-present-tense predicate nominal clauses.\n\n(246) nyuma o mwarimũ\n    N- uma o mũ- arimũ\n   1SG- COP.BRP just NC1- teacher\n   ‘I was just a teacher (today).’\n\n(247) ngui yuma o nyamũ\n    N- gui ĩ- uma o N- nyamũ\n   NC9- dog SC9- COP.BRP just NC9- animal\n   ‘The dog was just an animal (today).’\n\n(248) mũtirarĩ arimũ\n    mũ- ti- ra-    rĩ a- arimũ\n   2PL- NEG- NR.PST- COP NC2- teacher\n   ‘You (pl.) were not teachers (yesterday).’\n\n86 Anaí Navarro & Jessica Li\n\n(249) ngui ĩrarĩ nyamũ\n    N- gui ĩ- ra-    rĩ N- nyamũ\n    NC9- dog SC9- NR.PST- COP NC9- animal\n    ‘The dog was an animal (yesterday).’\n\n(250) tũrarĩ arimũ\n    tũ- ra-   rĩ a- arimũ\n    1PL- NR.PST- COP NC2- teacher\n    ‘We were teachers (yesterday).’",
+   "grammarRef": "4.2",
+   "xpReward": 5
+  },
+  {
+   "id": "4.2_slide2",
+   "lessonId": "4.2",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(251) mbembe ndĩarĩ nyamũ\n    N- bembe nd- ĩ- a- rĩ N- nyamũ\n    NC10- corn   NEG- SC9- PST- COP NC9- animal\n    ‘The corn was not an animal (yesterday).’\n\nAs the following examples show, the focus particle and the negative focus particle are only\nused in present predicate nominals in which the subject is a noun belonging to one of the\nseventeen noun classes.\n\n(252) ndĩ mwarimũ\n    N- rĩ mũ- arimũ\n    1SG- COP NC1- teacher\n    ‘I am a teacher.’\n\n(253) mũtirĩ arimũ\n    mũ- ti- rĩ a- arimũ\n    2PL- NEG- COP NC2- teacher\n    ‘You (pl.) are not teachers.’\n\n(254) ngui nĩ nyamũ\n    N- gui nĩ N- nyamũ\n    NC9- dog FOC NC9- animal\n    ‘A dog is an animal.’\n\n(255) mbembe ti nyamũ\n    N- bembe ti N- nyamũ\n    NC10- corn   NEG NC9- animal\n    ‘Corn is not an animal.’\n\nCopular Clauses 87\n\n(256) mataha nĩ irio itahagwo na kaihũri\n    ma- taha nĩ i- rio i- tah -ag -wo na ka- ihũri\n   NC6- taha FOC NC8- food NC8- fetch -HAB -PV with NC12- gourd\n   ‘Mataha is food scooped with a little half gourd.’",
+   "grammarRef": "4.2",
+   "xpReward": 5
+  },
+  {
+   "id": "4.2_slide3",
+   "lessonId": "4.2",
+   "order": 2,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "As seen above, in contrast with (252) and (253), which both used forms of the copula rĩ to join\nthe subject and the predicate, (254)-(256) use the focus particle nĩ. The subjects in the predicate\nnominal clauses of (252) and (253), are 1st or 2nd person while the subjects in the predicate\nnominal clauses of (254)-(256) fall under noun classes.\n        The reason nĩ and ti are analyzed as focus particles instead of copulas is due to\ndifferences that result when the subject is focused. Copula rĩ is maintained in clauses where\nfirst and second person subjects are focused. Clauses with focused noun class subjects–\nincluding Noun Classes 1 and 2, which include 3rd person singular and 3rd person plural–\nhowever, prohibit nĩ between the two noun phrases.\n\n(257) ndĩ mwarimũ\n    N- rĩ mũ- arimũ\n   1SG- COP NC1- teacher\n   ‘I am a teacher.’\n\n(258) nĩ niĩ ndĩ mwarimũ\n    nĩ niĩ     N- rĩ mũ- arimũ\n   FOC 1SG.PRO 1SG- COP NC1- teacher\n   ‘It is I who am a teacher.’\n\n(259) Wanjirũ nĩ mwarimũ\n    Wanjirũ nĩ mũ- arimũ\n   PROP       FOC NC1- teacher\n   ‘Wanjirũ is a teacher.’\n\n(260) nĩ Wanjirũ mwarimũ\n    nĩ Wanjirũ mũ- arimũ\n   FOC PROP       NC1- teacher\n   ‘It is Wanjirũ who is a teacher.’",
+   "grammarRef": "4.2",
+   "xpReward": 5
+  },
+  {
+   "id": "4.2_slide4",
+   "lessonId": "4.2",
+   "order": 3,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "88 Anaí Navarro & Jessica Li\n\n(261) *nĩ Wanjirũ nĩ mwarimũ\n    * nĩ Wanjirũ nĩ mũ- arimũ\n      FOC PROP      FOC NC1- teacher\n\nIn example (258) the subject is focused by adding the focus marker nĩ before the subject, and\nthe inflected copula ndĩ remains between the subject and the nominal predicate. In example\n(260), however, focusing the subject results in elimination of the link between the subject and\nnominal predicate, so that a clause maintaining nĩ between the two is ungrammatical, as in\n(261).",
+   "grammarRef": "4.2",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 4
+}

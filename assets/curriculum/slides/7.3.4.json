@@ -1,0 +1,57 @@
+{
+ "lessonId": "7.3.4",
+ "title": "Purpose/Reason",
+ "slides": [
+  {
+   "id": "7.3.4_slide1",
+   "lessonId": "7.3.4",
+   "order": 0,
+   "type": "concept",
+   "title": "Purpose/Reason",
+   "contentMarkdown": "7.3.4 Purpose/Reason\n\nGĩkũyũ uses a conjunction such as tondũ ‘because,’ as well as nĩguo and nĩgetha ‘that’ to\nexpress purpose or reason. The latter two conjunctions are completely interchangeable and\nboth mean ‘so that.’ It is cross-linguistically common for the infinitive to be used if the subject\nwithin the purpose clause is the same as the subject of the main clause (Haspelmath 1989, as\n\nAdverbial Clauses and Converbs 165\n\ncited in Thompson et al. 2007). Gĩkũyũ follows this pattern, but the infinitive can also be used\nwith nĩũndũ for purpose clauses with different subjects than their main clause.\n        Examples (536) and (537) illustrate same-subject purpose clauses.\n\n(536) ũgĩakĩrwo ũgĩthiũrũrũkio na mahiga nigetha atĩ ndũkagwe,\n    ũ- kĩ- ak -ĩr -wo ũ- kĩ- thi -ũrũr -ũr        -ĩk -i   -o na ma- higa\n   SC3- SEQ- build -APP -PV SC3- SEQ- go -INTENS -REVERS MID -TRNS -PV with NC6- stone\n   nĩgetha atĩ     nd- ũ- ka-         gũ -e\n   so.that   COMP NEG- SC3- CR.PRES- fall -SJV\n   ‘The tree was built for and encircled with stones so that it apparently would not fall.’",
+   "grammarRef": "7.3.4",
+   "xpReward": 5
+  },
+  {
+   "id": "7.3.4_slide2",
+   "lessonId": "7.3.4",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(537) ndugire irio nĩguo mwana arĩe\n    N-    rug -ir      -e i- rio nĩguo mũ- ana a- rĩ -e\n   1SG.SUBJ- cook -COMPL -FV NC8- food so.that NC1- child SC1- eat -SJV\n   ‘I cooked food so that the child could eat.’\n\nThe following three sentences contrast the different strategies of constructing purpose\nclauses. In (538), the different subject clause is introduced with nĩgetha and is followed by the\nverb in the subjunctive. Sentence (539), which contains a same-subject purpose clause, uses\nthe infinitive. The last example also contains the infinitive, but it must be preceded by nĩũndũ,\nwhich generally means ‘because’ but literally means ‘business/thing of,’ followed by a\npossessive pronoun.\n\n(538) tũrathire Nyairobi nĩgetha wone Wangware\n    tũ-    ra-    thi -ir    -e Nyairobi nĩgetha ũ-                   on -e Wangware\n   1PL.SUBJ- NR.PST- go -COMPL -FV Nairobi       so.that   2SG.SUBJ- see -SJV PROP\n   ‘We went to Nairobi (yesterday) so that you might see Wangware.’\n\n(539) tũrathire Nyairobi kũona Wangware\n    tũ-    ra-    thi -ir   -e Nyairobi kũ- on -a Wangware\n   1PL.SUBJ- NR.PST- go -COMPL -FV Nairobi       NC15- see -FV PROP\n   ‘We went to Nairobi (yesterday) to see Wangware.’",
+   "grammarRef": "7.3.4",
+   "xpReward": 5
+  },
+  {
+   "id": "7.3.4_slide3",
+   "lessonId": "7.3.4",
+   "order": 2,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "As mentioned above, the following sentence shows the conjunction nĩũndũ used with the\npossessive pronoun wakũ. This is followed by the infinitive.\n\n166 Samantha Mauney\n\n(540) tũrathire Nyairobi nĩũndũ waku kũona Wangware\n    tũ-    ra-    thi -ir    -e Nairobi nĩũndũ waku kũ- on -a Wangware\n   1PL.SUBJ- NR.PST- go -COMPL -FV Nairobi because 2SG.POS NC15- see -FV PROP\n   ‘We went to Nairobi (yesterday) for you to see Wangware.’\n\nHere, reason is expressed with the conjunction nĩũndũ ‘because.’ Like in English, the verb\nmorphology in Gĩkũyũ remains unchanged when the adverbial clause is formed.\n       Sentences (542)-(544) show that conjunctions like tondũ can be used to coordinate two\nindependent clauses. Ndirarĩ mwega can form a complete sentence (541), or it can be used with\na coordinating conjunction to form an optional adjunct, as in (542).\n\n(541) ndirarĩ mwega\n    N- ti- ra-   rĩ mwega\n   1SG- NEG- NR.PST- COP well\n   ‘I wasn’t well (yesterday).’",
+   "grammarRef": "7.3.4",
+   "xpReward": 5
+  },
+  {
+   "id": "7.3.4_slide4",
+   "lessonId": "7.3.4",
+   "order": 3,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(542) ndĩrathire kũrĩ ndagĩtarĩ tondũ ndirarĩ mwega\n    N- ra-    thi -ir    -e kũ- rĩ N- dagĩtarĩ tondũ N- ti-             ra-     rĩ mwega\n   1SG- NR.PST- go -COMPL -FV NC17- COP NC9- doctor    because 1SG- NEG- NR.PST- COP well\n   ‘I went to the doctor (yesterday) because I wasn’t well.’\n\nExamples (543) and (544) further illustrate that the adjunct does not change when derived\nfrom a simple sentence, even when the subjects within the main clause and the adverbial\nclause differ.\n\n(543) mwarĩ wakwa ndaraiguaga wega\n    mũ- arĩ  ũ- akwa nd- a- ra-                aigu -ag -a wega\n   NC1- daughter AC1- 1SG.POS NEG- SC1- NR.PST- feel -IMPF -FV well\n   ‘My daughter wasn’t feeling well (yesterday).’\n\n(544) ndĩrathire kũri ndagĩtarĩ tondũ mwarĩ wakwa ndaraiguaga wega\n    N- ra-    thi -ir    -e kũ- rĩ N- dagĩtarĩ tondũ\n   1SG- NR.PST- go -COMPL -FV NC17- COP NC9- doctor    because\n   mũ- arĩ       ũ- akwa nd- a- ra-            aigu -ag -a wega\n   NC1- daughter AC1- 1SG.POS NEG- SC1- NR.PST- feel -IMPF -FV well\n   ‘I went to the doctor (yesterday) because my daughter wasn’t feeling well.’",
+   "grammarRef": "7.3.4",
+   "xpReward": 5
+  },
+  {
+   "id": "7.3.4_slide5",
+   "lessonId": "7.3.4",
+   "order": 4,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "The phrase mwarĩ wakwa ndaraiguaga wega remains the same in both sentences even though the\nsubjects of the two clauses are different.\n\nAdverbial Clauses and Converbs 167",
+   "grammarRef": "7.3.4",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 5
+}

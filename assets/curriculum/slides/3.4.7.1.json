@@ -1,0 +1,17 @@
+{
+ "lessonId": "3.4.7.1",
+ "title": "Processual",
+ "slides": [
+  {
+   "id": "3.4.7.1_slide1",
+   "lessonId": "3.4.7.1",
+   "order": 0,
+   "type": "concept",
+   "title": "Processual",
+   "contentMarkdown": "3.4.7.1 Processual\n\n        The processual marker is specific to persistive event verbs. Morrison (2011: 255) defines\npersistive events as those which “began at some point in the past and occur continuously until\nthe time of speaking”. See (222); note thamb means ‘wash’, with -ĩr marking the persistive event\n‘swim’ which is now fully lexicalized; our consultant sees these verbs as clearly related due to\nthe ongoing activity in water:\n\n(222) nĩndĩrathambĩɾa\n    nĩ- N-     ra-    thamb -ĩr           -a\n   FOC- 1SG.SUBJ- CR.PRES- wash     -PROC -FV\n   ‘I am swimming.’\n\nWe have confirmed that processual marker -ĩr can co-occur with applicative -ĩr, as in (223):\n\n(223) nĩndĩramũthambĩrĩra\n    nĩ- N-    ra-    mũ- thamb -ĩr -ĩr               -a\n   FOC- 1SG.SUBJ- CR.PRES- OC1- wash    -APP -PROC -FV\n   ‘I am swimming for him/her.’\n\nAccording to our consultant, the above construction (which she produced) is totally\nacceptable, but she feels she has never said it before. This is unsurprising, given the strange\nsituation involving ‘swimming for another person’. For this reason, constructions like these\n\n\n\n\n\n76 Jonas Wittke\n\n\n\nare probably uncommon in general. Further research could reveal which constructions allow\nboth suffixes (together) and which do not.",
+   "grammarRef": "3.4.7.1",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

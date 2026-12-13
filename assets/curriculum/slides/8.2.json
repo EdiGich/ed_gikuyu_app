@@ -1,0 +1,67 @@
+{
+ "lessonId": "8.2",
+ "title": "Color Terms                                                   Jonas Wittke & Jessica LI",
+ "slides": [
+  {
+   "id": "8.2_slide1",
+   "lessonId": "8.2",
+   "order": 0,
+   "type": "concept",
+   "title": "Color Terms                                                   Jonas Wittke & Jessica LI",
+   "contentMarkdown": "8.2 Color Terms                                                   Jonas Wittke & Jessica LI\n\nIn the adjective class, Gĩkũyũ has three colors: tune ‘red’, erũ ‘white’, and irũ ‘black’.\nTraditionally (i.e. for speakers in generations older than our consultant), all colors were\nreferred to using these three terms. Our consultant recalled a time when her grandmother\nrequested her brown hat; because only three terms for color were available to her, she\nrequested her ngũbia njirũ ‘black hat’.\n       According to Berlin and Kay (1969: 2):\n\n“If a language encodes fewer than eleven basic color categories, then there are strict\n       limitations on which categories it may encode. The distributional restrictions of color\n       terms across languages are: 1. All languages contain terms for white and black. 2. If a\n       language contains three terms, then it contains a term for red. 3. If a language contains\n       four terms, then it contains a term for either green or yellow (but not both).”",
+   "grammarRef": "8.2",
+   "xpReward": 5
+  },
+  {
+   "id": "8.2_slide2",
+   "lessonId": "8.2",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "In their discussion, the authors say that basic color terms should ideally be monolexemic. As\nmentioned above, Gĩkũyũ has three basic, monolexemic color terms; the three terms are for\nthe colors red, white, and black, just as predicted by Berlin and Kay.\n        When these colors are referred to on their own, without modifying a noun, the\nadjective marker for Noun Class 14 (mũ-) is used, to agree with rangi ‘color’:\n\n(565) rangi mũtune\n    rangi mũ- tune\n   NC14.color NC14- red\n   ‘red color’\n\n174 Jonas Wittke & Jessica Li\n\n(566) rangi mwerũ\n    rangi mũ- erũ\n    NC14.color NC14- white\n    ‘white color’\n\n(567) rangi mũirũ\n    rangi mũ- irũ\n    NC14.color NC14- black\n    ‘black color’\n\nMore recently, other colors have come to be expressed in Gĩkũyũ, but these color terms are\nformed using the associative construction. The following table shows how to form various\ncolor terms.\n\nTable 33: Associative constructions of colors in Gĩkũyũ",
+   "grammarRef": "8.2",
+   "xpReward": 5
+  },
+  {
+   "id": "8.2_slide3",
+   "lessonId": "8.2",
+   "order": 2,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "COLOR         CONSTRUCTION\nOrange        ASSOC. + macungwa (‘orange (fruits)’)\n              ASSOC. + orĩnji\nYellow        ASSOC. + itumbĩ (‘eggs’)\n              ASSOC. + yero\nGreen         ASSOC. + mahuti (‘leaves’)\n              ASSOC. + ngirini\nBlue          ASSOC. + mburuu\nGray          ASSOC. + mũhu (‘ashes’)\nBrown         ASSOC. + tĩri (‘soil’)\n\nAs can be seen in the above table, some speakers use English borrowings for color names (e.g.\norenji ‘orange’, mburuu ‘blue’), versions which are becoming more prevalent in modern-day\nGĩkũyũ. Speakers with less exposure to English more commonly use names of objects to\ndescribe colors, as in the following constructions:\n\n(568) rangi wa macungwa\n    rangi ũ- a      ma- cungwa\n    NC14.color AC14- ASSOC NC6- orange\n    ‘orange’ (Lit. ‘color of oranges’)\n\nColor Terms 175\n\n(569) rangi wa itumbĩ\n    rangi ũ- a        i-         tumbĩ\n   NC14.color AC14- ASSOC NC5- egg\n   ‘yellow’ (Lit. ‘color of eggs’)\n\n(570) rangi wa mahuti\n    rangi ũ- a      ma- huti\n   NC14.color AC14- ASSOC NC6- leaf\n   ‘green’ (Lit. ‘color of leaves’)\n\n(571) rangi wa mũhu\n    rangi ũ- a      mũ- hu\n   NC14.color AC14- ASSOC NC3- ash\n   ‘gray’ (Lit. ‘color of ashes’)",
+   "grammarRef": "8.2",
+   "xpReward": 5
+  },
+  {
+   "id": "8.2_slide4",
+   "lessonId": "8.2",
+   "order": 3,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(572) rangi wa tĩri\n    rangi ũ- a            tĩri\n   NC14.color AC14- ASSOC NC14.soil\n   ‘brown’ (Lit. ‘color of soil’)\n\nThe following examples show colors modifying nouns in noun phrases using the associative\nconstruction.\n\n(573) mbuku ya ngirini\n    N- buku ĩ- a     N- kirini\n   NC9- book AC9- ASSOC NC9- green\n   ‘green book’\n\n(574) kahũa ga tĩri\n    ka- hũa ka- a           tĩri\n   NC12- coffee AC12- ASSOC NC14.soil\n   ‘brown coffee’\n\nThe associative construction is not used, however, when the color modifying the noun phrase\nis one of the three monolexemic, basic color terms in Gĩkũyũ (black, white, or red). For those\nthree colors, the color term modifies the noun directly, which provides strong evidence that\nthese three basic color terms belong to the adjective word-class. For example, while ‘brown\ncoffee’ in example (574) above requires the associative construction, ‘red meat’ in example\n(575) below does not:\n\n176 Jonas Wittke & Jessica Li\n\n(575) nyama ndune\n    N- yama N- tune\n    NC9- meat NC9- red\n    ‘red meat’",
+   "grammarRef": "8.2",
+   "xpReward": 5
+  },
+  {
+   "id": "8.2_slide5",
+   "lessonId": "8.2",
+   "order": 4,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "When distinguishing between two or more shades of the same color, speakers refer to the\ndegree to which the color is ‘saturated’ or ‘held’. Compare examples (576), (577), and (578),\nwhich show expressions for ‘light blue’, ‘medium blue’, and ‘dark blue’, respectively:\n\n(576) rangi wa mburuu ĩtarĩ ngwatu\n    rangi ũ- a      mburuu ĩ- ta- rĩ N-                    gwat -u\n    NC14.color AC14- ASSOC blue     NC10- NEG- COP NC10- held -NMZ\n    ‘light blue’ (Lit. ‘color of blue that is not held’)\n\n(577) rangi wa mburuu ngwatagwatu\n    rangi ũ- a      mburuu N- gwata -gwat -u\n    NC14.color AC14- ASSOC blue     NC10- REDUP- held      -NMZ\n    ‘medium blue’ (Lit. ‘color of blue that is held a little’)\n\n(578) rangi wa mburuu ngwatu\n    rangi ũ- a      mburuu N-            gwat -u\n    NC14.color AC14- ASSOC blue     NC10- held -NMZ\n    ‘dark blue’ (Lit. ‘color of blue that is held’)",
+   "grammarRef": "8.2",
+   "xpReward": 5
+  },
+  {
+   "id": "8.2_slide6",
+   "lessonId": "8.2",
+   "order": 5,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "The ‘light blue’ color in (576) is thought of as being a “blue that has not held”. In other words,\nthe blue is less saturated (‘held’) than the other blues in comparison. A reduplicated form (see\nsection 3.3.1 on reduplication) is used in (577) to refer to a ‘medium blue’, one that “has held a\nlittle”. Dark blue, then, is saturated (ngwatu) compared to the other two shades, as shown in\nexample (578).\n         In summary, Gĩkũyũ has three basic, monolexemic color terms, which are consistent\nwith those predicted by Berlin and Kay (1969). Several other colors can be expressed using an\nassociative construction (e.g. ‘color of eggs’, ‘color of leaves’), and some names for colors are\nEnglish borrowings (e.g. mburuu for ‘blue’). Factors such as age, education, and exposure to\nEnglish all appear to influence the range of color terms available to a given speaker.",
+   "grammarRef": "8.2",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 6
+}

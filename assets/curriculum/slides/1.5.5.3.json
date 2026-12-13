@@ -1,0 +1,17 @@
+{
+ "lessonId": "1.5.5.3",
+ "title": "N + r",
+ "slides": [
+  {
+   "id": "1.5.5.3_slide1",
+   "lessonId": "1.5.5.3",
+   "order": 0,
+   "type": "concept",
+   "title": "N + r",
+   "contentMarkdown": "1.5.5.3 N + r\n\n        When N- combines with the alveolar tap r, it becomes nd. This coalescence of N- and r\ninto nd does not occur, however, when preceding the tense/aspect prefix ra-. In this case the\nsequence of the two morphemes is realized as N-’s full syllable ndĩ, followed by ra-. The fact\nthat the two morphemes do not coalesce suggests that speakers have some motivation to keep\nthem separate. This makes sense given that ra- is a tense/aspect prefix and it might be more\ndifficult to maintain the meaning if it is changed.\n\n(47)   N + r = nd          rũ-rĩmĩ (n.)     N-rĩmĩ = ndĩmĩ               ‘tongues’\n                           rĩa (v.)         nĩ-N-rĩ-aga = nĩndĩaga       ‘I eat’\n\n       N+ra- = ndĩ.ra                       nĩ-N-ra-a-ina = nĩndĩraina   ‘I am singing’",
+   "grammarRef": "1.5.5.3",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

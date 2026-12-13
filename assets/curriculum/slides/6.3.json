@@ -1,0 +1,67 @@
+{
+ "lessonId": "6.3",
+ "title": "Negation                                                               Samantha Mauney",
+ "slides": [
+  {
+   "id": "6.3_slide1",
+   "lessonId": "6.3",
+   "order": 0,
+   "type": "concept",
+   "title": "Negation                                                               Samantha Mauney",
+   "contentMarkdown": "6.3 Negation                                                               Samantha Mauney\n\nIn Gĩkũyũ, negation can be expressed morphologically, or syntactically with a negative\ncopula. Morphologically, negation is expressed with the prefixes ti-, ta-, which is affixed after\n\nNegation 127\n\nthe subject concord marker, and nd-, which is affixed before the subject concord marker. (See\nalso section 3.2.3.) The underlying form of the morpheme nd- is ti-. The prenasalized allomorph\nprecedes subject markers that consist of a single vowel, while the morphemes ti- and ta- are\nused elsewhere. In negative constructions, the focus marker prefix nĩ- is always absent. In\npredicate nominal constructions, ti is used as a negative copula and replaces nĩ to form the\nnegative (see also section 4.1).\n        Examples (426)-(434) all illustrate this. In (427), the person agreement prefix is ũ-,\nwhich must take nd- as a negative verbal prefix because it is composed of a single vowel. Note\nalso that the focus marker prefix is absent in example (427).\n\n(426) nĩũgũka\n    nĩ- ũ- kũ-      ũk   -a\n   FOC- 2SG- CR.FUT- come -FV\n   ‘You will come (today).’",
+   "grammarRef": "6.3",
+   "xpReward": 5
+  },
+  {
+   "id": "6.3_slide2",
+   "lessonId": "6.3",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(427) ndũgũka\n    nd- ũ- kũ-      ũk    -a\n   NEG- 2SG- CR.FUT- come -FV\n   ‘You will not come (today).’\n\nThe noun class 2 subject concord prefix ma- must take ti- as a negative verbal prefix because it\nconsists of two phonemes. This is shown in examples (428) and (429).\n\n(428) nĩmagũka\n    nĩ- ma- kũ-     ũk   -a\n   FOC- SC2- CR.FUT- come -FV\n   ‘They will come (today).’\n\n(429) matigũka\n    ma- ti- kũ-     ũk    -a\n   SC2- NEG- CR.FUT- come -FV\n   ‘They will not come (today).’\n\nSimilarly, the subject concord marker for Class 7 is kĩ-. Because it consists of two phonemes, it\nrequires the negative morpheme ti-.\n\n128 Samantha Mauney\n\n(430) kĩũra nĩkĩrarũga\n    kĩ- ũra nĩ- kĩ- ra-          rũg -a\n   NC7- frog FOC- SC7- CR.PRES- jump -FV\n   ‘A frog is hopping.’\n\n(431) kĩũra gĩtirarũga\n    kĩ- ũra kĩ- ti- ra-          rũg -a\n   NC7- frog SC7- NEG- CR.PRES- jump -FV\n   ‘A frog is not hopping.’\n\nThe subject concord prefix used in the negative existential clause below in (432) is kũ-, which is\ncomposed of more than one phoneme, and so ti- is used. On the other hand, in the purpose\nclause in sentence (433), the subject concord marker ũ- is used. This requires the negative\nprefix to be nd-.",
+   "grammarRef": "6.3",
+   "xpReward": 5
+  },
+  {
+   "id": "6.3_slide3",
+   "lessonId": "6.3",
+   "order": 2,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(432) gũtiari mũtĩ ũcio\n    kũ- ti- a-      rĩ mũ- tĩ         ũcio\n   SC17- NEG- RM.PST- COP NC3- tree ANA.DEM3\n   ‘That tree didn’t exist (in that place) (before yesterday).’\n\n(433) nĩgetha ndũkagũe\n    nĩgetha nd- ũ- ka-           gũ -e\n   so.that   NEG- SC3- CR.PRES- fall -SJV\n   ‘so that it (the tree) would not fall.’\n\nThe following example is interesting because, if observing the surface form in isolation, it\nappears to contradict the previous generalization. That is, if the underlying form of the subject\nconcord marker were i-, then we would expect that the negated form of the verb would be\n*ndihana instead of the given form. However, the underlying form of the subject concord\nmarker is actually ci-. For more on the distribution of ci-/i- see section 2.1.1.4. Thus, the\nunderlying form is what takes precedence in determining which negative morpheme prefix is\napplied rather than how the morpheme is realized phonetically.\n\n(434) itahana ta citũ\n    ci- ta- han     -a ta ci- itũ\n   SC10- NEG- look.like -FV like AC10- 1PL.POS\n   ‘(Clothing) that doesn’t look like ours.’\n\nNegation 129",
+   "grammarRef": "6.3",
+   "xpReward": 5
+  },
+  {
+   "id": "6.3_slide4",
+   "lessonId": "6.3",
+   "order": 3,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "Regarding the distribution of ti- versus ta-, Mugane (1997: 148) states that ti- is used in main\nclauses, while ta- is used in subordinate clauses. Our data generally supports this, although\nthere are a few exceptions to this claim. The following example illustrates one such exception,\nsince ta- (rather than the expected ti-) is being used within a main clause.\n\n(435) nĩkĩ gũtarĩ arimũ mathũire ciana\n    nĩkĩ kũ- ta- rĩ a- arimũ ma- thũ -ir            -e ci- ana\n   why SC17- NEG- COP NC2- teacher SC2- hate -COMPL -FV NC8- child\n   ‘Why do no teachers hate children?’ (Lit. ‘Why are there no teachers (that) hate children?’)\n\nOur consultant asserts that ta- is used “more generally” while ti- is used when the negative\ncircumstance is temporary or bounded in time.\n        In predicate nominal constructions with noun-class subjects (i.e. subjects that are not\n1 or 2 person), ti is used as the negative copula in the place of the affirmative copula nĩ (see\n st    nd",
+   "grammarRef": "6.3",
+   "xpReward": 5
+  },
+  {
+   "id": "6.3_slide5",
+   "lessonId": "6.3",
+   "order": 4,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "section 4.1). As an answer to a polar question, the negative response particle aca can be used in\na manner similar to ‘no’ in English. When used in this way, ti is used obligatorily to negate\npredicates in predicate nominal constructions. They can be observed below in the following\npredicate nominal constructions.\n        Example (436) is a simple, affirmative predicate nominal clause, while example (437)\nshows the negative particle being used in the place of the affirmative copula.\n\n(436) Wambũi nĩ mwarimũ\n    Wambũi nĩ mũ- arimũ\n   PROP      COP NC1- teacher\n   ‘Wambũi is a teacher.’\n\n(437) Wambũi ti mwarimũ\n    Wambũi ti mũ- arimũ\n   PROP      NEG NC1- teacher\n   ‘Wambũi is not a teacher.’\n\nExample (438) shows aca ‘no’ accompanying a negative predicate nominal construction.\nExample (437) above, which is the same sentence without the negative response particle, is\nevidence that aca is optional.\n\n(438) Aca, Wambũi ti mwarimũ\n    aca Wambũi ti mũ- arimũ\n   no PROP       NEG NC1- teacher\n   ‘No, Wambũi is not a teacher.’\n\n130 Samantha Mauney",
+   "grammarRef": "6.3",
+   "xpReward": 5
+  },
+  {
+   "id": "6.3_slide6",
+   "lessonId": "6.3",
+   "order": 5,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "To date, we have found no evidence of negative indefinite pronouns like ‘no one’, ‘nobody’, and\n‘nothing’. Arguments cannot be negated in the language. Instead, negative existential clauses\nare used as another form of predicate negation. This construction is formed by prefixing the\nnegative morpheme ti- to the copula (see section 4.1).\n\n(439) nĩkũrĩ kahũa\n    nĩ- kũ- rĩ ka- hũa\n   FOC- SC17- COP NC12- coffee\n   ‘There is coffee.’\n\n(440) gũtirĩ na kahũa\n   kũ- ti- rĩ na ka- hũa\n   SC17- NEG- COP with NC12- coffee\n   ‘There is no coffee.’\n\n(441) nĩtũrĩ na ngari\n   nĩ- tũ-     rĩ na N- kari\n   FOC- 1PL.SUBJ -COP OBL NC9- car\n   ‘We have a car.’\n\n(442) tũtirĩ na ngari\n   tũ-      ti- rĩ na N- kari\n   1PL.SUBJ- NEG- COP OBL NC9- car\n   ‘We don’t have a car.’",
+   "grammarRef": "6.3",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 6
+}

@@ -1,0 +1,20 @@
+1.4 Tone
+
+Due to the time constraints imposed by a Field Methods course, it is unfortunately not possible
+to give tone the detailed treatment it deserves in a sketch grammar. Interested readers should
+consult Clements (1984) for details and a thorough analysis.
+        Gĩkũyũ has two tones (high and low, represented here as H and L respectively) and
+downstep. Although we do not treat tone in depth, we do have evidence that it is contrastive
+since we have found many minimal pairs of words differing only in tone pattern.
+
+(24)   mata (LH)       ‘saliva’
+       mata (HH)       ‘big stomachs’
+
+       thũra (LL)      ‘hate’
+       thũra (LH)      ‘hate me’
+
+Tone is essential in verb tenses (see section 3.2.5 for a discussion of this). Certain tone patterns
+indicate certain tense and aspect combinations, as seen in (25).
+
+(25)   nĩaro:kire (HHLH)      ‘he/she came early this morning’
+       nĩaro:kire (HHHL)      ‘he/she came yesterday’

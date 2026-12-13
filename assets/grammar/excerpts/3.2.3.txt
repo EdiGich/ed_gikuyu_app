@@ -1,0 +1,26 @@
+3.2.3 Negative
+
+        In discussing negative formations, Clements (1984) refers to a “negative formative,” the
+prefix ti-. This prefix does appear following the subject in some negative formations, but not
+all. Below I discuss person-subject negative formatives, followed by noun-class subject
+negative formatives. See also section 6.3.
+        In verbs with single-vowel subject forms, such as those seen in (158) and (159) below,
+the negative formative appears word-initially as nd-, preceding the (single-vowel) subject
+prefix. Verbs with other subject forms are marked with negative formative ti-, which follows
+the subject prefix. Examples (160)-(162) show this very clearly. Example (163) also shows
+negative formative ti- in second position, although this is less obvious on the surface.
+
+(158) ndũthiaga
+    nd- ũ-     thi -ag -a
+   NEG- 2SG.SUBJ- go -HAB -FV
+   ‘You(sg) don’t go (habitually).’
+
+(159) ndaroka
+    nd- a- ra-        ũk   -a
+   NEG- SC1- CR.PRES- come -FV
+   ‘He/she is not coming (now).’
+
+(160) tũtiũkaga
+    tũ-    ti- ũk      -ag -a
+   1PL.SUBJ- NEG- come -HAB -FV
+   ‘We don’t come (habitually).’

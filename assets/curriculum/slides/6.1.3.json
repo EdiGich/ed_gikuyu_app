@@ -1,0 +1,17 @@
+{
+ "lessonId": "6.1.3",
+ "title": "Answering Yes/No Questions",
+ "slides": [
+  {
+   "id": "6.1.3_slide1",
+   "lessonId": "6.1.3",
+   "order": 0,
+   "type": "concept",
+   "title": "Answering Yes/No Questions",
+   "contentMarkdown": "6.1.3 Answering Yes/No Questions\n\n       In answering yes/no questions, ĩĩ is used for an affirmative response, and aca is used for\na negative response. In addition, repetition of the interrogative clause in declarative\nintonation, with the appropriate changes for person and polarity, is optional.\n\n\n\n\n\n116 Anaí Navarro\n\n\n\n(378) Q: wĩ na benjũ?                           A: ĩĩ, (ndĩ na benjũ)\n    ũ- rĩ na benjũ                                    ĩĩ N- rĩ na benjũ\n    2SG- COP with NC9.pencil                       yes 1SG- COP with NC9.pencil\n    ‘Do you have a pencil?’                        ‘Yes, (I have a pencil)’\n\n(379) Q: wĩ na benjũ?                           A: aca, (ndirĩ na benjũ)\n    ũ- rĩ na benjũ                                   aca N- ti- rĩ na benjũ\n    2SG- COP with NC9.pencil                       no 1SG- NEG- COP with NC9.pencil\n    ‘Do you have a pencil?’                        ‘No, (I don’t have a pencil)’\n\nLess definitive answers than ĩĩ and aca are ndiũĩ, anga, and hihi, the former meaning ‘I don’t\nknow’ and the latter two each meaning ‘maybe’.",
+   "grammarRef": "6.1.3",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

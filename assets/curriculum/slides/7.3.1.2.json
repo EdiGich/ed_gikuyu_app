@@ -1,0 +1,37 @@
+{
+ "lessonId": "7.3.1.2",
+ "title": "‘After’",
+ "slides": [
+  {
+   "id": "7.3.1.2_slide1",
+   "lessonId": "7.3.1.2",
+   "order": 0,
+   "type": "concept",
+   "title": "‘After’",
+   "contentMarkdown": "7.3.1.2 ‘After’\n\nEvents that take place prior to the main clause event (i.e. events which the main-clause\nevent occurs ‘after’) are expressed modifying the verb uninflected for tense. This applies\nregardless of the tense of the verb within the main clause. Examples (517) and (518) illustrate\nhow the adverbial clause remains unchanged regardless of the tense of the verb in the main\nclause. As with before constructions, these after constructions can be described as adverbial\nclauses because they are dependent. Ona ngũkũ is not an acceptable independent clause in\nGĩkũyũ except as an imperative ‘see/find the chicken!’.\n\n(516) nĩonire ngũkũ\n    nĩ- a- on -ir   -e N- gũkũ\n   FOC- SC1- find -COMPL -FV NC9- chicken\n   ‘He found the chicken (yesterday).’\n\n(517) ona ngũkũ ĩyo nĩtũrarĩire\n    a- on -a N- gũkũ ĩyo              nĩ- tũ-        ra-      rĩ -ir       -e\n   SC1- find -FV NC9- chicken ANA.DEM9 FOC- 1PL.SUBJ- NR.PST- eat -COMPL -FV\n   ‘After he found that chicken, we ate (yesterday).’",
+   "grammarRef": "7.3.1.2",
+   "xpReward": 5
+  },
+  {
+   "id": "7.3.1.2_slide2",
+   "lessonId": "7.3.1.2",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(518) ona ngũkũ ĩyo nĩtũkũria\n    a- on -a N- gũkũ ĩyo              nĩ- tũ-        kũ-      rĩ -a\n   SC1- find -FV NC9- chicken ANA.DEM9 FOC- 1PL.SUBJ- CR.FUT- eat -FV\n   ‘After he finds that chicken, we will eat (today).’\n\nFinally, the ‘after’ construction is contrasted with the ‘before’ construction in the following\ntwo sentences. Sentences (519) and (520) are identical except for the addition of the posterior-\nclause prefix tana- in (520) and kuma ‘from’ in (519). Kuma is required in (519) in order to\nexpress the temporal distance of ‘three hours later’. The stem of this word is uma 'come from',\nand generally indicates distance in time or place.\n\nAdverbial Clauses and Converbs 161\n\n(519) mathaa matatũ kuma ona ngũkũ ĩyo nĩtũrarĩire\n    ma- thaa ma- tatũ kuma a- on -a N- gũkũ ĩyo                       nĩ- tũ-    ra-     rĩ -ir        -e\n   NC6- hour AC6- three from SC1- find -FV NC9- chicken ANA.DEM9 FOC- 1PL.SUBJ- NR.PST- eat -COMPL -FV\n   ‘Three hours after he found that chicken, we ate (yesterday).’",
+   "grammarRef": "7.3.1.2",
+   "xpReward": 5
+  },
+  {
+   "id": "7.3.1.2_slide3",
+   "lessonId": "7.3.1.2",
+   "order": 2,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(520) mathaa matatũ atanona ngũkũ ĩyo nĩturarĩire\n    ma- thaa ma- tatũ a- ta- on -a N- gũkũ ĩyo                        nĩ- tũ-    ra-     rĩ -ir    -e\n   NC6- hour AC6- three SC1- POST- find -FV NC9- chicken ANA.DEM9 FOC- 1PL.SUBJ- NR.PST- eat -COMPL -FV\n   ‘Three hours before he found that chicken we ate (yesterday).’",
+   "grammarRef": "7.3.1.2",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 3
+}

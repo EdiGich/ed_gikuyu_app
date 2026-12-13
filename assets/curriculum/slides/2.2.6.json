@@ -1,0 +1,17 @@
+{
+ "lessonId": "2.2.6",
+ "title": "Associative Construction",
+ "slides": [
+  {
+   "id": "2.2.6_slide1",
+   "lessonId": "2.2.6",
+   "order": 0,
+   "type": "concept",
+   "title": "Associative Construction",
+   "contentMarkdown": "2.2.6 Associative Construction\n\n         The associative construction in Gĩkũyũ is used to connect two nouns or noun phrases\nwhere the first noun, which is the head noun, is modified in some way by the second noun. The\nassociative is formed by prefixing the stem a with the agreement class prefix of the head noun.\n         The associative construction can be used in Gĩkũyũ to 1) indicate possession, 2) indicate\nlocation, 3) form non-adjectival expressions of attribution, and 4) form ordinal numerals. The\nfirst three types will be discussed in the following sections. Ordinal numerals were discussed in\n2.2.4.2.\n         The following table shows the forms of the associative construction.\n\n\n\n\n\n50 Jessica Li\n\n\n\nTable 17: Associatives\n\n                              CLASS        ASSOC.   CLASS   ASSOC.\n                              1            wa       10      cia\n                              2            a        11      rũa\n                              3            wa       12      ka\n                              4            ya       13      tũa\n                              5            rĩa      14      wa\n                              6            ma       15      kũa\n                              7            kĩa      16      ha\n                              8            cia      17      kũa\n                              9            ya",
+   "grammarRef": "2.2.6",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

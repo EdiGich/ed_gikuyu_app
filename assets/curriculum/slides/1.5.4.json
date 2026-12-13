@@ -1,0 +1,17 @@
+{
+ "lessonId": "1.5.4",
+ "title": "Avoiding Sequences of Three Vowels",
+ "slides": [
+  {
+   "id": "1.5.4_slide1",
+   "lessonId": "1.5.4",
+   "order": 0,
+   "type": "concept",
+   "title": "Avoiding Sequences of Three Vowels",
+   "contentMarkdown": "1.5.4 Avoiding Sequences of Three Vowels\n\n         Although we have seen that Gĩkũyũ has at least one possible triphthong, (see section\n1.2.5), there are a number of processes that work to avoid a series of three vowels. This means\nthat VVV, VV:, and V:V are all avoided, even across syllable boundaries.\n\n\n\n\n\n                                                                                     Phonology 13",
+   "grammarRef": "1.5.4",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

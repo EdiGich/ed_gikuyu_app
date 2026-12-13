@@ -1,0 +1,17 @@
+{
+ "lessonId": "7.3.7",
+ "title": "Substitutive",
+ "slides": [
+  {
+   "id": "7.3.7_slide1",
+   "lessonId": "7.3.7",
+   "order": 0,
+   "type": "concept",
+   "title": "Substitutive",
+   "contentMarkdown": "7.3.7 Substitutive\n\n       Substitutive clauses—clauses in which the subordinate action was not performed in\nfavor of the main clause action—are expressed with the phrase handũ ha, meaning ‘in place of’.\nThe verb in the subordinate clause takes the infinitive form.\n       Example (552) shows a simple main clause.\n\n(552) nĩethire ngũkũ\n    nĩ- a- eth -ir         -e N- gũkũ\n   FOC- SC1- search -COMPL -FV NC9- chicken\n   ‘He looked for the chicken (today).’\n\n\n\n\n\n                                                                  Adverbial Clauses and Converbs 169\n\n\n\nThe following two examples show the substitutive construction. Example (554) illustrates that\nthe adverbial construction does not change when the verb differs. In both cases, the infinitive\nmust be used.\n\n(553) handũ ha gwetha ngũkũ nĩarĩire\n    ha- ndũ ha- a    kũ- eth -a N- gũkũ nĩ- a- rĩ -ir                        -e\n   NC16- place AC16- ASSOC NC15- search -FV NC9- chicken FOC- SC1- eat -COMPL -FV\n   ‘Instead of looking for the chicken, he ate (today).’\n\n(554) handũ ha kũrĩa angĩethire ngũkũ\n    ha- ndũ ha- a     kũ- rĩ -a a- kĩ            -eth -ir       -e N- gũkũ\n   NC16- place AC16- ASSOC NC15- eat -FV SC1- SEQ- search -COMPL -FV NC9- chicken\n   ‘Instead of eating, he should have looked for the chicken (today).’",
+   "grammarRef": "7.3.7",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

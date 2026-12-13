@@ -1,0 +1,28 @@
+7.1 Relative Clauses                                                    Robert Englebretson
+
+        A relative clause (RC) is a clause that occurs as part of a noun phrase, generally
+identifying or restricting the referent of the head noun. Consider the following pair of
+examples. (464) is an elicited main clause based on the RC that occurs in (465) as part of a
+historical narrative our consultant recounted about Mũgo wa Kĩbirũ (a famous 19th-century
+Gĩkũyũ prophet). Here and throughout this section, the head noun will be underlined and the
+RC will be enclosed in square brackets.
+
+(464) A Simple Main Clause
+    Mũthuri nĩarotaga iroto.
+    mũ- thuri nĩ- a- a-      rot    -ag -a i-    rot   -o
+   NC1- man FOC- SC1- RM.PST- dream -HAB -FV NC8- dream NMZ
+   ‘A man used to dream dreams (before yesterday).’
+
+(465) A Subject RC (“Mũgo wa Kĩbirũ” #002)
+    Mũgo wa Kĩbirũ arĩ mũthuri [warotaga iroto.]
+    Mũgo wa Kĩbirũ a- a-      rĩ mũ- thuri [ũ- a-           rot   -ag -a i-   rot   -o]
+   PROP             sc1- RM.PST- COP NC1- man RC1- RM.PST- dream -HAB -FV NC8- dream -NMZ
+   ‘Mũgo wa Kĩbirũ was a man who used to dream dreams (before yesterday).’
+
+Example (464) illustrates a simple transitive main clause consisting of the subject mũthuri
+‘man’, the verb rota ‘dream’, and the object iroto ‘dreams’. The verb is focused with nĩ-, agrees
+with the subject, and is inflected for tense and aspect. Example (465) consists of a predicate
+nominal clause with the subject Mũgo wa Kĩbirũ and the predicate noun-phrase headed by
+mũthuri ‘man’. This predicate NP in turn is subsequently modified by a relative clause. This RC
+structurally forms one large NP with the head, and functionally restricts the head noun’s
+possible referents by identifying a specific (type of) man—one who habitually dreamed dreams.

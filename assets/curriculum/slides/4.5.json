@@ -1,0 +1,37 @@
+{
+ "lessonId": "4.5",
+ "title": "Possessive Clauses",
+ "slides": [
+  {
+   "id": "4.5_slide1",
+   "lessonId": "4.5",
+   "order": 0,
+   "type": "concept",
+   "title": "Possessive Clauses",
+   "contentMarkdown": "4.5 Possessive Clauses\n\nPossessive clauses are typically structured in the following way:\n\nPossessor + copula + na (oblique ‘with’) + possessed NP\n\n(281) ndĩ na mbuku\n    N- rĩ na N- buku\n   1SG- COP OBL NC9- book\n   ‘I have a book.’ (Lit. ‘I am with book.’)\n\n92 Anaí Navarro & Jessica Li\n\n(282) gĩtĩ kĩrĩ na magũrũ mana\n    kĩ- tĩ kĩ- rĩ na ma- gũrũ ma- na\n    NC7- chair SC7- COP OBL NC6- leg   NC6- four\n    ‘The chair has four legs.’ (Lit. ‘The chair is with four legs.’)\n\n(283) mũrĩ na benjũ\n    mũ- rĩ na benjũ\n    2PL- COP OBL NC9.pencil\n    ‘You (PL) have pencils.’ (Lit. ‘You are with pencils.’)\n\nHowever, na is not always necessary in a possessive clause. The presence of na highlights the\nimmediateness of the possession, so that a possessive clause lacking na indicates more\npermanent possession, as seen in (284)-(287).\n\n(284) nĩtũrĩ na ngari\n    nĩ- tũ- rĩ na N- kari\n    FOC- 1PL -COP OBL NC9- car\n    ‘We have a car (at the moment).’ (Lit. ‘We are with car.’)\n\n(285) nĩtũrĩ ngari\n    nĩ- tũ- rĩ N- kari\n    FOC- 1PL- COP NC9- car\n    ‘We own a car.’\n\n(286) ndĩ na mbuku\n    N- rĩ na N- buku\n    1SG- COP OBL NC9- book\n    ‘I have a book (in my possession at the moment).’ (Lit. ‘I am with book.’)",
+   "grammarRef": "4.5",
+   "xpReward": 5
+  },
+  {
+   "id": "4.5_slide2",
+   "lessonId": "4.5",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(287) ndĩ mbuku\n    N- rĩ N- buku\n    1SG- COP NC9- book\n    ‘I own a book.’\n\nIn addition, focus particle nĩ can be used in possessive clauses lacking na in order to distinguish\nthem from predicate nominals.\n\nCopular Clauses 93\n\n(288) tũrĩ ngari\n    tũ- rĩ N- kari\n   1PL- COP NC9- car\n   ‘We have a car.’ ‘We are a car.’\n\n(289) nĩtũrĩ ngari\n    nĩ- tũ- rĩ N- kari\n   FOC- 1PL- COP NC9- car\n   ‘We have a car.’\n\n(290) ndĩ mbuku\n    N- rĩ N- buku\n   1SG- COP NC9- book\n   ‘I have a book.’ ‘I am a book.’\n\n(291) nĩndĩ mbuku\n    nĩ- N- rĩ N- buku\n   FOC- 1PL- COP NC9- book\n   ‘I have a book.’\n\n(288) and (290) are ambiguous since they can be possessive clauses or predicate nominals. In\norder to express an exclusively possessive meaning, the focus particle is prefixed onto the\ncopula, as in (289) and (291).\n        Possessive clauses, as discussed in section 4.5, can also be used to show attribution. For\npossessive clauses to show attribution, the subject is described by the object—which is usually\nnot a tangible object—being possessed. This is shown in the following example.",
+   "grammarRef": "4.5",
+   "xpReward": 5
+  },
+  {
+   "id": "4.5_slide3",
+   "lessonId": "4.5",
+   "order": 2,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(292) ndimũ ciĩ na goro\n    N- timũ ci- rĩ na goro\n   NC10- lime SC10- COP with NC14.expense\n   ‘The limes are expensive.’ (Lit. ‘The limes are with expense.’)",
+   "grammarRef": "4.5",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 3
+}

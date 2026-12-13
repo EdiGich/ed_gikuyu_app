@@ -1,0 +1,47 @@
+{
+ "lessonId": "6.5.1",
+ "title": "Constituent Focus with nĩ",
+ "slides": [
+  {
+   "id": "6.5.1_slide1",
+   "lessonId": "6.5.1",
+   "order": 0,
+   "type": "concept",
+   "title": "Constituent Focus with nĩ",
+   "contentMarkdown": "6.5.1 Constituent Focus with nĩ\n\nIn the vast majority of main clauses that were elicited in sessions or appear in our texts,\nthe verb is prefixed with nĩ-. This prefix does not appear on negative clauses, it is generally\nabsent from irrealis or subjunctive clauses, and it tends not to appear on the verb in relative\nclauses and object complements. As discussed in 4.2, this morpheme is also the suppletive form\nof the present-tense copula in predicate nominals for all noun-classes. Our consultant’s\nintuition is that nĩ- means ‘affirmative’, which is certainly borne out distributionally when\ncontrasted with negative and irrealis clauses where nĩ- does not occur. Because of its ubiquity\nas a prefix on pragmatically-unmarked main-clause predicates, however, we follow Mugane\n(1997) and others who have analyzed this morpheme as a general focus particle. The verb,\nwhich is the pragmatic center of the clause, is generally “in focus”, thus explaining the\npresence of nĩ- as the initial prefix on the verb in the vast majority of pragmatically-neutral\n\n134 Robert Englebretson",
+   "grammarRef": "6.5.1",
+   "xpReward": 5
+  },
+  {
+   "id": "6.5.1_slide2",
+   "lessonId": "6.5.1",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "main clauses. Similarly, in equational clauses, the nominal predicate is the pragmatic center of\nthe clause and thus “in focus”, explaining how it may have come about that nĩ has\ngrammaticalized as the present-tense copula for noun-classes in predicate nominal\nconstructions. Furthermore, when a different constituent (other than the predicate) is marked\nas the pragmatic center of the clause, nĩ marks it as focused.\n        One way to assess whether a constituent is in focus is to elicit it as an answer to a\ncontent question. To do so, we constructed a scenario for our consultant, and asked her\nspecific questions designed to elicit focused answers. The imagined scenario involved a dog\nand a goat getting into a school and running amok—eating pencils, eating books, disturbing\nthe teachers, and making the students laugh. We asked our consultant to imagine she had\nwitnessed this, and the school principal is asking her questions about what she had seen. The\nfollowing examples show focused constituents in answer to the specific questions (for the sake\nof brevity, we are not including the Gĩkũyũ questions here but only the English translations in\nthe example header):",
+   "grammarRef": "6.5.1",
+   "xpReward": 5
+  },
+  {
+   "id": "6.5.1_slide3",
+   "lessonId": "6.5.1",
+   "order": 2,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(457) Typical verb focus (answer to ‘Did the dog eat the book?’)\n    ngui nĩĩrĩire mbuku\n    n- gui nĩ- ĩ- ∅-      rĩ -ir     -e m- buku\n   NC9- dog FOC- SC9- CR.PST- eat -COMPL -FV NC9- book\n   ‘The dog ate the book (today).’\n\n(458) Subject focus (in answer to ‘Did the dog eat the book?’)\n    ĩĩ, nĩ ngui ĩrĩire mbuku\n    ĩĩ nĩ n- gui ĩ- ∅-       rĩ -ir     -e m- buku\n   yes FOC NC9- dog SC9- CR.PST- eat -COMPL -FV NC9- book\n   ‘Yes, it was the dog that ate the book (today).’\n\n(459) Object focus (in answer to ‘What did the dog eat?’)\n    nĩ benjũ ngui ĩrĩire\n    nĩ benjũ n- gui ĩ- ∅-          rĩ -ir    -e\n   FOC NC9.pencil NC9- dog SC9- CR.PST- eat -COMPL -FV\n   ‘It was the pencils (that) the dog ate (today).’\n\nFocus and Topicalization Constructions 135\n\n(460) Infinitive focus (in answer to ‘What were the children doing?’)\n    ciana nĩ gũtheka irathekaga\n    ci- ana nĩ kũ- thek -a i- ra-        thek -ag -a\n   NC8- child FOC NC15- laugh -FV SC8- NR.PST- laugh -IMPF -FV\n   ‘It was laughing that the children were doing (yesterday).’ (Lit. ‘It was laughing that the\n   children were laughing.’)",
+   "grammarRef": "6.5.1",
+   "xpReward": 5
+  },
+  {
+   "id": "6.5.1_slide4",
+   "lessonId": "6.5.1",
+   "order": 3,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(461) Infinitive focus (in answer to ‘what were the children doing very well?’)\n    nĩ gũthoma ciana cirathomaga wega mũno\n    nĩ kũ- thom -a ci- ana ci- ra-        thom -ag -a wega mũno\n   FOC NC15- read   -FV NC8- child SC8- NR.PST- read   -IMPF -FV good very\n   ‘As for reading, the children were doing it very well (yesterday).’ (Lit. ‘As for reading, the\n   children were reading very well.’)\n\nExample (457) is a prototypical main clause with focus on the verb, which is prefixed with nĩ-\nas usual to show that it is the pragmatic center of the clause. Example (458) shows subject\nfocus by placing nĩ immediately prior to the subject NP. (459) shows that when an object is\nfocused, it occurs at the beginning of the clause and is preceded by nĩ. Examples (460) and (461)\nillustrate that a verb can be highly focused in answer to a question: the infinitive (NC15) form of\nthe verb occurs clause-initially preceded by nĩ, and the regular finite form of the verb occurs in\nits standard position. This is an interesting construction as it entails verb repetition rather\nthan a pro-verb form for restatement in the clause core.",
+   "grammarRef": "6.5.1",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 4
+}

@@ -1,0 +1,37 @@
+{
+ "lessonId": "4.4",
+ "title": "Locative Clauses",
+ "slides": [
+  {
+   "id": "4.4_slide1",
+   "lessonId": "4.4",
+   "order": 0,
+   "type": "concept",
+   "title": "Locative Clauses",
+   "contentMarkdown": "4.4 Locative Clauses\n\nWhen indicating the locational relation between two objects, the two are joined by the\ncopula rĩ, and locative marker -inĩ attaches to the nominal predicate of location.\n\n(270) mbuku ĩrĩ metha-inĩ\n    N- buku ĩ- rĩ N- metha -inĩ\n   NC9- book SC9- COP NC9- table   -LOC\n   ‘The book is on the table.’\n\n(271) ibera rĩrĩ gĩkombe-inĩ\n    i- bera rĩ- rĩ kĩ- kombe -inĩ\n   NC5- pear SC5- COP NC7- cup     -LOC\n   ‘The pear is in the cup.’\n\n90 Anaí Navarro & Jessica Li\n\n(272) ndĩ mũrango-inĩ\n    N- rĩ mũ- rango -inĩ\n    1SG- COP NC3- door    -LOC\n    ‘I am by the door.’\n\nIn (270) the location of the subject NP mbuku ‘book’ is indicated by the predicate NP metha-inĩ\n‘on the table,’ and the two are joined by the inflected copula. Similarly, in (271) the subject\nibera ‘pear’ is followed by the copula, which is then followed by the locative predicate gĩkombe-\ninĩ ‘in the cup.’ In (272) rĩ is inflected for the first person singular subject, followed by the\npredicate mũrango-inĩ ‘by the door.’ Since the NPs serving as locations are inanimates, locative\nmarker -inĩ is necessary for a locative meaning. Otherwise, a predicate nominal or possessive\nclause is formed:",
+   "grammarRef": "4.4",
+   "xpReward": 5
+  },
+  {
+   "id": "4.4_slide2",
+   "lessonId": "4.4",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(273) ndĩ mũrango\n    N- rĩ mũ- rango\n    1SG- COP NC3- door\n    ‘I am a door.’ ‘I have a door.’\n\nWhen the location of the subject is predicated in relation to a place rather than to an\ninanimate object, this is expressed without -inĩ.\n\n(274) ararĩ cukuru\n    a- ra- rĩ N- cukuru\n    SC1- PST- COP NC9- school\n    ‘He/she was at school (yesterday).’\n\n(275) ũrĩ mũciĩ\n    ũ- rĩ mũ- ciĩ\n    2SG- COP NC3- home\n    ‘You are at home.’\n\n(276) ngui ĩrĩ nja\n    N- gui ĩ- rĩ N- ca\n    NC9- dog SC9- COP NC9- outside\n    ‘The dog is outside.’\n\nAttaching -inĩ to a noun that denotes a place brings more attention to the specific location\nwithin the place, resulting in:\n\nCopular Clauses 91\n\n(277) ararĩ cukuru-inĩ\n    a- ra- rĩ N- cukuru -inĩ\n   SC1- PST- COP NC9- school   -LOC\n   ‘He/she was around / at / inside the school (yesterday).’\n\n(278) ũrĩ mũciĩ-inĩ\n    ũ- rĩ mũ- ciĩ -inĩ\n   2SG- COP NC3- home -LOC\n   ‘You are on the homestead (i.e. around / inside / at the property of the home).’\n\nIn some cases, the meaning appears to be the same whether or not -inĩ is attached, such as in\nthe following examples.\n\n(279) ĩrĩ ngari\n    ĩ- rĩ N- kari\n   NC9- COP NC9- car\n   ‘It’s in the car.’",
+   "grammarRef": "4.4",
+   "xpReward": 5
+  },
+  {
+   "id": "4.4_slide3",
+   "lessonId": "4.4",
+   "order": 2,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(280) ĩrĩ ngari-inĩ\n    ĩ- rĩ N- kari -inĩ\n   NC9- COP NC9- car -LOC\n   ‘It’s in the car.’\n\nIt could be that the presence or absence of -inĩ does not result in a change in meaning in these\ntwo examples because the noun serving as the location, ngari ‘car,’ is neither a prototypical\nobject nor a prototypical place. More data is needed to understand this alternation and with\nwhat nouns it occurs.",
+   "grammarRef": "4.4",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 3
+}

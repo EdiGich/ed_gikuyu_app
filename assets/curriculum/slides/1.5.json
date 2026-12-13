@@ -1,0 +1,17 @@
+{
+ "lessonId": "1.5",
+ "title": "Morphophonology",
+ "slides": [
+  {
+   "id": "1.5_slide1",
+   "lessonId": "1.5",
+   "order": 0,
+   "type": "concept",
+   "title": "Morphophonology",
+   "contentMarkdown": "1.5 Morphophonology\n\n       There are many phonological changes that are triggered by morpheme interaction. The\nfollowing sections discuss several of these.",
+   "grammarRef": "1.5",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

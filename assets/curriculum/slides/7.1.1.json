@@ -1,0 +1,27 @@
+{
+ "lessonId": "7.1.1",
+ "title": "Structure of the Relative Clause",
+ "slides": [
+  {
+   "id": "7.1.1_slide1",
+   "lessonId": "7.1.1",
+   "order": 0,
+   "type": "concept",
+   "title": "Structure of the Relative Clause",
+   "contentMarkdown": "7.1.1 Structure of the Relative Clause\n\nAll relative clauses in Gĩkũyũ are post-head, occurring after the noun they modify.\nThere are no attested examples of pre-head or internally-headed RCs in our textual or elicited\ndata. (‘Headless’ RCs, which will be discussed below in 7.1.6 are not truly headless, since a head\nnoun is exophoric, optionally admissible, and always indexed by a concord marker.) There are\nalso no attested examples of a relative clause containing the focus marker nĩ- on the RC verb,\nand an attempt to make such a clause was rejected by our consultant. When an RC occurs, it\nalways occupies the last place in the NP, occurring after all other modifiers. We have already\nobserved this in (466) above, where the head noun irio ‘food’ is first modified by the possessive\npronoun ciakwa ‘my’, and then the RC takes the final position in the NP. Following is an\nexample of a complex NP containing numerous modifiers in addition to the RC. Note the noun-\nclass 13 concord across the entire NP, which indicates that the head is being modified by each\nof these words. Again, the RC occurs at the very end of the NP.",
+   "grammarRef": "7.1.1",
+   "xpReward": 5
+  },
+  {
+   "id": "7.1.1_slide2",
+   "lessonId": "7.1.1",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(467) A Complex NP (“Pear” #053)\n    tũhĩĩ tũu tũngĩ twĩrĩ [(tũrĩa) twatigĩtwo]\n    tũ- hĩĩ tũ- u           tũ- ngĩ tũ- ĩrĩ [(tũ- rĩa) tũ- a-           tig      -ĩt   -wo]\n   NC13- boy AC13- DIST.DEM AC13- other AC13- two AC13- REL SC13- RM.PST- abandon -PERF -PV\n   ‘those other two boys that had been left behind (before yesterday)’\n\nThe NP in (467) consists of the head noun tũhĩĩ ‘boys’, followed by a distal demonstrative, a\ngeneral determiner, a numeral, and terminated by a relative clause. The relative pronoun tũrĩa\n\n140 Robert Englebretson\n\n(consisting of the agreement-class prefix tũ- for class 13 nouns plus the relativizer rĩa) was not\npresent in the original narrative example, although we were readily able to elicit it from our\nconsultant, and it is included in parentheses to indicate that it is grammatically optional.",
+   "grammarRef": "7.1.1",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 2
+}

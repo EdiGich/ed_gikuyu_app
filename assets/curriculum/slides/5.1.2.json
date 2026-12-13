@@ -1,0 +1,17 @@
+{
+ "lessonId": "5.1.2",
+ "title": "Transitive Objects",
+ "slides": [
+  {
+   "id": "5.1.2_slide1",
+   "lessonId": "5.1.2",
+   "order": 0,
+   "type": "concept",
+   "title": "Transitive Objects",
+   "contentMarkdown": "5.1.2 Transitive Objects\n\n       The object typically occurs post-verbally, as in (321), where the object kana ‘child’\noccurs immediately following the verb ona ‘see’.\n\n(321) nĩndĩrona kana.\n    nĩ- N- ra-    on -a ka- ana\n   FOC- 1SG- CR.PRES- see -FV NC12- child\n   ‘I am seeing the/a child.’\n\nIn transitive sentences that do not contain an object NP, i.e. where the full NP object argument\nis ellipted, objects are required to be marked on the verb using noun concord prefixes that\nmust agree in class with the unexpressed object argument. The object marker refers to\nmembers of a particular noun class, and it is up to the hearer to work out which particular\nnoun in the class is intended by the speaker. Typically this is either anaphoric in the discourse\nor present in the physical context. These noun concord prefixes are fully described in section",
+   "grammarRef": "5.1.2",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

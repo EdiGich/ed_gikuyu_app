@@ -1,0 +1,43 @@
+3.4.3 Middle Voice
+
+        Payne (1997: 216) defines a middle construction as “one that expresses a semantically
+transitive situation in terms of a process undergone by the [semantic] patient, rather than an
+action carried out by an agent”. Therefore such constructions are “neither passive nor active”.
+The term ‘middle’ in this sense means ‘somewhere between passive and active’.
+        Compare the following:
+
+(204) gĩtĩ nĩkĩraunwo
+    gĩ- tĩ nĩ- kĩ- ra-           un    -wo
+   NC7- chair FOC- SC7- CR.PRES- break -PV
+   ‘The chair is being broken.’
+
+(205) gĩtĩ nĩkĩraunĩka
+    gĩ- ti nĩ- kĩ- ra-           un    -ĩk -a
+   NC7- chair FOC- SC7- CR.PRES- break -MID -FV
+   ‘The chair is breaking.’
+
+In (204), the chair (the subject and semantic patient) is undergoing a process carried out by an
+agent—in this case an unmentioned agent. Someone or something is (agentively) breaking the
+chair. (205), on the other hand, does not describe an action carried out by an agent. The chair
+(again the subject and semantic patient) is, by itself, undergoing a process. The -ĩk morpheme
+in (205) is referred to as “stative potential” in Mugane (1997); our consultant independently
+defined -ĩka as ‘state’. However, ‘middle’ is a better term for this morpheme, as the meaning
+matches the definition of the middle voice. Another example (compare (71) and (72)):
+
+(206) nĩnjitire iria
+    nĩ- N-       it -ir        -e i-    ria
+   FOC- 1SG.SUBJ- spill -COMPL -FV NC5- milk
+   ‘I spilled the milk (today).’
+
+(207) iria nĩrĩitĩkire
+    i- ria nĩ- rĩ- it      -ĩk -ir      -e
+   NC5- milk FOC- SC5- spill -MID -COMPL -FV
+   ‘The milk spilled (today).’
+
+According to Payne (1997), “Instead of starting with a non-causative verb and adding a
+morpheme to make it causative, a middle construction starts with a causative verb and results
+
+                                                                                        Verbs 71
+
+in a non-causative verb.” It follows that ‘break’ and ‘spill’ are lexical-causative verbs in Gĩkũyũ;
+their meanings imply causation. (Causatives are discussed further in section 3.4.5.)

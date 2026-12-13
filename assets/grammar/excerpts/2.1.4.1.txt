@@ -1,0 +1,20 @@
+2.1.4.1 Diminution
+
+        To form diminutive forms of nouns—nouns that are seen as a smaller variant of the
+non-modified noun—from nouns not already in Noun Classes 12/13, the prefixes for Noun
+Classes 12/13 are used. That is to say, the diminutive form is formed as follows:
+
+       Singular: ka-/ga- + stem
+       Plural: tũ- + stem
+
+Following are some examples:
+
+(89) gĩkwa, ikwa, gakwa, tũkwa
+    gĩ- kwa              i- kwa                 ga- kwa                    tũ- kwa
+   NC7- yam                   NC8- yam          NC12- yam                  NC13- yam
+   ‘yam, yams, small yam, small yams’
+
+(90) njata, njata, gacata, tũcata
+    N- cata                 N- cata              ga- cata                  tũ- cata
+   NC9- star                  NC10- star         NC12- star                NC13- star
+   ‘star, stars, small star, small stars’

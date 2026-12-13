@@ -1,0 +1,31 @@
+2.1.1.10 Classes 16/17
+
+        Classes 16 and 17 are locative classes. Only one noun was available to be elicited for
+each: handũ ‘place (definite)’ and kũndũ ‘place (indefinite)’.
+        Class 16 is the definite location class. Definite in this case means the speaker knows
+where the location is and is referring to a definite, specific place. Definite location is used
+when a specific place is known, within the given universe of discourse.
+        Class 17 is the indefinite location class. Indefinite in this case means that the speaker is
+referring more to thereabouts than a specific place. We will return to a discussion of this
+distinction in our discussion of locative clauses in 4.4.
+        Classes 16 and 17 are formed as follows:
+
+        Class 16: ha- + stem
+        Class 17: kũ-/gũ- + stem
+
+Classes 16 and 17 can be singular or plural based on context.
+        The class 16 example is as follows:
+
+(84) handũ
+    ha- ndũ
+    NC16- thing
+    ‘place’ (definite)
+
+The class 17 example is as follows:
+
+(85) kũndũ
+    kũ- ndũ
+    NC17- thing
+    ‘place’ (indefinite)
+
+                                                                            Nouns and Noun Phrases 29

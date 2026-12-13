@@ -1,0 +1,17 @@
+{
+ "lessonId": "1.5.5",
+ "title": "Attaching Nasal Prefix N-",
+ "slides": [
+  {
+   "id": "1.5.5_slide1",
+   "lessonId": "1.5.5",
+   "order": 0,
+   "type": "concept",
+   "title": "Attaching Nasal Prefix N-",
+   "contentMarkdown": "1.5.5 Attaching Nasal Prefix N-\n\n        Prefix N- is made up solely of what appears to be an unspecified nasal consonant, given\nthe wide variation in how it surfaces. It has two unrelated uses, one being the first person\nsingular concord marker on verbs (both subject and object) and the other the concord marker\nfor noun classes 9 and 10 on nouns and adjectives. Since this prefix has the same form for both\nuses and patterns in the same way for both, it is treated as a general morphophonemic process\nand its description is organized based on its phonological environment rather than according\nto the two uses.\n        Since it is just a single consonant, the prefix N- is rarely a stand-alone syllable; in most\ncases it coalesces with the following segment. As a 1SG morpheme on verbs, it sometimes\nremains separate from the following morpheme, however, and appears as its own syllable ndĩ.\n        In each of the examples throughout the next several sections, the stem that the N- is\nattaching to is first made clear by presenting either the verb in the imperative form or the\nnoun/adjective inflected for another noun class. When a verb is listed, the N- represents 1SG,\nand when a noun or adjective is listed, the N- represents NC9 and NC10 concord.",
+   "grammarRef": "1.5.5",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

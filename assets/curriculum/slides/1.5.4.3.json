@@ -1,0 +1,27 @@
+{
+ "lessonId": "1.5.4.3",
+ "title": "Postalveolar Fricative Epenthesis",
+ "slides": [
+  {
+   "id": "1.5.4.3_slide1",
+   "lessonId": "1.5.4.3",
+   "order": 0,
+   "type": "concept",
+   "title": "Postalveolar Fricative Epenthesis",
+   "contentMarkdown": "1.5.4.3 Postalveolar Fricative Epenthesis\n\nThe subject marker for nouns in noun class 10 undergoes a similar process in\nintervocalic position. Subject marker i, when appearing intervocalically, becomes ci and breaks\nup the series of three vowels it would otherwise be a part of.\n\n(43)   nĩ-i-ũk-aga = nĩ.ciũ.kaga             ‘they (NC10) come’\n       nĩ-i-in-aga = nĩ.ci:.naga             ‘they (NC10) sing’\n       nĩ-i-um-aga = nĩ.ciu.maga             ‘they (NC10) get out’\n       nĩ-i-ag-aga = nĩ.cia.gaga             ‘they (NC10) lose’\n       nĩ-i-eth-aga = nĩ.cie.thaga           ‘they (NC10) search’\n\nPostalveolar fricative epenthesis is mandatory in the above examples but optional when the\nfollowing morpheme, whether the verb stem or a tense prefix, starts with a consonant. In the\ncase of the examples in (44), the epenthesis does not serve the same purpose of splitting up\nunallowable sequences of three vowels. It looks as though the optionality of inserting the\nfricative arose from association with the instances in which the c is mandatory, and since it\ncreates equally acceptable syllables, both forms are accepted.",
+   "grammarRef": "1.5.4.3",
+   "xpReward": 5
+  },
+  {
+   "id": "1.5.4.3_slide2",
+   "lessonId": "1.5.4.3",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(44)   nĩ-i-thi-aga = nĩi.thiaga     OR      nĩ.ci.thiaga            ‘they (NC10) go’\n       nĩ-i-ra-ũka = nĩi.ro:ka       OR      nĩ.ci.ro:ka             ‘they (NC10) are coming’\n       nĩ-i-ra-ina = nĩi.raina       OR      nĩ.ci.raina             ‘they (NC10) are singing’\n\nThat the sequence ĩ+ĩ+i is maintained, as seen in (42), means that some sequences of three\nconsecutive vowels are more acceptable than others, since all other sequences shown in the\nexamples in this section undergo processes to eliminate one of the vowels and surface as only\ntwo. Further, that these three vowels (though all maintained) were split into two syllables\nsuggests an avoidance of trimoraic syllables.\n\nPhonology 15",
+   "grammarRef": "1.5.4.3",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 2
+}

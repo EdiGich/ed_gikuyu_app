@@ -1,0 +1,17 @@
+{
+ "lessonId": "3.4.7.3",
+ "title": "Perfect",
+ "slides": [
+  {
+   "id": "3.4.7.3_slide1",
+   "lessonId": "3.4.7.3",
+   "order": 0,
+   "type": "concept",
+   "title": "Perfect",
+   "contentMarkdown": "3.4.7.3 Perfect\n\n       Not to be confused with ‘perfective,’ the perfect aspect “normally describes a currently\nrelevant state brought about by the situation (normally an event) expressed by the verb”\n(Payne, 1997: 239). An example from the Pear Story:\n\n(226) twatigĩtwo\n    tũ- a-    tig        -ĩt   -wo\n   SC13- RM.PST- abandon -PERF -PV\n   ‘The little boys that had been left behind (before yesterday),’\n\n\n\n\n\n                                                                                      Verbs 77\n\n\n\nIn example (226), the speaker is describing the state of the little boys as having been left\nbehind. If the sentence were instead ‘the little boys were left behind,’ this would be a situation\nviewed in its entirety, and therefore perfective. (It would also take completive marker -ir,\nwhich is discussed below in Section 3.4.7.4.)\n        In non-passive constructions, perfect aspect is always followed by final vowel -e, as in\n(227) and (228). Completive marker -ir is also always followed by final vowel -e. A discussion of\nthis can be found in Section 3.5, which covers the system of final vowels in Gĩkũyũ.\n\n(227) nĩagũthiĩte\n    nĩ- a- kũ-    thi -ĩt       -e\n   FOC- SC1- CR.PST- go -PERF -FV\n   ‘He/she had gone (today).’\n\n(228) thingo ciĩgonyagonyithanĩtie\n    thingo nĩ- ci- ĩ-  gonya- gony -ith -an          -ĩt   -i    -e\n   NC10.wall FOC SC10- REFL- REDUP- bend -CAUS -RECIP -PERF -TRNS -FV\n   ‘The walls zigzag around each other.’",
+   "grammarRef": "3.4.7.3",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

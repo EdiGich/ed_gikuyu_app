@@ -1,0 +1,17 @@
+{
+ "lessonId": "6.2.3",
+ "title": "‘When’",
+ "slides": [
+  {
+   "id": "6.2.3_slide1",
+   "lessonId": "6.2.3",
+   "order": 0,
+   "type": "concept",
+   "title": "‘When’",
+   "contentMarkdown": "6.2.3 ‘When’\n\n        The question word for ‘when’—rĩ—occurs after the verb, where time words usually\noccur in Gĩkũyũ sentences. ‘When’, like ‘who’ and ‘what’, can also be prefixed with focus\nparticle nĩ to form nĩrĩ. Some examples are as follows.\n\n(399) Wathire rĩ?\n    ũ-    a-      thi -ir           -e rĩ\n    2SG.SUBJ- RM.PST- go -COMPL -FV when\n    ‘When did you go?’\n\n(400) Nĩrĩ wathire?\n    nĩ- rĩ ũ-       a-             thi -ir       -e\n    FOC- when 2SG.SUBJ- RM.PST- go -COMPL -FV\n    ‘When was it that you went?’\n\n(401) Ũrĩthiĩ rĩ?\n    ũ-     rĩ-        thi -ĩ rĩ\n    2SG.SUBJ- NR.FUT- go -FV when\n    ‘When (today) will you go?’\n\n(402) Nĩrĩ ũrĩthiĩ?\n    nĩ- rĩ ũ-           rĩ-       thi -ĩ\n    FOC- when 2SG.SUBJ- NR.FUT- go -FV\n    ‘When (today) is it that you will go?’\n\n\n\n\n\n                                                                        Content Questions 121",
+   "grammarRef": "6.2.3",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

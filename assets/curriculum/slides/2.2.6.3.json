@@ -1,0 +1,17 @@
+{
+ "lessonId": "2.2.6.3",
+ "title": "Attributive",
+ "slides": [
+  {
+   "id": "2.2.6.3_slide1",
+   "lessonId": "2.2.6.3",
+   "order": 0,
+   "type": "concept",
+   "title": "Attributive",
+   "contentMarkdown": "2.2.6.3 Attributive\n\n      The associative construction can also be used to form attributive phrases. Because of\nthe small number of adjectives in Gĩkũyũ, this is a common way of modifying nouns. Some\nexamples are as follows:\n\n(144) irigũ rĩa cukari\n    i- rigũ rĩ- a          cukari\n   NC5- banana AC5- ASSOC NC14.sugar\n   ‘a sweet banana’ (Lit. ‘banana of sugar’)\n\n(145) ndimũ ya goro\n    N- timũ ĩ- a    Ø- goro\n   NC9- lime AC9- ASSOC     NC14.expense\n   ‘an expensive lime’ (Lit. ‘lime of expense’)\n\nColors that are not included in the adjective class can be expressed using the associative\nconstruction. See 8.2 for examples and more details.\n\n\n\n\n\n                                                            52\n\n\n\n\n                                                     Chapter 3\nVerbs                                                                                             Jonas Wittke",
+   "grammarRef": "2.2.6.3",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

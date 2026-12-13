@@ -1,0 +1,38 @@
+1.5.5 Attaching Nasal Prefix N-
+
+        Prefix N- is made up solely of what appears to be an unspecified nasal consonant, given
+the wide variation in how it surfaces. It has two unrelated uses, one being the first person
+singular concord marker on verbs (both subject and object) and the other the concord marker
+for noun classes 9 and 10 on nouns and adjectives. Since this prefix has the same form for both
+uses and patterns in the same way for both, it is treated as a general morphophonemic process
+and its description is organized based on its phonological environment rather than according
+to the two uses.
+        Since it is just a single consonant, the prefix N- is rarely a stand-alone syllable; in most
+cases it coalesces with the following segment. As a 1SG morpheme on verbs, it sometimes
+remains separate from the following morpheme, however, and appears as its own syllable ndĩ.
+        In each of the examples throughout the next several sections, the stem that the N- is
+attaching to is first made clear by presenting either the verb in the imperative form or the
+noun/adjective inflected for another noun class. When a verb is listed, the N- represents 1SG,
+and when a noun or adjective is listed, the N- represents NC9 and NC10 concord.
+
+1.5.5.1 N + Fricatives
+
+       The combination of prefix N- and a fricative results in the fricative’s respective
+prenasalized stop or affricate counterpart if available. When combined with fricatives that do
+not have a prenasalized counterpart, the prefix is unrealized.
+
+(45)   N + b = mb     ma-buku (n.)     N-buku = mbuku                   ‘book’
+                      rũ-baru (n.)     N-baru = mbaru                   ‘rib’
+
+       N + g = ng     ma-gathĩti (n.) N-gathĩti = ngathĩti              ‘newspaper’
+                      ka-gui (n.)     N-gui = ngui                      ‘dog’
+                      kĩ-gũatu (adj.) N-gũatu = ngũatu                  ‘saturated’
+
+       N + c = nj     ka-cata (n.)     N-cata = njata                   ‘star’
+                      cora (v.)        N-cora = njora                   ‘draw me’
+
+       N + th = th    ma-thibitarĩ (n.) N-thibitarĩ = thibitarĩ         ‘hospital’
+                      gĩ-thaka (adj.) N-thaka = thaka                   ‘beautiful’
+                      thoma (v.)        nĩ-N-thom-aga = nĩthomaga       ‘I read’
+
+       N+h=h          ma-hekaru (n.) N-hekaru = hekaru                  ‘temple’

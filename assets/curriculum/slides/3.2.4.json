@@ -1,0 +1,47 @@
+{
+ "lessonId": "3.2.4",
+ "title": "Tense",
+ "slides": [
+  {
+   "id": "3.2.4_slide1",
+   "lessonId": "3.2.4",
+   "order": 0,
+   "type": "concept",
+   "title": "Tense",
+   "contentMarkdown": "3.2.4 Tense\n\nTense and aspect appear in separate position slots in Gĩkũyũ verbs; tense morphemes\nappear before the stem, while aspect suffixes appear near the final vowel. Independent of\naspect, there are seven tenses in Gĩkũyũ, but tense prefixes change depending on tense/aspect\ncombinations. Table 21 shows tenses and their respective prefixes. Not listed in Table 21 is\nnarrative tense prefix kĩ-, which I discuss below:\n\nTable 21: Tense prefixes\n\nTense          Remote      Near       Current   Current   Current   Near        Remote\n               past        past       past      Present   future    future      future\nPrefix         a-          ra-        kũ-       ka-       kũ-       rĩĩ-        kaa-\n                                      a-        raa-                            ∅\n                                      ∅         ∅\n\nAs shown in Table 21, the tense prefix cannot always be predicted by knowledge of tense;\nsimilarly, tense cannot always be predicted from the tense prefix alone. Consider the\nfollowing:\n\n(168) nĩnjũkaga\n    nĩ- N-     ∅-            ũk   -ag -a\n    FOC- 1SG.SUBJ- CR.PRES- come -HAB -FV\n    ‘I come (habitually).’",
+   "grammarRef": "3.2.4",
+   "xpReward": 5
+  },
+  {
+   "id": "3.2.4_slide2",
+   "lessonId": "3.2.4",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(169) nĩndĩroka\n    nĩ- N-      ra-          ũk   ∅     -a\n    FOC- 1SG.SUBJ- CR.PRES- come -PROG -FV\n    ‘I am coming.’\n\nFor reasons illustrated above, tense must be considered alongside aspect. I chose the above\nexamples to show how the meanings of the individual tense markings can vary. Typically tone\n(discussed in 1.4 and briefly in the following section) conveys additional information required\nto determine tense. In (168) “current present” tense is not marked. However, in (169), Current\npresent tense is instead indicated by the prefix ra-. This serves to show that tense cannot (by a\nspeaker or a researcher) be considered independently of tone.\n       Clements (1984: 312) lays out a chart of [almost] all the possible combinations of tense\nprefixes, aspect suffixes, and final vowels; it is included as Table 22 below, in Gĩkũyũ\northography.\n\n60 Jonas Wittke\n\nTable 22: “Kikuyu main clause affirmative tenses” (Clements 1984: 312)",
+   "grammarRef": "3.2.4",
+   "xpReward": 5
+  },
+  {
+   "id": "3.2.4_slide3",
+   "lessonId": "3.2.4",
+   "order": 2,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "“Tense sign”              “Name”\n∅…a                       Stative present\n∅ … aga                   Current habitual\n∅ … ĩte                   Current perfect\n∅ … ire                   Current past completive\nĩ + kũ … a                Current future\nĩ + kũ … aga              Current past imperfect\nĩ + kũ … ĩte              Current past perfect\nra + a … a                Current progressive\nra + a … aga              Near past imperfect\nra + a … ĩte              Near past perfect\nra + a … ire              Near past completive\na…a                       Immediate perfect\na … aga                   Remote past imperfect\na … ĩte                   Remote past perfect\na … ire                   Remote past completive\nrĩ + ĩ … a                Near future\nrĩ + ĩ … aga              Near future imperfect\nka + a … a                Remote future\nka + a … aga              Remote future imperfect\nka … a                    Current consecutive\na…a                       Current past consecutive\nra + a … a                Near past consecutive\nkĩ … a                    Remote past consecutive\n∅…e                       Future consecutive / subjunctive\n∅ … age                   Future imperfect consecutive / imperfect subjunctive",
+   "grammarRef": "3.2.4",
+   "xpReward": 5
+  },
+  {
+   "id": "3.2.4_slide4",
+   "lessonId": "3.2.4",
+   "order": 3,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "The tense referred to by Clements as “remote past consecutive,” kĩ- was glossed “narrative”\ntense by our consultant and other class participants. It appears frequently in story elicitation\n(e.g., the Pear Story, the Frog Story) and in other descriptions of past events. Our consultant\nconsiders the kĩ- prefix to mean “and then”; for this reason I refer to it as “sequential” (SEQ)\n(see also section 3.4.7.6). The same marker is used to indicate that two events happened\nsimultaneously (rather than sequentially). In such constructions, tone patterns distinguish the\nsimultaneous and sequential functions of kĩ-. Compare (170) and (171):\n\nVerbs 61\n\n(170) akĩhaica ngathĩ\n    a- kĩ- haic -a ngathĩ\n   L L       H     H HH\n   SC1- SEQ- mount -FV NC9.ladder\n   ‘And then he climbed up a ladder.’\n\n(171) akĩhaica ngathĩ\n    a- kĩ- haic -a ngathĩ\n   L L       L     L LL\n   SC1- SIM- mount -FV NC9.ladder\n   ‘As he climbs up a ladder,’\n\nIn (170), where kĩ- indicates sequentiality, all syllables following kĩ- take high tone; while all\nsyllables following kĩ- in (171), which indicates simultaneity, take low tone. A brief discussion\nof tone follows in section 3.2.5.",
+   "grammarRef": "3.2.4",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 4
+}

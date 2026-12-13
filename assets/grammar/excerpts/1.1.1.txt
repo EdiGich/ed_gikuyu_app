@@ -1,0 +1,53 @@
+1.1.1 Stops and Affricate
+
+       Gĩkũyũ has two contrastive voiceless stops, alveolar (t) and velar (k). Both occur with
+varying degrees of aspiration; there is no apparent conditioning environment for the
+alternation in VOT since there is variation within the repetition of a single word. Minimal pairs
+are shown below.
+
+(1)      tua       ‘spit!’             mbũtũ ‘army’        mata ‘saliva’
+         kua       ‘die!’              mbũkũ ‘rabbit’      maka ‘worry!’
+
+There is also a voiceless bilabial stop [p], but this segment is not phonemic. It is rare, only
+occurring in some borrowed words and ideophones.
+
+                                                                                   Phonology 3
+
+(2)      piũ: ideophone indicating completeness
+      kinya igacamũka piũ
+      kinya i- ka-     camũk -a piũ
+      until   SC8- CR.PRES- boil   -FV ID
+      ‘until it is completely boiled.’
+
+(3)      pa: ideophone indicating completeness
+      nĩwomĩte na ũkoma pa
+      nĩ- ũ- a- ũm -ĩt -e na ũ- ka-          ũm -a pa
+      FOC- SC3- PST- dry -PERF -FV and SC3- CR.PRES- dry -FV ID
+      ‘It had completely dried.’
+
+Piũ has a variant pronunciation beginning with the bilabial fricative (b) [βio], while pa can
+only be [pa].
+       Gĩkũyũ has four prenasalized voiced consonants, including three prenasalized stops
+(mb, nd, ng) and one prenasalized affricate (nj), which all contrast with one another, seen in
+the four way contrast below.
+
+(4)       mbũri ‘goat’
+          ndũri ‘piercer’
+          njũri ‘always gets lost (noun-classes 9 and 10)’
+          ngũũri ‘tweezer’
+
+The degree of prenasalization in these segments varies and can be absent altogether, resulting
+in a plain voiced obstruent. This is the only instance in which voiced stops [b, d, g] and the
+voiced affricate [dʒ] occur.
+        There are a few factors that support analyzing prenasalized consonants as single
+segments rather than as sequences of two phonemes. First, the acoustic duration of the entire
+segment is constant regardless of how much prenasalization is produced. Second, there are no
+other consonant clusters in Gĩkũyũ. Finally, prenasalized consonants serve as syllable onsets.
+The three prenasalized stops contrast with their homorganic nasal, voiceless stop, and
+fricative counterparts as shown in (5), (6), and (7), respectively.
+
+(5)       mbata      ‘duck’              nda       ‘belly’         ngima    ‘corn meal’
+          mata       ‘saliva’            na        ‘with’          ng’ima   ‘complete’
+
+(6)       ndoro      ‘mud’               mwangi    ‘one who moves around’
+          toro       ‘sleep’             mwaki     ‘fire’

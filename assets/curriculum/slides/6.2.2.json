@@ -1,0 +1,27 @@
+{
+ "lessonId": "6.2.2",
+ "title": "‘What’",
+ "slides": [
+  {
+   "id": "6.2.2_slide1",
+   "lessonId": "6.2.2",
+   "order": 0,
+   "type": "concept",
+   "title": "‘What’",
+   "contentMarkdown": "6.2.2 ‘What’\n\n‘What’, like ‘who’, manifests itself in two question words: kĩĩ and nĩkĩĩ. The latter is a\nconstruction formed from the addition of nĩ, the focus particle, and kĩĩ ‘what’. kĩĩ occurs at the\nend of a clause, while nĩkĩĩ occurs at the beginning.\n        This follows the same pattern as ‘who’. When the question word occurs in situ, it occurs\nas the base question word kĩĩ. When the question word occurs at the beginning of a clause—\neither in situ or moved as a focus question—it occurs as nĩkĩĩ.\n        Following are some examples of the base question word in situ.\n\n(393) Gĩkĩ nĩ kĩĩ?\n    gĩkĩ     nĩ kĩĩ\n   PROX.DEM7 FOC what\n   ‘What is this?’\n\n(394) Wonire kĩĩ?\n    ũ-    a-      on -ir            -e kĩĩ\n   2SG.SUBJ- CR.PST- see -COMPL -FV what\n   ‘What did you see (today)?’\n\n(395) Ũikirie kĩĩ?\n    ũ-     ik     -ir        -i      -e kĩĩ\n   2SG.SUBJ- throw -COMPL -TRNS -FV what\n   ‘What did you throw (today)?’\n\nThe following examples show the question word appearing in situ at the beginning of a clause.\nBecause it occurs at the beginning of the clause, it becomes the focused form nĩkĩĩ.",
+   "grammarRef": "6.2.2",
+   "xpReward": 5
+  },
+  {
+   "id": "6.2.2_slide2",
+   "lessonId": "6.2.2",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(396) Nĩkĩĩ kĩragũa?\n    nĩ- kĩĩ kĩ- ra-        gũ -a\n   FOC- what SC7- CR.PRES- fall -FV\n   ‘What is falling?’\n\n120 Jessica Li\n\n(397) Nĩkĩĩ wonire?\n    nĩ- kĩĩ ũ-      a-            on -ir        -e\n    FOC- what 2SG.SUBJ- CR.PST- see -COMPL -FV\n    ‘What is it that you saw?’\n\n(398) Nĩkĩĩ ũikirie?\n    nĩ- kĩĩ ũ-       ik       -ir          -i    -e\n    FOC- what 2SG.SUBJ- throw -COMPL -TRNS -FV\n    ‘What is it that you threw?’",
+   "grammarRef": "6.2.2",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 2
+}

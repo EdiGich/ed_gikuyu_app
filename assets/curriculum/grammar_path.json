@@ -1,0 +1,1062 @@
+{
+  "version": 1,
+  "source": "Englebretson (ed.) 2015, A Basic Sketch Grammar of Gĩkũyũ",
+  "chapters": [
+    {
+      "number": 1,
+      "title": "Phonology",
+      "topics": [
+        {
+          "id": "orthography",
+          "title": "Orthography: how Gĩkũyũ is written",
+          "children": []
+        },
+        {
+          "id": "chapter-1-intro",
+          "title": "Chapter 1: Introduction",
+          "children": []
+        },
+        {
+          "id": "1.1",
+          "title": "Consonants",
+          "children": [
+            {
+              "id": "1.1.1",
+              "title": "Stops and Affricate",
+              "children": []
+            },
+            {
+              "id": "1.1.2",
+              "title": "Nasals",
+              "children": []
+            },
+            {
+              "id": "1.1.3",
+              "title": "Tap",
+              "children": []
+            },
+            {
+              "id": "1.1.4",
+              "title": "Fricatives",
+              "children": []
+            },
+            {
+              "id": "1.1.5",
+              "title": "Approximants",
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "1.2",
+          "title": "Vowels",
+          "children": [
+            {
+              "id": "1.2.1",
+              "title": "Front Vowels",
+              "children": []
+            },
+            {
+              "id": "1.2.2",
+              "title": "Back Vowels",
+              "children": []
+            },
+            {
+              "id": "1.2.3",
+              "title": "Low Central Vowel",
+              "children": []
+            },
+            {
+              "id": "1.2.4",
+              "title": "Diphthongs",
+              "children": []
+            },
+            {
+              "id": "1.2.5",
+              "title": "Triphthongs",
+              "children": []
+            },
+            {
+              "id": "1.2.6",
+              "title": "Vowel Length",
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "1.3",
+          "title": "Syllable Structure",
+          "children": []
+        },
+        {
+          "id": "1.4",
+          "title": "Tone",
+          "children": []
+        },
+        {
+          "id": "1.5",
+          "title": "Morphophonology",
+          "children": [
+            {
+              "id": "1.5.1",
+              "title": "Dahl’s Law: Velar Stop and Fricative Alternation",
+              "children": []
+            },
+            {
+              "id": "1.5.2",
+              "title": "Combining Vowels Across Morpheme Boundaries",
+              "children": []
+            },
+            {
+              "id": "1.5.3",
+              "title": "Syllable Initial Approximant Formation",
+              "children": []
+            },
+            {
+              "id": "1.5.4",
+              "title": "Avoiding Sequences of Three Vowels",
+              "children": [
+                {
+                  "id": "1.5.4.1",
+                  "title": "Blocking Lengthening",
+                  "children": []
+                },
+                {
+                  "id": "1.5.4.2",
+                  "title": "Using the Palatal Approximant to Split Up Syllables",
+                  "children": []
+                },
+                {
+                  "id": "1.5.4.3",
+                  "title": "Postalveolar Fricative Epenthesis",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "1.5.5",
+              "title": "Attaching Nasal Prefix N-",
+              "children": [
+                {
+                  "id": "1.5.5.1",
+                  "title": "N + Fricatives",
+                  "children": []
+                },
+                {
+                  "id": "1.5.5.2",
+                  "title": "N + Voiceless Stops",
+                  "children": []
+                },
+                {
+                  "id": "1.5.5.3",
+                  "title": "N + r",
+                  "children": []
+                },
+                {
+                  "id": "1.5.5.4",
+                  "title": "N + Nasals",
+                  "children": []
+                },
+                {
+                  "id": "1.5.5.5",
+                  "title": "N + Vowels",
+                  "children": []
+                },
+                {
+                  "id": "1.5.5.6",
+                  "title": "Exceptions in NC9, NC10",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "id": "ch1",
+      "friendlyTitle": "Sounds & Spelling",
+      "blurb": "How Gĩkũyũ is pronounced: consonants, vowels, tone and sound changes.",
+      "level": "Foundation",
+      "icon": "record_voice_over",
+      "leafCount": 27
+    },
+    {
+      "number": 2,
+      "title": "Nouns and Noun Phrases",
+      "topics": [
+        {
+          "id": "chapter-2-intro",
+          "title": "Chapter 2: Introduction",
+          "children": []
+        },
+        {
+          "id": "2.1",
+          "title": "Nominal Morphology",
+          "children": [
+            {
+              "id": "2.1.1",
+              "title": "Noun Classes",
+              "children": [
+                {
+                  "id": "2.1.1.1",
+                  "title": "Classes 1/2",
+                  "children": []
+                },
+                {
+                  "id": "2.1.1.2",
+                  "title": "Classes 3/4",
+                  "children": []
+                },
+                {
+                  "id": "2.1.1.3",
+                  "title": "Classes 5/6",
+                  "children": []
+                },
+                {
+                  "id": "2.1.1.4",
+                  "title": "Classes 7/8",
+                  "children": []
+                },
+                {
+                  "id": "2.1.1.5",
+                  "title": "Classes 9/10",
+                  "children": []
+                },
+                {
+                  "id": "2.1.1.6",
+                  "title": "Class 11",
+                  "children": []
+                },
+                {
+                  "id": "2.1.1.7",
+                  "title": "Classes 12/13",
+                  "children": []
+                },
+                {
+                  "id": "2.1.1.8",
+                  "title": "Class 14",
+                  "children": []
+                },
+                {
+                  "id": "2.1.1.9",
+                  "title": "Class 15",
+                  "children": []
+                },
+                {
+                  "id": "2.1.1.10",
+                  "title": "Classes 16/17",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "2.1.2",
+              "title": "Semantics Of Gĩkũyũ Noun Classes",
+              "children": []
+            },
+            {
+              "id": "2.1.3",
+              "title": "Singular/Plural Pairings",
+              "children": []
+            },
+            {
+              "id": "2.1.4",
+              "title": "Noun-Noun Derivation",
+              "children": [
+                {
+                  "id": "2.1.4.1",
+                  "title": "Diminution",
+                  "children": []
+                },
+                {
+                  "id": "2.1.4.2",
+                  "title": "Augmentation",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2.2",
+          "title": "Components Of The Noun Phrase",
+          "children": [
+            {
+              "id": "2.2.1",
+              "title": "Pronouns",
+              "children": [
+                {
+                  "id": "2.2.1.1",
+                  "title": "Personal Pronouns",
+                  "children": []
+                },
+                {
+                  "id": "2.2.1.2",
+                  "title": "Dependent Pronouns",
+                  "children": []
+                },
+                {
+                  "id": "2.2.1.3",
+                  "title": "Possessive Pronouns",
+                  "children": []
+                },
+                {
+                  "id": "2.2.1.4",
+                  "title": "Relative Pronouns",
+                  "children": []
+                },
+                {
+                  "id": "2.2.1.5",
+                  "title": "Demonstrative Pronouns",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "2.2.2",
+              "title": "Adjectives",
+              "children": []
+            },
+            {
+              "id": "2.2.3",
+              "title": "Demonstratives",
+              "children": []
+            },
+            {
+              "id": "2.2.4",
+              "title": "Numerals",
+              "children": [
+                {
+                  "id": "2.2.4.1",
+                  "title": "Cardinal Numerals",
+                  "children": []
+                },
+                {
+                  "id": "2.2.4.2",
+                  "title": "Ordinal Numerals",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "2.2.5",
+              "title": "Quantifiers",
+              "children": []
+            },
+            {
+              "id": "2.2.6",
+              "title": "Associative Construction",
+              "children": [
+                {
+                  "id": "2.2.6.1",
+                  "title": "Possession",
+                  "children": []
+                },
+                {
+                  "id": "2.2.6.2",
+                  "title": "Location",
+                  "children": []
+                },
+                {
+                  "id": "2.2.6.3",
+                  "title": "Attributive",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "id": "ch2",
+      "friendlyTitle": "Nouns & Noun Classes",
+      "blurb": "Naming things: noun classes, pronouns, adjectives, numbers and quantifiers.",
+      "level": "Foundation",
+      "icon": "category",
+      "leafCount": 28
+    },
+    {
+      "number": 3,
+      "title": "Verbs",
+      "topics": [
+        {
+          "id": "chapter-3-intro",
+          "title": "Chapter 3: Introduction",
+          "children": []
+        },
+        {
+          "id": "3.1",
+          "title": "Introduction",
+          "children": []
+        },
+        {
+          "id": "3.2",
+          "title": "Prefixes",
+          "children": [
+            {
+              "id": "3.2.1",
+              "title": "Focus Particle",
+              "children": []
+            },
+            {
+              "id": "3.2.2",
+              "title": "Subject Concord Marker",
+              "children": [
+                {
+                  "id": "3.2.2.1",
+                  "title": "Person",
+                  "children": []
+                },
+                {
+                  "id": "3.2.2.2",
+                  "title": "Noun Class",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "3.2.3",
+              "title": "Negative",
+              "children": []
+            },
+            {
+              "id": "3.2.4",
+              "title": "Tense",
+              "children": []
+            },
+            {
+              "id": "3.2.5",
+              "title": "Tone",
+              "children": []
+            },
+            {
+              "id": "3.2.6",
+              "title": "Object Concord Marker",
+              "children": []
+            },
+            {
+              "id": "3.2.7",
+              "title": "Reflexive",
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "3.3",
+          "title": "Stem",
+          "children": [
+            {
+              "id": "3.3.1",
+              "title": "Reduplication",
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "3.4",
+          "title": "Suffixes",
+          "children": [
+            {
+              "id": "3.4.1",
+              "title": "Reciprocal",
+              "children": []
+            },
+            {
+              "id": "3.4.2",
+              "title": "Intensive",
+              "children": []
+            },
+            {
+              "id": "3.4.3",
+              "title": "Middle Voice",
+              "children": []
+            },
+            {
+              "id": "3.4.4",
+              "title": "Reversive",
+              "children": []
+            },
+            {
+              "id": "3.4.5",
+              "title": "Causative",
+              "children": []
+            },
+            {
+              "id": "3.4.6",
+              "title": "Applicative",
+              "children": []
+            },
+            {
+              "id": "3.4.7",
+              "title": "Aspect",
+              "children": [
+                {
+                  "id": "3.4.7.1",
+                  "title": "Processual",
+                  "children": []
+                },
+                {
+                  "id": "3.4.7.2",
+                  "title": "Imperfective / Habitual",
+                  "children": []
+                },
+                {
+                  "id": "3.4.7.3",
+                  "title": "Perfect",
+                  "children": []
+                },
+                {
+                  "id": "3.4.7.4",
+                  "title": "Completive",
+                  "children": []
+                },
+                {
+                  "id": "3.4.7.5",
+                  "title": "Progressive",
+                  "children": []
+                },
+                {
+                  "id": "3.4.7.6",
+                  "title": "Sequential",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "3.4.8",
+              "title": "Transitivizer",
+              "children": []
+            },
+            {
+              "id": "3.4.9",
+              "title": "Passive",
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "3.5",
+          "title": "Final Vowel",
+          "children": []
+        },
+        {
+          "id": "3.6",
+          "title": "Summary",
+          "children": []
+        }
+      ],
+      "id": "ch3",
+      "friendlyTitle": "Verbs",
+      "blurb": "Building a verb: prefixes, tense, the stem and the suffixes that change meaning.",
+      "level": "Core",
+      "icon": "directions_run",
+      "leafCount": 27
+    },
+    {
+      "number": 4,
+      "title": "Copular Clauses",
+      "topics": [
+        {
+          "id": "chapter-4-intro",
+          "title": "Chapter 4: Introduction",
+          "children": []
+        },
+        {
+          "id": "4.1",
+          "title": "Copula",
+          "children": []
+        },
+        {
+          "id": "4.2",
+          "title": "Predicate Nominals",
+          "children": []
+        },
+        {
+          "id": "4.3",
+          "title": "Predicate Attributives",
+          "children": []
+        },
+        {
+          "id": "4.4",
+          "title": "Locative Clauses",
+          "children": []
+        },
+        {
+          "id": "4.5",
+          "title": "Possessive Clauses",
+          "children": []
+        },
+        {
+          "id": "4.6",
+          "title": "Existential Clauses",
+          "children": []
+        },
+        {
+          "id": "4.7",
+          "title": "Constructions with Koragwo",
+          "children": [
+            {
+              "id": "4.7.1",
+              "title": "Predicate Nominals and Attributives with koragwo",
+              "children": []
+            },
+            {
+              "id": "4.7.2",
+              "title": "Locative Clauses with Koragwo",
+              "children": []
+            },
+            {
+              "id": "4.7.3",
+              "title": "Possessive Clauses with Koragwo",
+              "children": []
+            },
+            {
+              "id": "4.7.4",
+              "title": "Existential Clauses with Koragwo",
+              "children": []
+            }
+          ]
+        }
+      ],
+      "id": "ch4",
+      "friendlyTitle": "Being, Where & Having",
+      "blurb": "Saying who or what something is, where it is, who has it, and that it exists.",
+      "level": "Core",
+      "icon": "place",
+      "leafCount": 11
+    },
+    {
+      "number": 5,
+      "title": "Grammatical Relations and Argument Structure",
+      "topics": [
+        {
+          "id": "chapter-5-intro",
+          "title": "Chapter 5: Introduction",
+          "children": []
+        },
+        {
+          "id": "5.1",
+          "title": "Grammatical Relations",
+          "children": [
+            {
+              "id": "5.1.1",
+              "title": "Subjects",
+              "children": []
+            },
+            {
+              "id": "5.1.2",
+              "title": "Transitive Objects",
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "5.2",
+          "title": "Ditransitive Clauses and Double Objects",
+          "children": [
+            {
+              "id": "5.2.1",
+              "title": "Ditransitive Clauses",
+              "children": []
+            },
+            {
+              "id": "5.2.2",
+              "title": "Verbs with Two Object Slots",
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "5.3",
+          "title": "Obliques",
+          "children": []
+        },
+        {
+          "id": "5.4",
+          "title": "Summary",
+          "children": []
+        }
+      ],
+      "id": "ch5",
+      "friendlyTitle": "Who Does What",
+      "blurb": "Subjects, objects, giving verbs with two objects, and extra details.",
+      "level": "Core",
+      "icon": "swap_horiz",
+      "leafCount": 7
+    },
+    {
+      "number": 6,
+      "title": "Pragmatically-Marked Clause Types",
+      "topics": [
+        {
+          "id": "chapter-6-intro",
+          "title": "Chapter 6: Introduction",
+          "children": []
+        },
+        {
+          "id": "6.1",
+          "title": "Yes/No Questions",
+          "children": [
+            {
+              "id": "6.1.1",
+              "title": "Asking Yes/No Questions",
+              "children": []
+            },
+            {
+              "id": "6.1.2",
+              "title": "Tag Questions",
+              "children": []
+            },
+            {
+              "id": "6.1.3",
+              "title": "Answering Yes/No Questions",
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "6.2",
+          "title": "Content Questions",
+          "children": [
+            {
+              "id": "6.2.1",
+              "title": "‘Who’",
+              "children": []
+            },
+            {
+              "id": "6.2.2",
+              "title": "‘What’",
+              "children": []
+            },
+            {
+              "id": "6.2.3",
+              "title": "‘When’",
+              "children": []
+            },
+            {
+              "id": "6.2.4",
+              "title": "‘Where’ (Definite and Indefinite)",
+              "children": []
+            },
+            {
+              "id": "6.2.5",
+              "title": "‘Why’",
+              "children": []
+            },
+            {
+              "id": "6.2.6",
+              "title": "‘How’",
+              "children": []
+            },
+            {
+              "id": "6.2.7",
+              "title": "‘How Many’",
+              "children": []
+            },
+            {
+              "id": "6.2.8",
+              "title": "‘Which’",
+              "children": []
+            },
+            {
+              "id": "6.2.9",
+              "title": "‘Whose’",
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "6.3",
+          "title": "Negation",
+          "children": []
+        },
+        {
+          "id": "6.4",
+          "title": "Imperatives",
+          "children": []
+        },
+        {
+          "id": "6.5",
+          "title": "Focus and Topicalization Constructions",
+          "children": [
+            {
+              "id": "6.5.1",
+              "title": "Constituent Focus with nĩ",
+              "children": []
+            },
+            {
+              "id": "6.5.2",
+              "title": "Topicalization",
+              "children": []
+            }
+          ]
+        }
+      ],
+      "id": "ch6",
+      "friendlyTitle": "Questions, No & Commands",
+      "blurb": "Yes/no and wh-questions, saying no, giving commands, and emphasis.",
+      "level": "Core",
+      "icon": "help_outline",
+      "leafCount": 17
+    },
+    {
+      "number": 7,
+      "title": "Clause Combining",
+      "topics": [
+        {
+          "id": "chapter-7-intro",
+          "title": "Chapter 7: Introduction",
+          "children": []
+        },
+        {
+          "id": "7.1",
+          "title": "Relative Clauses",
+          "children": [
+            {
+              "id": "7.1.1",
+              "title": "Structure of the Relative Clause",
+              "children": []
+            },
+            {
+              "id": "7.1.2",
+              "title": "Relative Pronouns",
+              "children": []
+            },
+            {
+              "id": "7.1.3",
+              "title": "Relative Subject Concord",
+              "children": []
+            },
+            {
+              "id": "7.1.4",
+              "title": "Negation of the Relative Clause Predicate",
+              "children": []
+            },
+            {
+              "id": "7.1.5",
+              "title": "Relativization and the Accessibility Hierarchy",
+              "children": []
+            },
+            {
+              "id": "7.1.6",
+              "title": "‘Headless’ Relative Clauses",
+              "children": []
+            },
+            {
+              "id": "7.1.7",
+              "title": "Pseudoclefts and Related Constructions",
+              "children": []
+            },
+            {
+              "id": "7.1.8",
+              "title": "Summary",
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "7.2",
+          "title": "Object Complements",
+          "children": [
+            {
+              "id": "7.2.1",
+              "title": "Finite Indicative (S-like) Complement Clauses",
+              "children": []
+            },
+            {
+              "id": "7.2.2",
+              "title": "Less Finite Subjunctive Complements",
+              "children": []
+            },
+            {
+              "id": "7.2.3",
+              "title": "Non-Finite Complements",
+              "children": []
+            },
+            {
+              "id": "7.2.4",
+              "title": "CTPs and Their Complements",
+              "children": []
+            },
+            {
+              "id": "7.2.5",
+              "title": "Summary",
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "7.3",
+          "title": "Adverbial Clauses and Converbs",
+          "children": [
+            {
+              "id": "7.3.1",
+              "title": "Time",
+              "children": [
+                {
+                  "id": "7.3.1.1",
+                  "title": "‘Before’",
+                  "children": []
+                },
+                {
+                  "id": "7.3.1.2",
+                  "title": "‘After’",
+                  "children": []
+                },
+                {
+                  "id": "7.3.1.3",
+                  "title": "Simultaneity",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "7.3.2",
+              "title": "Location",
+              "children": []
+            },
+            {
+              "id": "7.3.3",
+              "title": "Manner",
+              "children": []
+            },
+            {
+              "id": "7.3.4",
+              "title": "Purpose/Reason",
+              "children": []
+            },
+            {
+              "id": "7.3.5",
+              "title": "Concessive",
+              "children": []
+            },
+            {
+              "id": "7.3.6",
+              "title": "Conditionals",
+              "children": []
+            },
+            {
+              "id": "7.3.7",
+              "title": "Substitutive",
+              "children": []
+            },
+            {
+              "id": "7.3.8",
+              "title": "Additive",
+              "children": []
+            },
+            {
+              "id": "7.3.9",
+              "title": "Absolutive",
+              "children": []
+            },
+            {
+              "id": "7.3.10",
+              "title": "Summary",
+              "children": []
+            }
+          ]
+        }
+      ],
+      "id": "ch7",
+      "friendlyTitle": "Joining Ideas",
+      "blurb": "Relative clauses, 'that' clauses, and time, reason and condition clauses.",
+      "level": "Advanced",
+      "icon": "account_tree",
+      "leafCount": 26
+    },
+    {
+      "number": 8,
+      "title": "Miscellaneous Constructions and Observations",
+      "topics": [
+        {
+          "id": "chapter-8-intro",
+          "title": "Chapter 8: Introduction",
+          "children": []
+        },
+        {
+          "id": "8.1",
+          "title": "Ideophones",
+          "children": []
+        },
+        {
+          "id": "8.2",
+          "title": "Color Terms",
+          "children": []
+        },
+        {
+          "id": "8.3",
+          "title": "Personified Animals",
+          "children": [
+            {
+              "id": "8.3.1",
+              "title": "Class 1 / 2 (Human) Agreement Marking",
+              "children": []
+            },
+            {
+              "id": "8.3.2",
+              "title": "The wama- Prefix",
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "8.4",
+          "title": "Landscape Topography and Body Metaphors",
+          "children": []
+        }
+      ],
+      "id": "ch8",
+      "friendlyTitle": "Colours, Sounds & Imagery",
+      "blurb": "Ideophones, colour words, animal characters and landscape metaphors.",
+      "level": "Advanced",
+      "icon": "palette",
+      "leafCount": 6
+    },
+    {
+      "number": 9,
+      "title": "Appendices: Glossed Sample Texts",
+      "topics": [
+        {
+          "id": "A",
+          "title": "Text A: Picture-Book Narrative: “Frog Story”",
+          "children": []
+        },
+        {
+          "id": "B",
+          "title": "Text B: Film-Viewing Narrative: “Pear Story”",
+          "children": []
+        },
+        {
+          "id": "C",
+          "title": "Text C: Procedural Text: “Mataha”",
+          "children": []
+        },
+        {
+          "id": "D",
+          "title": "Text D: Childhood Narrative #1: “Swing”",
+          "children": []
+        },
+        {
+          "id": "E",
+          "title": "Text E: Childhood Narrative #2: “Christmas”",
+          "children": []
+        },
+        {
+          "id": "F",
+          "title": "Text F: Diary Narrative: “Day”",
+          "children": []
+        },
+        {
+          "id": "G",
+          "title": "Text G: Historical Narrative: “Mũgo wa Kĩbirũ”",
+          "children": []
+        }
+      ],
+      "id": "ch9",
+      "friendlyTitle": "Reading Texts",
+      "blurb": "Glossed sample stories and narratives to read with the grammar.",
+      "level": "Reading",
+      "icon": "menu_book",
+      "leafCount": 7
+    }
+  ]
+}

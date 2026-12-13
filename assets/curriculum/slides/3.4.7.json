@@ -1,0 +1,17 @@
+{
+ "lessonId": "3.4.7",
+ "title": "Aspect",
+ "slides": [
+  {
+   "id": "3.4.7_slide1",
+   "lessonId": "3.4.7",
+   "order": 0,
+   "type": "concept",
+   "title": "Aspect",
+   "contentMarkdown": "3.4.7 Aspect\n\n       There are five aspect suffixes found in our data: the processual marker -ĩr, which can be\nfound in verbs involving some sort of persistive action (e.g., swimming, hugging); -ag, which\ncan be described as “imperfective” or “habitual”; -ĩt (‘perfect’); -ir (‘completive’); and -∅\n(‘progressive’ and ‘sequential’ are both unmarked).",
+   "grammarRef": "3.4.7",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

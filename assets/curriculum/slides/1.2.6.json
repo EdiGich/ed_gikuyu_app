@@ -1,0 +1,17 @@
+{
+ "lessonId": "1.2.6",
+ "title": "Vowel Length",
+ "slides": [
+  {
+   "id": "1.2.6_slide1",
+   "lessonId": "1.2.6",
+   "order": 0,
+   "type": "minimalPair",
+   "title": "Vowel Length",
+   "contentMarkdown": "1.2.6 Vowel Length\n\n       Any of the seven vowels can be long. We have found several examples of contrastive\nlength, and one minimal pair for each vowel is shown in (20). However, in many of the\ncontrastive pairs given there is also a tonal difference, so it’s hard to say with certainty that\nvowel length by itself is in fact contrastive in those particular pairs.\n\n(20)   rĩo       ‘then’                          rĩ:o     ‘get drunk!’\n       icere     ‘cuts’ (n.)                     ice:re   ‘inhabited place that is visited a lot’\n       tha       ‘sympathy’                      tha:     ‘clock’\n       nda       ‘belly’                         nda:     ‘louse’\n       kũra      ‘get old!’                      kũ:ra    ‘to run away’\n       kora      ‘bump into!’                    ko:ra    ‘little frog’\n       kura      ‘vote’                          ku:ra    ‘to rain’\n\nSome long vowels are lexical (21), while others are derived (22).\n\n(21)   nda:                ‘louse’\n       ko:ra               ‘bump into!’\n\n(22)   mĩ:rĩ (mĩ-ĩrĩ)      ‘bodies’\n       kũ:ra (kũ-ũra)      ‘to run away’",
+   "grammarRef": "1.2.6",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

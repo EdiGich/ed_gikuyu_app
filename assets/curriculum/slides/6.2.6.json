@@ -1,0 +1,17 @@
+{
+ "lessonId": "6.2.6",
+ "title": "‘How’",
+ "slides": [
+  {
+   "id": "6.2.6_slide1",
+   "lessonId": "6.2.6",
+   "order": 0,
+   "type": "concept",
+   "title": "‘How’",
+   "contentMarkdown": "6.2.6 ‘How’\n\n       The question word for how—atĩa—usually occurs at the end of the clause.\n\n(417) Ũnyitaga kĩũra atĩa?\n    ũ-    nyit -ag -a kĩ- ũra atĩa\n   2SG.SUBJ- catch -HAB -FV NC7- frog how\n   ‘How do you (2SG) catch a frog (habitually)?’\n\n(418) Kĩũra kĩnyitagwo atĩa?\n    kĩ- ũra kĩ- nyit -ag -wo atĩa\n   NC7- frog SC7- catch -HAB -PV how\n   ‘How is a frog caught?’\n\n(419) Kahĩĩ kanyitire kĩũra atĩa?\n    ka- hĩĩ ka- nyit -ir     -e kĩ- ũra atĩa\n   NC12- boy SC12- catch -COMPL -FV NC7- frog how\n   ‘How did the boy catch the frog (before yesterday)?’\n\n\n\n\n\n124 Jessica Li\n\n\n\n(420) Ũkire cukuru atĩa ũmũthĩ kĩroko?\n    ũ-     ũk -ir      -e cukuru atĩa ũ-                          mũthĩ kĩ- roko\n     2SG.SUBJ- come -COMPL -FV NC9.school how NC14- today NC7- morning\n     ‘How did you come to school this morning?’\n\nIt can also be focused, like other question words, as follows.\n\n(421) Nĩatĩa kĩũra kĩnyitagwo?\n    nĩ- atĩa kĩ- ũra kĩ- nyit -ag -wo\n     FOC- how NC7- frog SC7- catch -HAB -PV\n     ‘How is it that a frog is caught?’",
+   "grammarRef": "6.2.6",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

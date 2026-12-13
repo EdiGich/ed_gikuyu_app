@@ -1,0 +1,17 @@
+{
+ "lessonId": "1.1.2",
+ "title": "Nasals",
+ "slides": [
+  {
+   "id": "1.1.2_slide1",
+   "lessonId": "1.1.2",
+   "order": 0,
+   "type": "minimalPair",
+   "title": "Nasals",
+   "contentMarkdown": "1.1.2 Nasals\n\n        Gĩkũyũ has four phonemic nasals: bilabial (m), alveolar (n), palatal (ny), and velar (ng’).\nAs shown above in (5), nasals also contrast with the corresponding homorganic prenasalized\nstops. Minimal pairs among the four nasals are shown below.\n\n(9)    ma        ‘of’             mama       ‘uncle’            mo          ‘those ones’\n       na        ‘with’           nyama      ‘meat’             ng’o        ‘nothing’\n\n       ina       ‘sing!’          no         ‘but’              nyeni       ‘greens’\n       inya      ‘four’           ng’o       ‘nothing’          ng’eni      ‘new’\n\nAlveolar nasal (n) and palatal nasal (ny) are sometimes neutralized before high front vowel (i).\n(10) shows two examples where both the alveolar nasal and palatal nasal are acceptable. The\nthird example, however, does not allow this alternation, although the same immediate\nenvironment is present. This alternation seems to be lexically conditioned, but further\ninvestigation is needed to determine what environments do and don’t allow it.\n\n(10)   ni:ni           nyi:nyi     ‘small’\n       iniũrũ          inyiũrũ     ‘nose’\n       mũhikania       *mũhikanyia ‘groom’",
+   "grammarRef": "1.1.2",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

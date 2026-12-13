@@ -1,0 +1,17 @@
+{
+ "lessonId": "3.4.7.2",
+ "title": "Imperfective / Habitual",
+ "slides": [
+  {
+   "id": "3.4.7.2_slide1",
+   "lessonId": "3.4.7.2",
+   "order": 0,
+   "type": "concept",
+   "title": "Imperfective / Habitual",
+   "contentMarkdown": "3.4.7.2 Imperfective / Habitual\n\n       Along with the progressive (see section 3.4.7.5), habitual and imperfective aspects are\nclassed in a group of “non-perfective aspects” (Payne, 1997: 239), with habitual a subclass of\nimperfective. In perfective aspect, “the situation is viewed in its entirety, independent of\ntense”; the aspect marker -ag usually functions to indicate an event regularly occurs (or\noccurred), and is therefore not viewed in its entirety. Two Pear Story examples:\n\n(224) arĩmaga matunda ma pears\n    a- rĩm   -ag -a ma- tunda ma- a               pears\n   SC1- cultivate -IMPF -FV NC6- fruits AC6- ASSOC NC9.pears\n   ‘He grew pears (before yesterday).’\n\n(225) tũgĩthakaga\n    tũ- kĩ- thak -ag -a\n   NC13- SIM- play -IMPF -FV\n   ‘As they (the little boys) were playing,’ (at that time)\n\nIn (224), the subject referent (the farmer) grew pears for a living. Thus the growing of pears\ncan be considered an ongoing or habitual event. (As a profession or a lifestyle, he always or\nreliably grew pears.) The ‘playing’ in (225) is slightly different. The children were not playing\nhabitually; rather, the playing is described “as an ongoing process” (Payne, 1997: 239). The same\nmorpheme -ag is used for these two similar, non-perfective aspects. Given their similarity in\nmeaning and the fact they are both non-perfective, I have glossed both as ‘IMPF’.",
+   "grammarRef": "3.4.7.2",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

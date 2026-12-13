@@ -1,0 +1,17 @@
+{
+ "lessonId": "2.1.1.4",
+ "title": "Classes 7/8",
+ "slides": [
+  {
+   "id": "2.1.1.4_slide1",
+   "lessonId": "2.1.1.4",
+   "order": 0,
+   "type": "concept",
+   "title": "Classes 7/8",
+   "contentMarkdown": "2.1.1.4 Classes 7/8\n\n         Classes 7 and 8 are the classes for augmentatives, used to denote objects that are big in\nsome way. The use of this class as an augmentative will be explored in further detail in section\n2.1.4.2. There are also many nouns that inherently belong to Classes 7 and 8. However, there\ndoesn’t seem to be any discernable semantic motivation behind these nouns.\n         Classes 7 and 8 are formed as follows:\n\n        Class 7: kĩ-/gĩ- + stem\n        Class 8: ci-/i- + stem\n\nThe variation of kĩ-/gĩ- depends on the identity of the following consonant, as described in\n1.5.1. The variation of ci-/i- depends on whether the stem is vowel-initial. If the noun stem is\nvowel-initial, it is prefixed by ci-, and if it is consonant-initial, it is prefixed by i-. Some\nexamples are given below:\n\n(62) kĩimba, cimba\n    kĩ- imba                      ci- imba\n    NC7- corpse                   NC8- corpse\n    ‘corpse, corpses’\n\n(63) kĩboko, iboko\n    kĩ- boko                      i-   boko\n    NC7- whip                     NC8- whip\n    ‘whip, whips’",
+   "grammarRef": "2.1.1.4",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

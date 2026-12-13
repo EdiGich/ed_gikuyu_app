@@ -1,0 +1,37 @@
+{
+ "lessonId": "7.1.7",
+ "title": "Pseudoclefts and Related Constructions",
+ "slides": [
+  {
+   "id": "7.1.7_slide1",
+   "lessonId": "7.1.7",
+   "order": 0,
+   "type": "concept",
+   "title": "Pseudoclefts and Related Constructions",
+   "contentMarkdown": "7.1.7 Pseudoclefts and Related Constructions\n\nAs discussed in 6.5, Gĩkũyũ has at least two types of monoclausal focus constructions: nĩ\nfocus and harĩ topicalization. The current section therefore will only deal with pseudoclefts\nand inverted pseudoclefts, since they involve clause combining and are essentially based on\nrelative clauses.\n        The headless relative clauses discussed in the previous section may be understood as\nforming a pseudocleft construction—the RC serves as the subject of an equational sentence,\nand the nominal predicate of that equational sentence is information that is being put into\nfocus. Following are two more examples:\n\n(488) Pseudocleft\n    kĩrĩa ndĩrenda kũrĩa nĩ irigũ\n    kĩ- rĩa n- ra-       end -a kũ- rĩ -a nĩ i-          rigũ\n   AC7- REL 1SG- CR.PRES- like -FV NC15- eat -FV FOC NC5- banana\n   ‘What I want to eat is a banana.’",
+   "grammarRef": "7.1.7",
+   "xpReward": 5
+  },
+  {
+   "id": "7.1.7_slide2",
+   "lessonId": "7.1.7",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "According to our consultant, if there were a head noun here it would be kĩndũ ‘thing’ (a class 7\nnoun). In this sentence, the information in the initial relative clause sets up the background,\nthus allowing irigũ ‘banana’, the NP predicate of the equational sentence, to come into focus\nand to highlight the thing that the speaker wants to eat. The next example illustrates an\ninverted pseudocleft version of this same sentence:\n\n148 Robert Englebretson\n\n(489) Inverted pseudocleft\n    irigũ nĩrĩo ndĩrenda kũrĩa\n    i- rigũ nĩ- rĩo N- ra-             end -a kũ- rĩ -a\n   NC5- banana FOC- PRO5 1SG- CR.PRES- like -FV NC15- eat -FV\n   ‘A banana is what I want to eat.’ (Lit. A banana is it (that) I want to eat.)",
+   "grammarRef": "7.1.7",
+   "xpReward": 5
+  },
+  {
+   "id": "7.1.7_slide3",
+   "lessonId": "7.1.7",
+   "order": 2,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "Unlike in a pseudocleft, in an inverted pseudocleft such as this example, the focused\ninformation is presented first (in this case, highlighting the identity of a referent: ‘a banana is\nit’), then the background is given to contextualize why that thing is being highlighted (in this\ncase, it is what the speaker wants to eat). In sum, Gĩkũyũ has constructions that appear to do\nthe work of pseudoclefts and inverted pseudoclefts. Other (monoclausal) focus constructions\nhave been addressed in sections 6.5.1-6.5.2.",
+   "grammarRef": "7.1.7",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 3
+}

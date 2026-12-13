@@ -1,0 +1,106 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+AGENT_PROMPT.md
+kikuyu_grammar.md
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Local configuration / secrets
+*.env
+*.env.local
+*.env.*.local
+
+# IDE / editor local config
+.vscode/
+.idea/
+
+# Flutter build outputs
+*.apk
+*.aab
+*.ipa
+*.dSYM/
+
+# Local Dart/Flutter tool cache
+.packages
+
+# Secure storage test files (if any)
+*_test.dart.snapshot
+
+# Coverage reports
+coverage/
+*.lcov
+
+# OS generated
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Python tool outputs
+*.pyc
+__pycache__/
+*.egg-info/
+dist/
+build/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# Platform-specific build outputs
+windows/
+*.dll
+*.exe
+
+# Debug scripts (local only)
+debug_*.py
+check_*.py
+
+# IDE/editor metadata
+.metadata/
+PHASE*_README.md
+
+# Build outputs
+android/
+build/

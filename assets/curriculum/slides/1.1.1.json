@@ -1,0 +1,37 @@
+{
+ "lessonId": "1.1.1",
+ "title": "Stops and Affricate",
+ "slides": [
+  {
+   "id": "1.1.1_slide1",
+   "lessonId": "1.1.1",
+   "order": 0,
+   "type": "concept",
+   "title": "Stops and Affricate",
+   "contentMarkdown": "1.1.1 Stops and Affricate\n\nGĩkũyũ has two contrastive voiceless stops, alveolar (t) and velar (k). Both occur with\nvarying degrees of aspiration; there is no apparent conditioning environment for the\nalternation in VOT since there is variation within the repetition of a single word. Minimal pairs\nare shown below.\n\n(1)      tua       ‘spit!’             mbũtũ ‘army’        mata ‘saliva’\n         kua       ‘die!’              mbũkũ ‘rabbit’      maka ‘worry!’\n\nThere is also a voiceless bilabial stop [p], but this segment is not phonemic. It is rare, only\noccurring in some borrowed words and ideophones.\n\nPhonology 3\n\n(2)      piũ: ideophone indicating completeness\n      kinya igacamũka piũ\n      kinya i- ka-     camũk -a piũ\n      until   SC8- CR.PRES- boil   -FV ID\n      ‘until it is completely boiled.’\n\n(3)      pa: ideophone indicating completeness\n      nĩwomĩte na ũkoma pa\n      nĩ- ũ- a- ũm -ĩt -e na ũ- ka-          ũm -a pa\n      FOC- SC3- PST- dry -PERF -FV and SC3- CR.PRES- dry -FV ID\n      ‘It had completely dried.’",
+   "grammarRef": "1.1.1",
+   "xpReward": 5
+  },
+  {
+   "id": "1.1.1_slide2",
+   "lessonId": "1.1.1",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "Piũ has a variant pronunciation beginning with the bilabial fricative (b) [βio], while pa can\nonly be [pa].\n       Gĩkũyũ has four prenasalized voiced consonants, including three prenasalized stops\n(mb, nd, ng) and one prenasalized affricate (nj), which all contrast with one another, seen in\nthe four way contrast below.\n\n(4)       mbũri ‘goat’\n          ndũri ‘piercer’\n          njũri ‘always gets lost (noun-classes 9 and 10)’\n          ngũũri ‘tweezer’\n\nThe degree of prenasalization in these segments varies and can be absent altogether, resulting\nin a plain voiced obstruent. This is the only instance in which voiced stops [b, d, g] and the\nvoiced affricate [dʒ] occur.\n        There are a few factors that support analyzing prenasalized consonants as single\nsegments rather than as sequences of two phonemes. First, the acoustic duration of the entire\nsegment is constant regardless of how much prenasalization is produced. Second, there are no\nother consonant clusters in Gĩkũyũ. Finally, prenasalized consonants serve as syllable onsets.\nThe three prenasalized stops contrast with their homorganic nasal, voiceless stop, and\nfricative counterparts as shown in (5), (6), and (7), respectively.",
+   "grammarRef": "1.1.1",
+   "xpReward": 5
+  },
+  {
+   "id": "1.1.1_slide3",
+   "lessonId": "1.1.1",
+   "order": 2,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(5)       mbata      ‘duck’              nda       ‘belly’         ngima    ‘corn meal’\n          mata       ‘saliva’            na        ‘with’          ng’ima   ‘complete’\n\n(6)       ndoro      ‘mud’               mwangi    ‘one who moves around’\n          toro       ‘sleep’             mwaki     ‘fire’\n\n4 Anaí Navarro\n\n(7)    mbata      ‘duck’          ndimũ      ‘lime’             ngathiĩ     ‘that I should go’\n       bata       ‘need’          thimũ      ‘phone’            gagĩthiĩ    ‘then it (NC12) went’\n\nExamples in (8) give evidence for a phonemic distinction between the prenasalized affricate\n(nj) and the alveolar nasal (n), the voiced dental fricative (th), and the voiceless postalveolar\nfricative (c), respectively.\n\n(8)    njogoo ‘rooster’           njũng’ũa ‘3-legged chair’     njina       ‘burn me!’\n       nũgũ ‘monkey’              thũng’ũa ‘ankle’              cina        ‘burn!’",
+   "grammarRef": "1.1.1",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 3
+}

@@ -1,0 +1,17 @@
+{
+ "lessonId": "4.7.3",
+ "title": "Possessive Clauses with Koragwo",
+ "slides": [
+  {
+   "id": "4.7.3_slide1",
+   "lessonId": "4.7.3",
+   "order": 0,
+   "type": "concept",
+   "title": "Possessive Clauses with Koragwo",
+   "contentMarkdown": "4.7.3 Possessive Clauses with Koragwo\n\n       In possessive constructions with koragwo, both the copula and oblique marker are\noptional, as seen in (308).\n\n(308) ikoragwo (irĩ) (na) mbembe\n    i- kor -ag -wo i- rĩ na N-           bebe\n   SC8- find -HAB -PV SC8- COP OBL NC10- corn\n   ‘It usually has corn.’\n\nWhen the possessed noun is a place, however, na is mandatory because the clause would\ninstead be specifically locative without it, seen in the comparison between (309) and (310).\n\n(309) nĩngoragwo (ndĩ) na mũciĩ\n    nĩ- N- kor -ag -wo N- rĩ na mũ- ciĩ\n   FOC- 1SG- find -HAB -PV 1SG- COP OBL NC3- home\n   ‘I am usually towards (in the direction of) home.’ ‘I own a home.’\n\n(310) nĩngoragwo (ndĩ) mũciĩ\n    nĩ- N- kor -ag -wo N- rĩ mũ- ciĩ\n   FOC- 1SG- find -HAB -PV 1SG- COP NC9- home\n   ‘I am usually at home.’",
+   "grammarRef": "4.7.3",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

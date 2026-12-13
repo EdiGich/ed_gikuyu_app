@@ -1,0 +1,17 @@
+{
+ "lessonId": "3.4.2",
+ "title": "Intensive",
+ "slides": [
+  {
+   "id": "3.4.2_slide1",
+   "lessonId": "3.4.2",
+   "order": 0,
+   "type": "concept",
+   "title": "Intensive",
+   "contentMarkdown": "3.4.2 Intensive\n\n       The intensive morpheme takes one of two forms: -ĩrĩr or -ũrũr. Compare (202) and (203):\n\n(202) nĩkambire\n    nĩ- ka- amb -ir        -e\n   FOC- SC12- start -COMPL -FV\n   ‘He started with (before yesterday)’ (giving them three fruits)\n\n(203) tũkĩambĩrĩria\n    tũ- kĩ- amb -ĩrĩr      -i     -a\n   SC13- SEQ- start -INTENS -TRNS -FV\n   ‘Then they started (before yesterday).’ (to go)\n\nBoth examples contain verb stem amb ‘start’; the intensive suffix in the second example\nchanges the meaning of ‘start’ to mean something like “starting or beginning a particular\nprocess.” In the first example, ‘start’ means “doing something first in a sequence of events”.\n(Examples of -ũrũr can be seen in section 3.4.4 on the reversive suffix.)\n\n\n\n\n\n70 Jonas Wittke",
+   "grammarRef": "3.4.2",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

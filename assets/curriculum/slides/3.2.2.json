@@ -1,0 +1,17 @@
+{
+ "lessonId": "3.2.2",
+ "title": "Subject Concord Marker",
+ "slides": [
+  {
+   "id": "3.2.2_slide1",
+   "lessonId": "3.2.2",
+   "order": 0,
+   "type": "concept",
+   "title": "Subject Concord Marker",
+   "contentMarkdown": "3.2.2 Subject Concord Marker\n\n       In finite verb forms, the subject concord marker follows the focus particle as in the\nfollowing example:\n\n(152) nĩainaga\n    nĩ- a- in -ag -a\n   FOC- SC1- sing -HAB -FV\n   ‘He/she sings (habitually).’\n\nThe subject concord prefix appears verb-initially in verb forms with no focus marker.\nHowever, in some instances, a negative marker precedes the subject prefix. The subject prefix\nalso takes second position in verbs with the negative formative prefix (see section 3.2.3 on\nnegative formative prefixes). Section 3.2.2.1 below touches on person subject concord prefixes;\nsection 3.2.2.2 discusses the noun-class subject concord markers.\n\n\n\n\n\n                                                                                     Verbs 55",
+   "grammarRef": "3.2.2",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

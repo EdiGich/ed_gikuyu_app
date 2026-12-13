@@ -1,0 +1,17 @@
+{
+ "lessonId": "3.4",
+ "title": "Suffixes",
+ "slides": [
+  {
+   "id": "3.4_slide1",
+   "lessonId": "3.4",
+   "order": 0,
+   "type": "concept",
+   "title": "Suffixes",
+   "contentMarkdown": "3.4 Suffixes\n\n        The following sections discuss the reciprocal marker, an “intensive” marker (Mugane,\n1997), a middle voice marker, the applicative, a reversive suffix, a causative marker, a\ntransitivizer, suffixes of the tense/aspect system, and the passive marker.",
+   "grammarRef": "3.4",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

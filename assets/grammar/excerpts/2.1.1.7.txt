@@ -1,0 +1,6 @@
+2.1.1.7 Classes 12/13
+
+         Classes 12 and 13 are the classes for diminutives, used to denote objects that are small
+in some way. The use of this class as a diminutive will be explored in further detail in section
+2.1.4.1. There are also many nouns that inherently belong to Classes 12 and 13. However, there
+does not seem to be any discernable semantic motivation behind these nouns.

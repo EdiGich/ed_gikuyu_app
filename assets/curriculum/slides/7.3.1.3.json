@@ -1,0 +1,57 @@
+{
+ "lessonId": "7.3.1.3",
+ "title": "Simultaneity",
+ "slides": [
+  {
+   "id": "7.3.1.3_slide1",
+   "lessonId": "7.3.1.3",
+   "order": 0,
+   "type": "concept",
+   "title": "Simultaneity",
+   "contentMarkdown": "7.3.1.3 Simultaneity\n\nTo express simultaneous events, Gĩkũyũ uses the morpheme kĩ-. Unlike previous time\nadverbial clauses, there are constraints on word order, illustrated in examples (523)-(526). As\nabove, these constructions are also subordinate clauses, meaning that they cannot stand alone\nas complete sentences. In sentence (521), for example, ũkĩrĩa is not a complete sentence, while\nthe main clause nĩethire ngũkũ is perfectly acceptable on its own.\n\n(521) ũkĩrĩa nĩethire ngũkũ\n    ũ-     kĩ- rĩ -a nĩ- a- eth           -ir     -e N- gũkũ\n   2SG.SUBJ- SIM- eat -FV FOC- SC1- search -COMPL -FV NC9- chicken\n   ‘As you ate, he looked for the chicken (today).’\n\nIn the sentence below, the verb in the adverbial clause remains the same, despite the fact that\nthe tense in the main clause has changed.\n\n(522) ũkĩrĩa nĩagwetha ngũkũ\n    ũ-     kĩ- rĩ -a nĩ- a- kũ-            eth    -a N- gũkũ\n   2SG.SUBJ- SIM- eat -FV FOC- SC1- CR.FUT- search -FV NC9- chicken\n   ‘While you eat, he will look for the chicken (today).’",
+   "grammarRef": "7.3.1.3",
+   "xpReward": 5
+  },
+  {
+   "id": "7.3.1.3_slide2",
+   "lessonId": "7.3.1.3",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "When the subject of the subordinate clause is the object of the main clause, the referent\ncannot precede the main clauses verb. For instance, in the sentence (523), the adverbial clause\nis preceded by the main clause. The referent is introduced before it is (otherwise ambiguously)\nmarked on the verb with a noun concord marker. That is, without the explicit ngũkũ, the\nsubject referenced by the subject marker ĩ- could refer to anything belonging to that noun\nclass.\n\n162 Samantha Mauney\n\n(523) onire ngũkũ ĩkĩũra\n    a- on -ir   -e N- gũkũ ĩ- kĩ- ũr                   -a\n   SC1- find -COMPL -FV NC9- chicken SC9- SIM- run.away -FV\n   ‘He found the chicken (yesterday) as it was running away.’\n\nThe next sentence illustrates that if the subordinate clause is to precede the main clause, the\nsubject of the subordinate clause must be expressed with a full noun phrase.\n\n(524) ngũkũ ĩkĩũra nĩamĩonire\n    N- gũkũ ĩ- kĩ- ũr         -a nĩ- a- mĩ- on -ir              -e\n   NC9- chicken SC9- SIM- run.away -FV FOC- SC1- OC9- see -COMPL -FV\n   ‘As the chicken was running away, he found it (yesterday).’",
+   "grammarRef": "7.3.1.3",
+   "xpReward": 5
+  },
+  {
+   "id": "7.3.1.3_slide3",
+   "lessonId": "7.3.1.3",
+   "order": 2,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "Furthermore, the next sentence is unacceptable to our consultant because even though the\nadverbial clause precedes the main clause, the shared referent is not expressed first.\n\n(525) *ĩkĩũra nĩonire ngũkũ\n    * ĩ- kĩ- ũr      -a nĩ- a- on -ir             -e N- gũkũ\n     NC9- SIM- run.away -FV FOC- SC1- find -COMPL -FV NC9- chicken\n\nWhen the simultaneous adverbial clause occurs first, the referent also cannot be repeated\nwithin the main clause. This is illustrated in the following example, which is ungrammatical\nfor that reason.\n\n(526) *ngũkũ ĩkĩũra nĩaonire ngũkũ\n    * N- gũkũ ĩ- kĩ- ũr        -a nĩ- a- on -ir               -e N- gũkũ\n     NC9- chicken SC9- SIM- run.away -FV FOC- SC1- find -COMPL -FV NC9- chicken",
+   "grammarRef": "7.3.1.3",
+   "xpReward": 5
+  },
+  {
+   "id": "7.3.1.3_slide4",
+   "lessonId": "7.3.1.3",
+   "order": 3,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "The sequential tense is also kĩ-. It is used when discussing events in a narrative sequence. In\nstories, it is used to signify that the marked event follows an element introduced earlier in\ndiscourse. If simply observed in the Gĩkũyũ orthography, the construction for expressing\nsequential events appears identical to the construction that signals that an event is\nsimultaneous. However, there is a tonal difference that distinguishes the two.\n        In (527), sequentiality is expressed with the tonal sequence LHL (low high low), while in\n(528), simultaneity is expressed with LLL (three low tones).\n\nAdverbial Clauses and Converbs 163\n\n(527) Kenya yagĩire na wĩyathi mũtĩ ũkĩgũa\n    Kenya ĩ- agĩ   -ir    -e na wĩyathi             mũ- tĩ   ũ- kĩ- gũ -a\n                                                             L H L\n   Kenya SC9- acquire -COMPL -FV with NC9.freedom NC3- tree SC3- SEQ- fall -FV\n   ‘Kenya acquired freedom (before yesterday) and then the tree fell.’",
+   "grammarRef": "7.3.1.3",
+   "xpReward": 5
+  },
+  {
+   "id": "7.3.1.3_slide5",
+   "lessonId": "7.3.1.3",
+   "order": 4,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(528) Kenya yagĩire na wĩyathi mũtĩ ũ̀kĩgũa\n    Kenya ĩ- agĩ   -ir    -e na wĩyathi             mũ- tĩ   ũ- kĩ- gũ -a\n                                                             L L L\n   Kenya SC9- acquire -COMPL -FV with NC9.freedom NC3- tree SC3- SIM- fall -FV\n   ‘Kenya acquired freedom (before yesterday) as the tree fell.’",
+   "grammarRef": "7.3.1.3",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 5
+}

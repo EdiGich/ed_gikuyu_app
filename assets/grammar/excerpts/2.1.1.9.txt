@@ -1,0 +1,28 @@
+2.1.1.9 Class 15
+
+        Class 15 seems to contain only body parts and verbal infinitives. This class is more
+semantically and syntactically motivated than other noun classes in Gĩkũyũ. If the plural form
+of a Class 15 noun is possible, it is in Class 6.
+        Class 15 is formed as follows:
+
+       Class 15: kũ-/gũ- + stem
+
+The variation of kũ-/gũ- depends on the identity of the following consonant, as described in
+1.5.1. The three body part examples belonging to this noun class are as follows:
+
+(79) gũtũ, matũ
+    gũ- tũ                 ma- tũ
+   NC15- ear               NC6- ear
+   ‘ear, ears’
+
+(80) guoko, moko
+    gũ- oko                 ma- oko
+   NC15- arm                NC6- arm
+   ‘arm, arms’
+
+(81) kũgũrũ, magũrũ
+    kũ- gũrũ                 ma- gũrũ
+   NC15- leg                 NC6- leg
+   ‘leg, legs’
+
+Some examples of verbal infinitives are as follows:

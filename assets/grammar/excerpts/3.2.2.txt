@@ -1,0 +1,53 @@
+3.2.2 Subject Concord Marker
+
+       In finite verb forms, the subject concord marker follows the focus particle as in the
+following example:
+
+(152) nĩainaga
+    nĩ- a- in -ag -a
+   FOC- SC1- sing -HAB -FV
+   ‘He/she sings (habitually).’
+
+The subject concord prefix appears verb-initially in verb forms with no focus marker.
+However, in some instances, a negative marker precedes the subject prefix. The subject prefix
+also takes second position in verbs with the negative formative prefix (see section 3.2.3 on
+negative formative prefixes). Section 3.2.2.1 below touches on person subject concord prefixes;
+section 3.2.2.2 discusses the noun-class subject concord markers.
+
+                                                                                     Verbs 55
+
+3.2.2.1 Person
+
+         Table 19, below, shows the underlying morpheme for the person subject prefixes.
+
+Table 19: Person subject concord (SC) prefixes
+
+ Gloss            Form
+  1SG               N-
+  1PL              tũ-
+  2SG               ũ-
+  2PL              mũ-
+  NC1               a-
+  NC2              ma-
+
+Only discourse participants (1st and 2nd person) have unique affixes that represent person
+marking. All 3rd-person referents, on the other hand, are indexed on the verb by means of the
+subject concord marker that corresponds with their noun-class. This is true whether the 3rd-
+person referent is human (a- for noun-class 1 and ma- for noun-class 2) or nonhuman (the
+remaining classes). While it is tempting from the perspective of speakers of European
+languages to gloss a- and ma- as 3SG and 3PL respectively, there is actually no justification for
+doing so. There is nothing to warrant treating these two noun-classes any different from the
+others, and so we are glossing them as we would any subject concord marker, using SC 1 and
+SC2.
+       The underlying 1SG subject morpheme is N-, a nasal that takes various forms depending
+on the conditioning environment. For example, underlying N- takes the form ndĩ- in (153),
+below:
+
+(153) nĩndĩrora
+    nĩ- N-      ra-              ũr         ∅    -a
+    FOC- 1SG.SUBJ- CR.PRES- run.away -PROG -FV
+    ‘I am running away.’
+
+The form ndĩ- occurs in environments immediately preceding certain prefixes, such as tense
+prefix ra- and noun class 1 object prefix mũ-. See 1.5.5 for a complete discussion of N- and its
+conditioning environments.

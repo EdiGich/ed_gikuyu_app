@@ -1,0 +1,37 @@
+{
+ "lessonId": "8.3.2",
+ "title": "The wama- Prefix",
+ "slides": [
+  {
+   "id": "8.3.2_slide1",
+   "lessonId": "8.3.2",
+   "order": 0,
+   "type": "concept",
+   "title": "The wama- Prefix",
+   "contentMarkdown": "8.3.2 The wama- Prefix\n\nAnother strategy in Gĩkũyũ for expressing personified animals is to prefix the\npersonified subject or object with the personifying prefix wama-. It is possible that wama- could\nbe related to the associative construction, i.e., the human associative prefix wa- used together\nwith the Class 6 associative prefix ma-. However, the precise nature of the morphology of this\nprefix is a topic that requires further investigation using additional historical and comparative\ndata. This strategy with the prefix wama- is commonly used in storytelling and makes it very\nclear that the noun it precedes is a personified animal. This is demonstrated in (583)-(585).\n\n(583) nyau nĩyonire ngũkũ.\n    N- nyau nĩ- ĩ- Ø-      on -ir            -e N- gũkũ.\n   NC9- cat     FOC- SC9- CR.PST- see -COMPL -FV NC9- chicken\n   ‘The cat saw the chicken (today).’ (non-personified)\n\nPersonified Animals 179\n\n(584) wamanyau nĩonire ngũkũ.\n    wama- nyau nĩ- a- Ø-   on -ir             -e N- gũkũ.\n   PERSF- cat    FOC- SC1- CR.PST- see -COMPL -FV NC9- chicken\n   ‘The (personified) cat saw the chicken (today).’",
+   "grammarRef": "8.3.2",
+   "xpReward": 5
+  },
+  {
+   "id": "8.3.2_slide2",
+   "lessonId": "8.3.2",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(585) wamanyau nĩonire wamagũkũ.\n    wama- nyau nĩ- a- Ø-   on -ir             -e wama- gũkũ.\n   PERSF- cat    FOC- SC1- CR.PST- see -COMPL -FV PERSF- chicken\n   ‘The (personified) cat saw the (personified) chicken (today).’",
+   "grammarRef": "8.3.2",
+   "xpReward": 5
+  },
+  {
+   "id": "8.3.2_slide3",
+   "lessonId": "8.3.2",
+   "order": 2,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "In (583), repeated here from (579), we again see that non-personified animals receive normal\nnoun concord agreement marking according to the grammatical class that they belong to. The\nverb ona ‘see’ in (583) agrees with the grammatical class of the animal subject nyau ‘cat’. This\nagreement is indexed on the verb with the Class 9 subject prefix ĩ-.\n        By contrast, when prefixed with wama- as in (584) and (585), the personified animal\nsubject nyau ‘cat’ and personified animal object ngũkũ ‘chicken’ no longer have their\ngrammatical noun class marking (the Class 9 noun prefix N-). Yet, despite the fact that wama- is\nnot the human noun class prefix, the verb still acts as if the subject is a human noun by\nindexing the personified animal subject or object on the verb with human agreement concord\nmarking. This is exemplified in (584)-(585), where subject agreement is overridden by semantic\nfactors and is indexed on the verb ona ‘see’ using human agreement marking with the subject\nprefix a- instead of the expected Class 9 subject prefix ĩ-. Thus, the prefix wama- is used to mark\npersonified animals in Gĩkũyũ, and human agreement marking is used on the verb, resulting in\nsemantic agreement that overrides grammatical agreement.",
+   "grammarRef": "8.3.2",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 3
+}

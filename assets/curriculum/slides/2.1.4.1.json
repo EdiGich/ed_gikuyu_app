@@ -1,0 +1,17 @@
+{
+ "lessonId": "2.1.4.1",
+ "title": "Diminution",
+ "slides": [
+  {
+   "id": "2.1.4.1_slide1",
+   "lessonId": "2.1.4.1",
+   "order": 0,
+   "type": "concept",
+   "title": "Diminution",
+   "contentMarkdown": "2.1.4.1 Diminution\n\n        To form diminutive forms of nouns—nouns that are seen as a smaller variant of the\nnon-modified noun—from nouns not already in Noun Classes 12/13, the prefixes for Noun\nClasses 12/13 are used. That is to say, the diminutive form is formed as follows:\n\n       Singular: ka-/ga- + stem\n       Plural: tũ- + stem\n\nFollowing are some examples:\n\n(89) gĩkwa, ikwa, gakwa, tũkwa\n    gĩ- kwa              i- kwa                 ga- kwa                    tũ- kwa\n   NC7- yam                   NC8- yam          NC12- yam                  NC13- yam\n   ‘yam, yams, small yam, small yams’\n\n(90) njata, njata, gacata, tũcata\n    N- cata                 N- cata              ga- cata                  tũ- cata\n   NC9- star                  NC10- star         NC12- star                NC13- star\n   ‘star, stars, small star, small stars’\n\n\n\n\n\n32 Jessica Li",
+   "grammarRef": "2.1.4.1",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

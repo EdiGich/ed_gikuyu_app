@@ -1,0 +1,17 @@
+{
+ "lessonId": "3.2",
+ "title": "Prefixes",
+ "slides": [
+  {
+   "id": "3.2_slide1",
+   "lessonId": "3.2",
+   "order": 0,
+   "type": "concept",
+   "title": "Prefixes",
+   "contentMarkdown": "3.2 Prefixes\n\n       The following sections discuss the focus particle, the subject prefix, the negative\nformative, tense prefixes, the object prefix, and the reflexive prefix.",
+   "grammarRef": "3.2",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

@@ -1,0 +1,17 @@
+{
+ "lessonId": "6.2.7",
+ "title": "‘How Many’",
+ "slides": [
+  {
+   "id": "6.2.7_slide1",
+   "lessonId": "6.2.7",
+   "order": 0,
+   "type": "concept",
+   "title": "‘How Many’",
+   "contentMarkdown": "6.2.7 ‘How Many’\n\n        The question word for how many—igana—is a bound stem that agrees with the noun\nclass of the noun it modifies, and occurs post-nominally, where quantifiers occur in Gĩkũyũ.\nThe concord follows the same noun class patterns as with attributives. Table 28 shows the\nformation of ‘how many’ for all noun classes that occur in the plural (2, 4, 6, 8, 10, 13, 16, 17),\nwhich are the only noun classes that can form this construction.\n\n\nTable 28: Interrogative quantifiers for all plural noun classes\n\n                  INTERROGATIVE\n  CLASS\n                    QUANTIFIER\n   NC2                  aigana\n   NC4                  ĩigana\n   NC6                 maigana\n   NC8                  cigana\n   NC10                 cigana\n   NC13                tũigana\n   NC16                haigana\n   NC17                kũigana\n\n\n(422) Nĩ andũ aigana maikaraga Kenya?\n    nĩ a- ndũ a- igana ma- ikar -ag -a Kenya\n     FOC NC2- person JC2- Q.QUANT SC2- live -HAB -FV Kenya\n     ‘How many people live in Kenya?’\n\n\n\n\n\n                                                                               Content Questions 125",
+   "grammarRef": "6.2.7",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

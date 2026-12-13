@@ -1,0 +1,17 @@
+{
+ "lessonId": "3.4.7.4",
+ "title": "Completive",
+ "slides": [
+  {
+   "id": "3.4.7.4_slide1",
+   "lessonId": "3.4.7.4",
+   "order": 0,
+   "type": "concept",
+   "title": "Completive",
+   "contentMarkdown": "3.4.7.4 Completive\n\n       The completive aspect marker indicates that an event is complete. Compare (229), with\nno completive marker, and (230), with completive –ir. Just as with the perfect aspect, the\n(context of the) completive marker changes the final vowel to -e.\n\n(229) nĩakũina\n    nĩ- a- kũ-       in -a\n   FOC- SC1- CR.FUT- sing -FV\n   ‘He/she will sing (today).’\n\n(230) nĩainire\n    nĩ- a- ∅-       in -ir           -e\n   FOC- SC1- CR.PST- sing -COMPL -FV\n   ‘He/she sang (an hour ago).’",
+   "grammarRef": "3.4.7.4",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

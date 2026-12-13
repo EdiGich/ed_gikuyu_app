@@ -1,0 +1,17 @@
+{
+ "lessonId": "2.2.6.1",
+ "title": "Possession",
+ "slides": [
+  {
+   "id": "2.2.6.1_slide1",
+   "lessonId": "2.2.6.1",
+   "order": 0,
+   "type": "concept",
+   "title": "Possession",
+   "contentMarkdown": "2.2.6.1 Possession\n\n       A way to denote possession besides using the possessive pronoun is to use the\nassociative construction. The head noun is possessed by the second noun.\n\n(137) mwarĩ wa maitũ\n    mũ- arĩ  ũ- a             maitũ\n    NC1- daughter AC1- ASSOC NC1a.mother\n    ‘my sister’ (Lit. ‘daughter of my mother’)",
+   "grammarRef": "2.2.6.1",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

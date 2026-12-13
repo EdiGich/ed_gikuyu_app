@@ -1,0 +1,502 @@
+[
+ {
+  "id": 1,
+  "kikuyu": "Agĩkũyũ moĩ kũhitha ndĩa, matiũĩ kũhitha ũhoro",
+  "meaning": "The Kikuyu know how to hide their quiver, but not their secrets."
+ },
+ {
+  "id": 2,
+  "kikuyu": "Ageni erĩ matirĩ ũtugĩre",
+  "meaning": "Two guests arriving at once have no single welcome."
+ },
+ {
+  "id": 3,
+  "kikuyu": "Ageni erĩ na karĩrũi kao",
+  "meaning": "Two guests love a different song; people have different tastes."
+ },
+ {
+  "id": 4,
+  "kikuyu": "Aikaragia mbia ta njũũ ngigĩ",
+  "meaning": "He guards money like a bird following locusts; greed wants more."
+ },
+ {
+  "id": 5,
+  "kikuyu": "Aka erĩ nĩ nyũngũ igĩrĩ cia ũrogi",
+  "meaning": "Co-wives are two pots of poison; polygamy brings domestic strife."
+ },
+ {
+  "id": 6,
+  "kikuyu": "Aka matirĩ cia ndiiro no cia nyinĩko",
+  "meaning": "Women’s words are crooked rather than straight; gossip or half-truths breed trouble."
+ },
+ {
+  "id": 7,
+  "kikuyu": "Andũ matarĩ ndundu mahuragwo na njũgũma ĩmwe",
+  "meaning": "People without unity are beaten with a single club."
+ },
+ {
+  "id": 8,
+  "kikuyu": "Andũ me muoyo matihotaga wĩra / Andũ me muoyo matiagaga wĩra",
+  "meaning": "The living never lack work; challenges are part of life."
+ },
+ {
+  "id": 9,
+  "kikuyu": "Bata ndũbatabataga",
+  "meaning": "Needs never end; life always brings problems to solve."
+ },
+ {
+  "id": 10,
+  "kikuyu": "Cia mũciĩ itiumaga ndĩra / Cia mũciĩ ti como",
+  "meaning": "Family matters stay inside the home; don’t air dirty laundry in public."
+ },
+ {
+  "id": 11,
+  "kikuyu": "Cia thũgũri itiyũragia ikũmbĩ",
+  "meaning": "Bought things don’t fill the granary; build your own wealth through work."
+ },
+ {
+  "id": 12,
+  "kikuyu": "Ciakorire Wacũ mũgũnda",
+  "meaning": "The food found Wacũ in the field; blessings can reach you even when overlooked."
+ },
+ {
+  "id": 13,
+  "kikuyu": "Cira wa mũciĩ ndũmagĩrio kĩharo",
+  "meaning": "Household disputes aren’t settled in the public square."
+ },
+ {
+  "id": 14,
+  "kikuyu": "Cira wothe wambagĩrĩrio na nda",
+  "meaning": "Every case begins with the stomach; people focus better once fed."
+ },
+ {
+  "id": 15,
+  "kikuyu": "Ciathanaga ikĩgũa, itĩathanaga ikĩũmbũka",
+  "meaning": "Birds agree when landing, not when taking off; people unite for gain and split afterward."
+ },
+ {
+  "id": 16,
+  "kikuyu": "Ciũragwo rũkomo, kĩmenyi akamenya ikiũragwo",
+  "meaning": "Proverbs are spoken; the wise understand their meaning."
+ },
+ {
+  "id": 17,
+  "kikuyu": "Ehera thakĩrĩo",
+  "meaning": "Step away from the food-serving spot; mind your own business."
+ },
+ {
+  "id": 18,
+  "kikuyu": "Gatũndũ koragĩthĩrie Watatũa",
+  "meaning": "A secret pact brought down Watatũa; unity in purpose achieves big feats."
+ },
+ {
+  "id": 19,
+  "kikuyu": "Giĩtarĩrĩro ti kĩaĩno",
+  "meaning": "Waiting is not trembling; patience is calm strength, not fear."
+ },
+ {
+  "id": 20,
+  "kikuyu": "Gĩthaka gĩtigũnaga mũmi, kĩgũnaga mũki",
+  "meaning": "Land enriches the one who arrives when it’s cleared, not just the first clearer."
+ },
+ {
+  "id": 21,
+  "kikuyu": "Gĩthaka kĩa mũici nĩ gũkaana",
+  "meaning": "Denial is a thief’s stronghold."
+ },
+ {
+  "id": 22,
+  "kikuyu": "Gĩthũmba gĩtirĩ mũrimũ wa ngoro",
+  "meaning": "A beggar’s pouch has no heartache; having little brings fewer worries."
+ },
+ {
+  "id": 23,
+  "kikuyu": "Gũtirĩ wĩriraga agĩthiĩ ta agĩcoka",
+  "meaning": "No one regrets things when leaving as much as when returning."
+ },
+ {
+  "id": 24,
+  "kikuyu": "Gũtirĩ mũndũ ũĩ harĩa egũthiĩ no harĩa ekuuma",
+  "meaning": "Nobody knows where they are going, only where they come from."
+ },
+ {
+  "id": 25,
+  "kikuyu": "Gũtirĩ mũndũ wendaga gũtũngana na nyoni njũrũ",
+  "meaning": "Nobody wants a bad omen."
+ },
+ {
+  "id": 26,
+  "kikuyu": "Gũtirĩ wa nda na wa mũgongo",
+  "meaning": "There is no child of the belly and one of the back; treat all fairly."
+ },
+ {
+  "id": 27,
+  "kikuyu": "Irĩ kanua itirĩ nda",
+  "meaning": "Food in the mouth is not yet in the belly; don’t count on anything until it’s secure."
+ },
+ {
+  "id": 28,
+  "kikuyu": "Irĩ ũkabi itirĩ Gĩkũyũ",
+  "meaning": "What belongs to another is not yours until it’s truly in hand."
+ },
+ {
+  "id": 29,
+  "kikuyu": "Kana ga tũũne nĩ mwamokanero",
+  "meaning": "Give and take keeps relationships healthy."
+ },
+ {
+  "id": 30,
+  "kikuyu": "Kanua kene gatinyuaga mũma",
+  "meaning": "Another person’s mouth cannot take an oath for you; stand on your own."
+ },
+ {
+  "id": 31,
+  "kikuyu": "Karĩ nda gatĩĩyũmburaga",
+  "meaning": "What is inside the belly does not reveal itself on its own; speak up."
+ },
+ {
+  "id": 32,
+  "kikuyu": "Keĩmba kea mũthoni na mũthoni ĩgũaga hamwe",
+  "meaning": "In-laws stand together in life and hardship."
+ },
+ {
+  "id": 33,
+  "kikuyu": "Kĩenya kĩrĩ itina nĩkĩo kĩigaga",
+  "meaning": "A pot with a solid base holds water; firm character endures."
+ },
+ {
+  "id": 34,
+  "kikuyu": "Kĩero nĩ kĩĩmbo",
+  "meaning": "Youth is like a bubble; it fades fast, so respect elders."
+ },
+ {
+  "id": 35,
+  "kikuyu": "Kĩerũ nĩ kĩĩraga",
+  "meaning": "What is white turns black; nothing stays unchanged forever."
+ },
+ {
+  "id": 36,
+  "kikuyu": "Kĩonje kĩrũmagĩrĩra mũkĩhiũhĩria",
+  "meaning": "A poor person catches up with the hasty one; steady effort beats rushing."
+ },
+ {
+  "id": 37,
+  "kikuyu": "Kĩrĩmũ gĩa gwĩkĩgia kĩrũgĩte kĩa mũciarĩre",
+  "meaning": "Faking foolishness is worse than being born foolish."
+ },
+ {
+  "id": 38,
+  "kikuyu": "Kũgeria nĩ kũhota",
+  "meaning": "Trying is succeeding; effort opens the door."
+ },
+ {
+  "id": 39,
+  "kikuyu": "Kũrita nĩ kũru",
+  "meaning": "Ignorance or foolishness is harmful."
+ },
+ {
+  "id": 40,
+  "kikuyu": "Maaĩ maraitĩka matirĩ mũhĩtĩre",
+  "meaning": "Spilt water cannot be gathered back; don’t dwell on past mistakes."
+ },
+ {
+  "id": 41,
+  "kikuyu": "Maaĩ mararu ti mo mahiũ",
+  "meaning": "Lukewarm water is not hot water; half-measures aren’t full commitment."
+ },
+ {
+  "id": 42,
+  "kikuyu": "Maciara maingĩ nĩ mbĩrĩra nyingĩ",
+  "meaning": "Many births bring many sorrows; bigger ventures bring bigger risks."
+ },
+ {
+  "id": 43,
+  "kikuyu": "Mageria no mo mahota",
+  "meaning": "Trials lead to breakthroughs; persistence wins."
+ },
+ {
+  "id": 44,
+  "kikuyu": "Maguta makũrũ matinaga rwĩmbo",
+  "meaning": "Old fat has no dance song; youth passes and has its own season."
+ },
+ {
+  "id": 45,
+  "kikuyu": "Maitho ma ciũra matigiragia ng’ombe inyue",
+  "meaning": "Frogs’ eyes don’t stop cattle from drinking; don’t let critics stop your duties."
+ },
+ {
+  "id": 46,
+  "kikuyu": "Maitho maronana marĩ nduĩrĩro",
+  "meaning": "Eyes that meet will meet again; keep good relationships."
+ },
+ {
+  "id": 47,
+  "kikuyu": "Maithori ti rũthiomi",
+  "meaning": "Tears are not an argument; action and truth matter."
+ },
+ {
+  "id": 48,
+  "kikuyu": "Marakara ma arũme matitũũraga ta ma aka",
+  "meaning": "Anger fades differently across people; let go of grudges."
+ },
+ {
+  "id": 49,
+  "kikuyu": "Marakara ti gĩtei",
+  "meaning": "Wrath is not wisdom or strength."
+ },
+ {
+  "id": 50,
+  "kikuyu": "Marĩ mbere matirutaga nyota",
+  "meaning": "Water flowing past doesn’t quench thirst; act while the chance is there."
+ },
+ {
+  "id": 51,
+  "kikuyu": "Matarĩ maku mahĩtũkaga ũgĩkũnja itũma",
+  "meaning": "What isn’t yours slips past while you prepare to hold it."
+ },
+ {
+  "id": 52,
+  "kikuyu": "Mbugi ndĩkĩrĩte mũriha",
+  "meaning": "A bell needs its clapper; every role or partner has its place."
+ },
+ {
+  "id": 53,
+  "kikuyu": "Mũcera na mũkũndũ akũndũkaga taake",
+  "meaning": "Walk with a dirty person and you get dirty too; choose company wisely."
+ },
+ {
+  "id": 54,
+  "kikuyu": "Mũici na mũndũ mũka akenaga akua",
+  "meaning": "A thief and a promiscuous person celebrate only until caught or ruined."
+ },
+ {
+  "id": 55,
+  "kikuyu": "Mũrĩmi ndaunagwo guoko",
+  "meaning": "Don’t turn away a worker who is toiling in the field."
+ },
+ {
+  "id": 56,
+  "kikuyu": "Mũũgĩ nĩ mũũtare",
+  "meaning": "A wise person takes counsel."
+ },
+ {
+  "id": 57,
+  "kikuyu": "Njamba ndĩgĩaga thahu",
+  "meaning": "A brave person accepts the weight and consequences of bold choices."
+ },
+ {
+  "id": 58,
+  "kikuyu": "Njĩra ya mũndũ ũmwe ĩgeragwo nĩ gũtuka",
+  "meaning": "A lone path is tested by becoming a trail; pioneers face tough ground."
+ },
+ {
+  "id": 59,
+  "kikuyu": "Njogu ndĩremagwo nĩ mĩguongo yayo",
+  "meaning": "An elephant is never weighed down by its own tusks or back."
+ },
+ {
+  "id": 60,
+  "kikuyu": "Nyũmba ikĩhia, ona mwene nĩotaga",
+  "meaning": "When the house burns, even the owner feels the heat."
+ },
+ {
+  "id": 61,
+  "kikuyu": "Nyũmba na riika itiumanagwo",
+  "meaning": "You don’t easily walk out on your family or age-mates."
+ },
+ {
+  "id": 62,
+  "kikuyu": "Rũtwaraga mũthambĩri",
+  "meaning": "True leadership guides and calms those who tremble."
+ },
+ {
+  "id": 63,
+  "kikuyu": "Thiori nĩyo mbarathi ya mũtuaria",
+  "meaning": "Rumor/gossip travels fast like a messenger’s horse."
+ },
+ {
+  "id": 64,
+  "kikuyu": "Ũtonga wa mũndũ nĩ andũ",
+  "meaning": "A person’s real wealth is people."
+ },
+ {
+  "id": 65,
+  "kikuyu": "Wega na wega iticemanagia",
+  "meaning": "Good and good don’t always meet; perfection is rare."
+ },
+ {
+  "id": 66,
+  "kikuyu": "Wega ũrĩ mbere ya kahinga",
+  "meaning": "Good lies beyond the thorn fence; effort comes before reward."
+ },
+ {
+  "id": 67,
+  "kikuyu": "Wega ũũmaga mũciĩ",
+  "meaning": "Goodness and prosperity start at home."
+ },
+ {
+  "id": 68,
+  "kikuyu": "Wega warĩire karĩgũ",
+  "meaning": "Reckless desires ruin young potential."
+ },
+ {
+  "id": 69,
+  "kikuyu": "Angĩmĩtuĩria na ũmĩrĩte ndangĩmĩona rĩkĩĩ",
+  "meaning": "Ask the one who ate your goat where it went, and you won’t get it back."
+ },
+ {
+  "id": 70,
+  "kikuyu": "Gakunywo kagĩra thooko",
+  "meaning": "A foolish slip can drag many into trouble."
+ },
+ {
+  "id": 71,
+  "kikuyu": "Kĩrĩndũ gĩtĩrĩ mũrũgamo",
+  "meaning": "A crowd has no steady stand of its own."
+ },
+ {
+  "id": 72,
+  "kikuyu": "Kũmenya werũ nĩ kũũtinda",
+  "meaning": "Knowing the open ground is to stay on it; experience teaches."
+ },
+ {
+  "id": 73,
+  "kikuyu": "Ũrakanyũĩra nĩwe ũĩ kĩrĩa gĩkũrĩa",
+  "meaning": "Only you know where your shoe pinches."
+ },
+ {
+  "id": 74,
+  "kikuyu": "Warũgaga nĩ atobokaga",
+  "meaning": "What stands tall or sticks out gets noticed or pierced."
+ },
+ {
+  "id": 75,
+  "kikuyu": "Kamũingĩ koyaga ndĩrĩ",
+  "meaning": "A group gathers without missing; teamwork covers gaps."
+ },
+ {
+  "id": 76,
+  "kikuyu": "Maũndũ maingĩ matũmagĩra mũndũ kũrĩra",
+  "meaning": "Too many burdens can make a person weep."
+ },
+ {
+  "id": 77,
+  "kikuyu": "Mũndũ mũũgĩ ndarĩaga itharũ",
+  "meaning": "A wise person doesn’t eat carelessly or fall into easy traps."
+ },
+ {
+  "id": 78,
+  "kikuyu": "Mũgeni nĩ ta mũkonyo",
+  "meaning": "A guest is like a needle; brief, sharp in impact, and passes through."
+ },
+ {
+  "id": 79,
+  "kikuyu": "Mũtĩ mũkũrũ ndũũragwo",
+  "meaning": "You don’t easily cut down an old tree; elders hold value."
+ },
+ {
+  "id": 80,
+  "kikuyu": "Mũtũrĩre mwega nĩ ũigĩrĩro",
+  "meaning": "Good living is an investment."
+ },
+ {
+  "id": 81,
+  "kikuyu": "Ngoro ya mũndũ nĩ kĩrĩma",
+  "meaning": "A person’s heart is a mountain; hard to read completely."
+ },
+ {
+  "id": 82,
+  "kikuyu": "Rũĩ rũkũrũ rũtĩrĩ mũhĩtĩre",
+  "meaning": "An old river has its set course."
+ },
+ {
+  "id": 83,
+  "kikuyu": "Tũtĩrĩ twa mũciĩ tũtĩrĩ ndũgũ",
+  "meaning": "Household disputes aren’t a reason to cut kin."
+ },
+ {
+  "id": 84,
+  "kikuyu": "Ũũgĩ ti mĩaka",
+  "meaning": "Wisdom isn’t just age."
+ },
+ {
+  "id": 85,
+  "kikuyu": "Wĩra mwega nĩ ngumo",
+  "meaning": "Good work earns a good name."
+ },
+ {
+  "id": 86,
+  "kikuyu": "Mũndũ ũtarĩ na gĩcũndĩ arĩ na kĩeha",
+  "meaning": "Being without support brings sorrow."
+ },
+ {
+  "id": 87,
+  "kikuyu": "Mũndũ mũkũrũ arĩona ũrĩa mũnini atarĩona",
+  "meaning": "An elder sees what a young person misses."
+ },
+ {
+  "id": 88,
+  "kikuyu": "Kũrĩa kwega nĩ kũrĩa ũrĩ nakĩo",
+  "meaning": "Eating well is sharing or enjoying what you have honestly."
+ },
+ {
+  "id": 89,
+  "kikuyu": "Mũthĩĩni ndarĩ mũthĩĩni mũno",
+  "meaning": "Even the poor have something to give or hold onto."
+ },
+ {
+  "id": 90,
+  "kikuyu": "Kũhũũra mũtĩ nĩ kũũringa",
+  "meaning": "Hitting a tree tests its strength."
+ },
+ {
+  "id": 91,
+  "kikuyu": "Mũgambo ũmwe ndũũragia nyama",
+  "meaning": "One voice alone doesn’t settle a big hunt or debate."
+ },
+ {
+  "id": 92,
+  "kikuyu": "Kĩrĩa gĩkũrũ gĩtĩrĩ kĩerũ",
+  "meaning": "Something old isn’t new; time leaves its mark."
+ },
+ {
+  "id": 93,
+  "kikuyu": "Mũndũ mũrũme nĩ ũrĩa ũhota kwĩrũmĩrĩra",
+  "meaning": "Self-control and resilience define strength."
+ },
+ {
+  "id": 94,
+  "kikuyu": "Mũtumia mũũgĩ nĩ mũrũgamo wa mũciĩ",
+  "meaning": "A wise woman anchors the household."
+ },
+ {
+  "id": 95,
+  "kikuyu": "Kũrega nĩ kũmenya",
+  "meaning": "Saying no can come from knowing better."
+ },
+ {
+  "id": 96,
+  "kikuyu": "Mũndũ ũrĩ na gĩtĩo nĩ aheagwo gĩtĩo",
+  "meaning": "Respect is given to those who show respect."
+ },
+ {
+  "id": 97,
+  "kikuyu": "Wĩhoke Ngai na wĩke wĩra",
+  "meaning": "Trust in God and do your part."
+ },
+ {
+  "id": 98,
+  "kikuyu": "Mũndũ ndagĩrĩirwo nĩ kũrĩra ta mwana",
+  "meaning": "Don’t react with childish tantrums when facing hard truths."
+ },
+ {
+  "id": 99,
+  "kikuyu": "Kũigana nĩ ũtonga",
+  "meaning": "Contentment is wealth."
+ },
+ {
+  "id": 100,
+  "kikuyu": "Mũthuri mwega nĩ mũtaarani",
+  "meaning": "A good elder is a counselor."
+ }
+]

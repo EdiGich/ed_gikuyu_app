@@ -1,0 +1,47 @@
+3.4.6 Applicative
+
+          The applicative is a valence-increasing operation that “brings a peripheral participant
+onto center stage” (Payne, 1997). The most common form of the applicative marker in Gĩkũyũ
+is -ĩr. Compare (217) and (218):
+
+(217) nĩndĩramũthura
+    nĩ- N-    ra-    mũ- thur -a
+   FOC- 1SG.SUBJ- CR.PRES- OC1- elect -FV
+   ‘I am electing her/him.’
+
+(218) nĩndĩramũthurĩra
+    nĩ- N-    ra-      mũ- thur -ĩr -a
+   FOC- 1SG.SUBJ- CR.PRES- OC1- elect -APP -FV
+   ‘I am electing for her/him.’
+
+Example (217), with no applicative, involves the subject and semantic agent (‘I’) electing the
+object and semantic patient (‘her/him’), perhaps to fulfill some job or position. The person
+being elected is marked as mũ-. In example (218), the action carried out by the subject is on
+behalf of ‘him/her’; the applicative indicates that the marked object is not the semantic patient
+but rather a third (in this case benefactive) argument. Compare with examples (219) and (220):
+
+(219) nĩmaraikia mũbira
+    nĩ- ma- ra-   ik    -i         -a mũ- bira
+   FOC- SC2- CR.PRES- throw -TRNS -FV NC3- ball
+   ‘They are throwing (a ball).’
+
+(220) nĩtũramaikĩria mũbira
+    nĩ- tũ- ra-    ma- ik   -ĩr -i          -a mũ- bira
+   FOC- 1PL- CR.PRES- OC2- throw -APP -TRNS -FV NC3- ball
+   ‘We are throwing them a ball.’
+
+In examples (219) and (220), due to the presence of the object noun phrase mũbira ‘ball’, there
+is no verb marking for this object. Example (220) involves a third argument, (recipient) ‘them’,
+marked by ma-. The applicative marker in this example indicates to the listener that the
+marked object is not the object being thrown, but rather is the recipient.
+
+                                                                                      Verbs 75
+
+(221) nĩmaikĩirio mũbira
+    nĩ- ma- ∅-    ik   -ĩ         -ir    -i     -o
+   FOC- SC2- CR.PST- throw -APP -COMPL -TRNS -PV
+   ‘They were thrown a ball (today).’
+
+The applicative can also appear as -ĩ, as seen above in (221). This -ĩ form typically appears when
+the applicative precedes completive aspect suffix -ir. Applicative suffix -ĩr is isomorphic with
+processual marker -ĩr, which I discuss later in this chapter.

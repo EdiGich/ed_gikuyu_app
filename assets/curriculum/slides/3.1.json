@@ -1,0 +1,27 @@
+{
+ "lessonId": "3.1",
+ "title": "Introduction",
+ "slides": [
+  {
+   "id": "3.1_slide1",
+   "lessonId": "3.1",
+   "order": 0,
+   "type": "concept",
+   "title": "Introduction",
+   "contentMarkdown": "3.1 Introduction\n\nGĩkũyũ verbs are highly agglutinating, with many position classes for various\ngrammatical functions including tense, aspect, subject and object concord marking, and so on.\nThis chapter discusses each of the position classes in the order they appear in the verb.\n       The central unit of meaning in a given verb is its stem. The stem cannot stand on its\nown, however; it must take at least one suffix: the ‘final vowel’ described in many grammars of\nBantu languages (see Morrison, 2011; Mugane, 1997; and others). The verb stem and final vowel\ntogether comprise the Gĩkũyũ imperative, which is the most basic verb form in the language.\nThis form is the verbal root. An example of a Gĩkũyũ imperative (the verb root) can be seen in\n(146):\n\n(146) ina\n    in -a\n      sing -FV\n      ‘Sing!’\n\nHere, verb stem in takes final vowel (FV) -a to form the verbal root, which functions as an\nimperative. Several affixes can also appear before and after the stem. See example (147), which\nis followed by a template for the position classes:",
+   "grammarRef": "3.1",
+   "xpReward": 5
+  },
+  {
+   "id": "3.1_slide2",
+   "lessonId": "3.1",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(147) nĩmaragonyagonyanithirie\n    nĩ- ma- ra-  gonya- gony -an                    -ith -ĩ      -ir   -i       -e\n      FOC- SC2- NR.PST- REDUP- bend -RECIP -CAUS -APP -COMPL -TRNS -FV\n      ‘They made each other zigzag (yesterday).’\n\nTable 18: Position classes in Gĩkũyũ verbs\n\nFOC     SP      NEG   T   OP/     REDUP      stem   RECIP     INTENS   MID/          CAUS   APP   ASP   TRNS   PV/\n                          REFL                                         REVERS                                  FV\n\nNot all position classes can appear in the same verb. Furthermore, although some position\nclasses are in fixed position relative to others (i.e., certain suffixes must appear before, and not\nafter, other suffixes), some others are flexible in terms of relative location in the verb. The\npresent chapter summarizes position classes and morphology, and describes the grammatical\n\nVerbs 53\n\nsuffixes, which include voice and valence operators. Unless otherwise noted, all data were\nelicited from our consultant; Mugane (1997) and Clements (1984) helped shape my analyses.",
+   "grammarRef": "3.1",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 2
+}

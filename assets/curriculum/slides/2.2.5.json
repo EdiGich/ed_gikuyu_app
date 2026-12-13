@@ -1,0 +1,17 @@
+{
+ "lessonId": "2.2.5",
+ "title": "Quantifiers",
+ "slides": [
+  {
+   "id": "2.2.5_slide1",
+   "lessonId": "2.2.5",
+   "order": 0,
+   "type": "concept",
+   "title": "Quantifiers",
+   "contentMarkdown": "2.2.5 Quantifiers\n\n         Some quantifiers take the agreement class prefix of the appropriate noun, while some\ntake the adjective class prefix. The quantifiers that take the agreement class prefix are: othe\n‘all’, ngĩ ‘other’, and mwe ‘some’. When ngĩ ‘other’ is used with a singular noun class, it means\n‘another’. Another more complex quantifier that takes the agreement class prefix is: mwe na\nmwe ‘a few’. The quantifiers that take the adjective class prefix—and thus may function more\nas adjectives—are nini ‘few’ and ingĩ ‘many’.\n         Following are examples of each of these:\n\n(131) mĩaki yothe\n    mĩ- aki ĩ- othe\n    NC4- fire AC4- all\n    ‘all fires’\n\n\n\n\n\n                                                                    Nouns and Noun Phrases 49\n\n\n\n(132) mwana ũngĩ\n    mũ- ana ũ- ngĩ\n   NC1- child AC1- other\n   ‘another child’\n\n(133) irĩma imwe\n    i- rĩma   i- mwe\n   NC8- mountain AC8- some\n   ‘some mountains’\n\n(134) handũ hamwe na hamwe\n    ha- ndũ ha- mwe na ha- mwe\n   NC16- thing AC16- one   and AC16- one\n   ‘a few places (definite)’\n\n(135) mĩaki mĩnini\n    mĩ- aki mĩ- nini\n   NC4- fire JC4- few\n   ‘a few fires’\n\n(136) mahũa maingĩ\n    ma- hũa ma- ingĩ\n   NC6- flower JC6- many\n   ‘many flowers’",
+   "grammarRef": "2.2.5",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

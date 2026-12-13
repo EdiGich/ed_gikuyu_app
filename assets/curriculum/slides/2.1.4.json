@@ -1,0 +1,17 @@
+{
+ "lessonId": "2.1.4",
+ "title": "Noun-Noun Derivation",
+ "slides": [
+  {
+   "id": "2.1.4_slide1",
+   "lessonId": "2.1.4",
+   "order": 0,
+   "type": "concept",
+   "title": "Noun-Noun Derivation",
+   "contentMarkdown": "2.1.4 Noun-Noun Derivation",
+   "grammarRef": "2.1.4",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

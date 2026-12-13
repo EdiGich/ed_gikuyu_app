@@ -1,0 +1,17 @@
+{
+ "lessonId": "3.3",
+ "title": "Stem",
+ "slides": [
+  {
+   "id": "3.3_slide1",
+   "lessonId": "3.3",
+   "order": 0,
+   "type": "concept",
+   "title": "Stem",
+   "contentMarkdown": "3.3 Stem\n\n       As discussed in the introduction to this chapter, the verb stem is one of two obligatory\nmembers of the Gĩkũyũ verb schema, the other being the final vowel. Section 1.5 discusses\nmorphophonemic processes, many of which apply to the verb stem. (183) shows one example,\nin which the initial c of the verb becomes j:\n\n\n\n\n\n                                                                                      Verbs 65\n\n\n\n(183) nĩnjoraga\n    nĩ- N-      cor -ag -a\n   FOC- 1SG.SUBJ- draw -HAB -FV\n   ‘I draw (habitually).’\n\nReduplication is another common morphological process. The following subsection provides\nexamples of reduplication and discusses how these reduplicated forms affect meaning.",
+   "grammarRef": "3.3",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

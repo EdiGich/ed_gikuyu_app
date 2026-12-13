@@ -1,0 +1,33 @@
+2.1.1.8 Class 14
+
+       Class 14 contains nouns for abstract concepts. However, other than abstract concepts,
+Noun Class 14 also contains many other nouns, so this, like most other noun classes, is only
+somewhat semantically motivated. Class 14 generally pairs up with Class 6 for the plural form
+of nouns.
+       Class 14 is formed as follows:
+
+        Class 14: Ø- + stem
+
+Abstract ideas fall into this noun class. Abstract ideas tend to begin with the letter ũ, as will be
+seen in the following examples. Thiriti ‘friendship’ is a special case, as according to our
+consultant it used to be spelled and pronounced ũthiriti in the singular, but over time the ũ was
+dropped. However, its remnants can still be seen in the plural, which is mothiriti (ma- + ũthiriti)
+as opposed to mathiriti, which would be expected if thiriti were the stem instead of ũthiriti.
+       Some examples of nouns in this class are as follows:
+
+(76) thiriti, mothiriti
+    Ø- thiriti                        ma- ũthiriti
+    NC14- friendship                  NC6- friendship
+    ‘friendship, friendships’
+
+                                                                 Nouns and Noun Phrases 27
+
+(77) wendi, mawendi
+    Ø- wendi                      ma- wendi
+   NC14- wish                     NC6- wish
+   ‘wish, wishes’
+
+(78) cukari, macukari
+    Ø- cukari                     ma- cukari
+   NC14- sugar                    NC6- sugar
+   ‘sugar, sugars’

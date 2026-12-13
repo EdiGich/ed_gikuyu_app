@@ -1,0 +1,17 @@
+{
+ "lessonId": "1.5.5.4",
+ "title": "N + Nasals",
+ "slides": [
+  {
+   "id": "1.5.5.4_slide1",
+   "lessonId": "1.5.5.4",
+   "order": 0,
+   "type": "concept",
+   "title": "N + Nasals",
+   "contentMarkdown": "1.5.5.4 N + Nasals\n\nWhen N- attaches to a nasal, the two segments coalesce into the specified nasal.\n\n(48)   N+n=n            ka-nũgũ (n.)      N-nũgũ = nũgũ                  ‘monkey’\n                        ka-nini (adj.)    N-nini = nini                  ‘small’\n\n       N + ny = ny      ka-nyamũ (n.)     N-nyamũ = nyamũ                ‘animal’\n                        nyua (v.)         N-nyu-ire = nyuire             ‘I have already drunk\n                                                                         (today)’\n       N+m=m            ma-ma:bu (n.)     N-ma:bu = ma:bu                ‘map’\n\n\n\n\n\n                                                                                 Phonology 17",
+   "grammarRef": "1.5.5.4",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

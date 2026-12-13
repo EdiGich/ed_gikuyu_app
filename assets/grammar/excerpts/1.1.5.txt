@@ -1,0 +1,11 @@
+1.1.5 Approximants
+
+       Gĩkũyũ has two approximants: (w) and (y).
+
+(14)   wa       ‘of’ (NC3)                     ya         ‘of’ (NC9)
+       ndawa    ‘medicine’                     ruoya      ‘feather’
+       nĩwomĩte ‘it had dried’                 thayũ      ‘peace’
+
+Both can be optionally inserted between some heterosyllabic vowels. w can insert when the
+first of the two vowels is u or ũ, and y can insert when the first vowel is i. The acoustic
+difference is minimal.

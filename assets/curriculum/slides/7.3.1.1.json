@@ -1,0 +1,27 @@
+{
+ "lessonId": "7.3.1.1",
+ "title": "‘Before’",
+ "slides": [
+  {
+   "id": "7.3.1.1_slide1",
+   "lessonId": "7.3.1.1",
+   "order": 0,
+   "type": "concept",
+   "title": "‘Before’",
+   "contentMarkdown": "7.3.1.1 ‘Before’\n\nTime adverbials modify the main clause by temporally situating it. In Gĩkũyũ, events\nthat post-date the main clause event (i.e. events that the main clause event comes ‘before’,\ntemporally) are expressed with the posterior-clause morpheme ta- or tana-. Further research\nneeds to be conducted on the distribution of these allomorphs. Verbs in these constructions\nare subordinate, as they cannot stand alone.\n\n(513) atanona ngũkũ ĩyo nĩtũrarĩrire\n   a- tana- on -a N- gũkũ ĩyo                      nĩ- tũ-         ra       rĩr -ir      -e\n    SC1- POST- find -FV NC9- chicken ANA.DEM9 FOC- 1PL.SUBJ- NR.PST- cry -COMPL -FV\n               3\n\n‘Before he found the chicken, we cried (yesterday).’\n\nExample (514) below simply shows that the order of the clauses can vary.\n\n(514) nĩtũrarĩrire atanona ngũkũ\n    nĩ- tũ-     ra     rĩr -ir   -e a- tana- on -a N- gũkũ\n    FOC- 1PL.SUBJ- NR.PST- cry -COMPL -FV SC1- POST- find -FV NC9- chicken\n    ‘We cried (yesterday) before he found the chicken.’\n\nBelow is a more complex example of this construction. Note that the ta- allomorph is being\nused.",
+   "grammarRef": "7.3.1.1",
+   "xpReward": 5
+  },
+  {
+   "id": "7.3.1.1_slide2",
+   "lessonId": "7.3.1.1",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "3\n This is not the negative morpheme ta-. If it were, the verb form here would be ndanona 'he did not see', since the\nsubject prefix is a- and would therefore take the nd- negative allomorph as the negative prefix. This is strong\nevidence that the negative prefix ti-/ta- and the posterior-clause prefix tana-/ta- are in fact distinct morphemes in\nboth form and meaning.\n\n160 Samantha Mauney\n\n(515) akona maũndũ ma mbere matekĩkĩte\n    a- ka- on -a ma- ũndũ ma- a  mbere ma- ta-                ĩk -ĩk -ĩt        -e\n   SC1- SEQ- see -FV NC6- thing AC6- ASSOC ahead SC6- POST- do -MID -PERF -FV\n   ‘So he sees events of the future before they have happened.’",
+   "grammarRef": "7.3.1.1",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 2
+}

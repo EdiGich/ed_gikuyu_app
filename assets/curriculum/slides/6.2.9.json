@@ -1,0 +1,17 @@
+{
+ "lessonId": "6.2.9",
+ "title": "‘Whose’",
+ "slides": [
+  {
+   "id": "6.2.9_slide1",
+   "lessonId": "6.2.9",
+   "order": 0,
+   "type": "concept",
+   "title": "‘Whose’",
+   "contentMarkdown": "6.2.9 ‘Whose’\n\n       The question word for ‘whose’—ũ—is a bound stem that occurs post-nominally where\npossessive pronouns occur. It is formed from a construction of the associative marker agreeing\nwith the noun class, plus the who question word, ũ, as shown in Table 30:\n\n\nTable 30: Possessive interrogatives for all noun classes\n\n                     POSSESSIVE\n  CLASS\n                   INTERROGATIVE\n   NC1                    waũ\n   NC2                      aũ\n   NC3                    waũ\n   NC4                     yaũ\n   NC5                    rĩaũ\n   NC6                    maũ\n   NC7                    kĩaũ\n   NC8                    ciaũ\n   NC9                     yaũ\n  NC10                    ciaũ\n  NC11                    rũaũ\n  NC12                     kaũ\n  NC13                    tũaũ\n  NC14                    waũ\n  NC15                    kũaũ\n  NC16                     haũ\n  NC17                    kũaũ\n\n\n(425) Nĩ mũbira waũ ũyũ?\n    nĩ mũ- bira ũ- a-    ũ                 ũyũ\n     FOC NC3- ball AC3- ASSOC- who PROX.DEM3\n     ‘Whose ball is this?’",
+   "grammarRef": "6.2.9",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

@@ -1,0 +1,27 @@
+{
+ "lessonId": "7.1.6",
+ "title": "‘Headless’ Relative Clauses",
+ "slides": [
+  {
+   "id": "7.1.6_slide1",
+   "lessonId": "7.1.6",
+   "order": 0,
+   "type": "concept",
+   "title": "‘Headless’ Relative Clauses",
+   "contentMarkdown": "7.1.6 ‘Headless’ Relative Clauses\n\nThe following example appears to consist of a relative clause with no head:\n\n(486) A relative clause with no overt head noun\n    [arĩa mataikaraga London] nĩ athomi ega\n    [a- rĩa ma- ta- ikar -ag -a London] nĩ a- thomi a- ega\n   AC2- REL SC2- NEG- stay -HAB -FV London    FOC NC2- student AC2- good\n   ‘They who do not live in London are good students.’\n\nThe lack of an overt head noun here, however, does not mean this construction is truly\nheadless. First, the fact that there still is concord marking on both the relativizer and the RC\nverb suggests that the speaker does have a head in mind—and the noun-class of that concord\nmarking gives the hearer a fairly good general idea of what its likely referent is. Furthermore,\nour consultant is easily able to fill in a head for these types of RCs when asked—in this case the\nclass 2 noun andũ ‘people’. Following is another similar example:\n\nRelative Clauses 147\n\n(487) Another ‘headless’ relative clause\n    [marĩa ndĩrenda kũrĩa] nĩ marigũ\n    [ma- rĩa N- ra-      end -a kũ- rĩ -a] nĩ ma- rigũ\n   AC6- REL 1SG- CR.PRES- like -FV NC15- eat -FV FOC NC6- banana\n   ‘What I want to eat are bananas.’",
+   "grammarRef": "7.1.6",
+   "xpReward": 5
+  },
+  {
+   "id": "7.1.6_slide2",
+   "lessonId": "7.1.6",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "As with the previous example, although there is no overt head, the concord prefix on the\nrelative pronoun and the RC verb give a clear indication of a general referent. Our consultant\nreadily stated that if there had been a word before marĩa (i.e. if the RC had a head), it would be\nmatunda ‘fruit (PL)’, a class 6 noun.\n        In sum, this subsection suggests that, although there are relative clauses in Gĩkũyũ with\nno overt heads, there are good reasons to not consider them ‘headless’. Namely, a head noun is\noptionally admissible and readily identifiable, and, there is always a concord marker on the\nrelative pronoun and RC verb that gives the hearer a general idea of what the head is, based on\nits noun class.",
+   "grammarRef": "7.1.6",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 2
+}

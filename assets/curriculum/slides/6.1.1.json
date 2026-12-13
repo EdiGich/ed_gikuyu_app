@@ -1,0 +1,17 @@
+{
+ "lessonId": "6.1.1",
+ "title": "Asking Yes/No Questions",
+ "slides": [
+  {
+   "id": "6.1.1_slide1",
+   "lessonId": "6.1.1",
+   "order": 0,
+   "type": "concept",
+   "title": "Asking Yes/No Questions",
+   "contentMarkdown": "6.1.1 Asking Yes/No Questions\n\n        Yes/no questions differ from declarative statements only in intonation. Yes/no\nquestions have clause-final falling intonation but are otherwise the same as their statement\nequivalents since word order does not change and there is no question particle. This is shown\nin the contrast between sentences (365) (a declarative) and (366) (an interrogative).\n\n(365) Wanjirũ nĩ mwarimũ.\n    Wanjirũ nĩ mũ- arimũ\n    PROP        FOC NC1- teacher\n    ‘Wanjirũ is a teacher.’\n\n\n\n\nFigure 6: Sample declarative intonation\n\n\n(366) Wanjirũ nĩ mwarimũ?\n    Wanjirũ nĩ mũ- arimũ\n    PROP        FOC NC1- teacher\n    ‘Is Wanjirũ a teacher?’\n\n\n\n\nFigure 7: Sample yes/ no question intonation\n\n\n\n\n\n114 Anaí Navarro\n\n\n\n        In Figure 6, which displays prototypical declarative intonation, the pitch stays\nrelatively constant throughout the end of the clause, while Figure 7 shows the pitch rising\nslightly before it falls at the end of the sentence.\n        If a negative response is expected, ti (NEG) can be used as the copula instead of the\naffirmative focus particle nĩ. (See section 4.2 on the use of focus particles as the copula in\npresent-tense predicate nominals for all noun classes.)\n\n(367) Wanjirũ ti mwarimũ?\n    Wanjirũ ti mũ- arimũ\n   PROP      NEG NC1- teacher\n   ‘Wanjirũ is not a teacher?’",
+   "grammarRef": "6.1.1",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

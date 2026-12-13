@@ -1,0 +1,37 @@
+{
+ "lessonId": "7.2.2",
+ "title": "Less Finite Subjunctive Complements",
+ "slides": [
+  {
+   "id": "7.2.2_slide1",
+   "lessonId": "7.2.2",
+   "order": 0,
+   "type": "concept",
+   "title": "Less Finite Subjunctive Complements",
+   "contentMarkdown": "7.2.2 Less Finite Subjunctive Complements\n\nThe second type of complement clause is the subjunctive. Similar to finite indicative\ncomplements, subjunctive complement clauses may contain finite verbs and have a subject,\ntense, and aspect different from that of the matrix verb. However, subjunctive complement\nclauses are considered less finite because they contain verbs that are marked with the\nsubjunctive suffix -e, they cannot stand on their own as independent clauses, and they may\nalso be dependent on the CTP in the matrix clause in terms of time reference. The types of\nverbs that can serve as CTPs for subjunctive complement clauses primarily include verbs of\ndesire, manipulation, and modality. This is demonstrated in (503)-(506), where examples (504)\nand (506) show that subjunctive complement clauses cannot be fully-fledged independent\nclauses on their own.\n\n(503) nĩngwendete [Wangware athambĩre].\n    nĩ- N-    kũ-   end -et -e Wangware a- Ø-                     thambĩr -e\n   FOC- 1SG.SUBJ- CR.PST- want -PERF -FV PROP       SC1- CR.PST- swim     -SJV\n   ‘I had wanted Wangware to swim (today).’",
+   "grammarRef": "7.2.2",
+   "xpReward": 5
+  },
+  {
+   "id": "7.2.2_slide2",
+   "lessonId": "7.2.2",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(504) *Wangware athambĩre.\n   * Wangware a- Ø-  thambĩr -e\n    PROP        SC1- CR.PST- swim      -SJV\n\n(505) mũthuri nĩararingĩrĩirie [Mũturi ahinge mũrango].\n    mũ- thuri nĩ- a- ra-     ringĩr -ĩ -ir     -i   -e\n   NC1- man FOC- SC1- NR.PST- persuade -APP -COMPL -TRNS -FV\n   Mũturi a- Ø-         hing -e mũ- rango\n   PROP     SC1- CR.PST- close -SJV NC3- door\n   ‘The man persuaded Mũturi to close the door.’\n\n154 Lisa Jeon\n\n(506) *Mũturi ahinge mũrango.\n   * Mũturi a- Ø-   hing -e mũ- rango.\n    PROP    SC1- CR.PST- close -SJV NC3- door",
+   "grammarRef": "7.2.2",
+   "xpReward": 5
+  },
+  {
+   "id": "7.2.2_slide3",
+   "lessonId": "7.2.2",
+   "order": 2,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "In (503), the matrix verb enda ‘want’ is marked for the perfect aspect with the suffix -et. This\ncontrasts with the TAM marking of the complement verb, thambĩra ‘swim’, which has no aspect\nmarking, and is inflected for the subjunctive mood with the suffix -e. The subject indexed on\nthe matrix verb ‘I’ with the first person singular subject prefix N- also differs from the subject\nof the complement verb Wangware. (503) also shows that the matrix verb ringĩra ‘persuade’ is\nmarked for the near past tense with the prefix ra- and for the completive aspect with the suffix\n-ir. The complement verb, by contrast, is unmarked for tense and thus is in the current past,\nhas no aspect marking, and is inflected for the subjunctive mood with suffix -e. The subject of\nthe matrix verb (mũthuri ‘man’) also differs from the subject of the complement verb (Mũturi).",
+   "grammarRef": "7.2.2",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 3
+}

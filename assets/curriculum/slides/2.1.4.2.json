@@ -1,0 +1,17 @@
+{
+ "lessonId": "2.1.4.2",
+ "title": "Augmentation",
+ "slides": [
+  {
+   "id": "2.1.4.2_slide1",
+   "lessonId": "2.1.4.2",
+   "order": 0,
+   "type": "concept",
+   "title": "Augmentation",
+   "contentMarkdown": "2.1.4.2 Augmentation\n\n        To form augmented forms of nouns—nouns that are seen as a larger type of the non-\nmodified noun—from nouns not already in Noun Classes 7/8, the prefixes for Noun Classes 7/8\nare used. In some cases, the prefixes for Noun Class 6 can be used for the plural as well. The\nvariation between these two forms is not clear from our data. The augmented form is formed\nas follows:\n\n        Singular: kĩ-/gĩ- + stem\n        Plural: ci-/i- + stem\n        Plural: ma- + stem\n\nFollowing is an example:\n\n(91) mbakũri, mabakũri, kĩbakũri, ibakũri\n    N- bakũri              ma- bakũri                          kĩ- bakũri          i-   bakũri\n    NC9- bowl                      NC6- bowl                   NC7- bowl           NC8- bowl\n    ‘bowl, bowls, big bowl, big bowls’",
+   "grammarRef": "2.1.4.2",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

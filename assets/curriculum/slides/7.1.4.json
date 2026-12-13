@@ -1,0 +1,27 @@
+{
+ "lessonId": "7.1.4",
+ "title": "Negation of the Relative Clause Predicate",
+ "slides": [
+  {
+   "id": "7.1.4_slide1",
+   "lessonId": "7.1.4",
+   "order": 0,
+   "type": "concept",
+   "title": "Negation of the Relative Clause Predicate",
+   "contentMarkdown": "7.1.4 Negation of the Relative Clause Predicate\n\nThe general strategies for predicate negation have already been discussed in 3.2.3 and\n6.3. When the subject concord morpheme consists of only a single vowel, the prefix nd-\nprecedes it; this is true of predicate negation in both main and relative clauses. However, what\nis notable about negation in relative clauses is that while main clause verbs generally take the\nnegative prefix ti- (when the subject concord prefix consists of anything other than a single\nvowel), in all of the negated relative clauses in our data, the negative prefix is always ta- and\nnever ti-. This observation is in line with Mugane’s claim that “Negative voice constructions in\nGĩkũyũ are formed by -ti in the main clauses and -ta in subordinate clauses” (Mugane 1997:\n148). The following pair of examples is illustrative.\n\nRelative Clauses 143\n\n(476) Main clause predicate negated by ti-\n    atimia matiratinirie nyama na kahiũ\n    a- timia ma- ti- ra-       tin -ir  -i        -e n- yama na ka- hiũ\n   NC2- woman SC2- NEG- NR.PST- cut -COMPL -TRNS -FV NC9- meat with NC12- knife\n   ‘The women did not cut meat with the knife (yesterday).’",
+   "grammarRef": "7.1.4",
+   "xpReward": 5
+  },
+  {
+   "id": "7.1.4_slide2",
+   "lessonId": "7.1.4",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(477) Relative clause predicate negated by ta-\n    atimia [(arĩa) mataratinirie nyama na kahiũ …\n    a- timia [(a- rĩa) ma- ta- ra-      tin -ir   -i      -e n- yama na ka- hiũ]\n   NC2- woman AC2- REL SC2- NEG- NR.PST- cut -COMPL -TRNS -FV NC9- meat with NC12- knife\n   ‘the women who did not cut meat with the knife (yesterday)…’\n\nNotice the negative prefix is ti- in the main clause (476), while in the relative clause (477) it is\nta-, an observation that holds true for relative clause negation throughout our data.",
+   "grammarRef": "7.1.4",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 2
+}

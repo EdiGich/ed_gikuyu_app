@@ -1,0 +1,17 @@
+{
+ "lessonId": "1.2.3",
+ "title": "Low Central Vowel",
+ "slides": [
+  {
+   "id": "1.2.3_slide1",
+   "lessonId": "1.2.3",
+   "order": 0,
+   "type": "concept",
+   "title": "Low Central Vowel",
+   "contentMarkdown": "1.2.3 Low Central Vowel\n\n         Besides the three front vowels and the three back vowels, there is the low central vowel\n(a). It contrasts with all six other vowels:\n\n(18)   ina       ‘sing!’              ina       ‘sing!’               mbata    ‘duck’\n       ini       ‘liver’              -inĩ      ‘in, at, by’          mbete    ‘ring’\n\n       kara      ‘scratch!’           mboga ‘vegetable’               ira      ‘yesterday’\n       kũra      ‘get old!’           mbogo ‘buffalo’                 iru      ‘knee’",
+   "grammarRef": "1.2.3",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

@@ -1,0 +1,18 @@
+1.1.4 Fricatives
+
+        Gĩkũyũ has fricatives in five places of articulation: labial (b), dental (th), postalveolar
+(c), velar (g), and glottal (h). As seen in the examples in (6) above, each fricative contrasts
+phonemically with its corresponding prenasalized stop. There is also evidence that the velar
+and alveolar fricatives contrast with their voiceless stop counterparts:
+
+(12)   mbogo      ‘buffalo’           maitho     ‘eyes’
+       mboko      ‘whips’             maitũ      ‘mother’
+
+The bilabial fricative, (b), can be pronounced in four ways: [ɸ], [β], [f], or [v] (voiced or
+voiceless, labiodental or bilabial). Variation can occur within a word, so that any of the
+following pronunciations of baba ‘father’ is acceptable:
+
+(13)   fafa      fava         faɸa    faβa
+       vafa      vava         vaɸa    vaβa
+       ɸafa      ɸava         ɸaɸa    ɸaβa
+       βafa      βava         βaɸa    βaβa

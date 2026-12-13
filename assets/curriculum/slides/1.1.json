@@ -1,0 +1,17 @@
+{
+ "lessonId": "1.1",
+ "title": "Consonants",
+ "slides": [
+  {
+   "id": "1.1_slide1",
+   "lessonId": "1.1",
+   "order": 0,
+   "type": "concept",
+   "title": "Consonants",
+   "contentMarkdown": "1.1 Consonants",
+   "grammarRef": "1.1",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

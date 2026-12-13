@@ -1,0 +1,51 @@
+6.4 Imperatives                                                            Samantha Mauney
+
+        The imperative is formed in Gĩkũyũ by taking the verb stem and the final vowel suffix.
+The plural imperative is formed by adding -i or -ni. According to our consultant, the
+distribution of these morphemes is in free variation. Because our data comes from one
+speaker, confirming this is difficult. However, the fact that -ni is rarely used within our data
+suggests that our consultant has a clear preference for -i. Negative imperatives are discussed
+later in this section.
+        In most cases, the final vowel suffix used to form the imperative is -a. This can be seen
+in the following two examples.
+
+                                                                            Imperatives 131
+
+(443) ina!
+   in -a
+   sing -FV
+   ‘Sing!’
+
+(444) ũka!
+    ũk -a
+   come -FV
+   ‘Come!’
+
+However, there are words for which the final vowel differs, such as the word for ‘go!’: thiĩ.
+Example (445) shows this:
+
+(445) thiĩ!
+   thi -ĩ
+   go -FV
+   ‘Go!’
+
+The following examples illustrate the formation of the plural imperative. Examples (447) and
+(448) are completely identical in meaning.
+
+(446) hũũra rwimbo rũrũ!
+   hũũr -a rũ- imbo rũrũ
+   hit     -FV NC11- song PROX.DEM11
+   ‘Play this song!’
+
+(447) hũũrai rwimbo rũrũ!
+   hũũr -a -i rũ- imbo rũrũ
+   hit     -FV -PL NC11- song PROX.DEM11
+   ‘(You all) play this song!’
+
+(448) hũũrani rwimbo rũrũ!
+   hũũr -a -ni rũ- imbo rũrũ
+   hit     -FV -PL NC11- song PROX.DEM11
+   ‘(You all) play this song!’
+
+Despite the fact that -i and -ni can both be used to convey the exact same message, our
+consultant has a clear preference for -i in all circumstances.

@@ -1,0 +1,68 @@
+7.3 Adverbial Clauses and Converbs                                        Samantha Mauney
+
+        In the broadest sense, an adverbial clause is one that modifies another clause or verb
+phrase, functioning adverbially (Longacre and Thompson 1985, as referenced in Payne 1997).
+An adverbial clause is a dependent clause that is often, but not always, formed with a
+subordinating morpheme or conjunction. Adverbial clauses are not arguments of the main
+verb and are therefore not complement clauses (Payne 1997). Unfortunately, determining
+whether or not a clause is subordinate can be difficult because the difference between
+subordinate clauses and main clauses is best described as a continuum, instead of in terms of
+clear-cut boundaries between discrete categories (Thompson et al., 2007). In Gĩkũyũ, verbs are
+subordinate if they are not marked for tense. A clause can be called dependent if it depends on
+another clause for at least some of its grammatical information (Payne, 2007). Despite the fact
+that subordinate verbs may carry some other grammatical information (such as noun class
+concord, person agreement, or even aspect), the lack of a tense morpheme is a sign that a
+particular verb cannot stand alone as its own sentence. In the case of null-marked tenses, the
+temporal meaning of the verb is gathered from the final vowel of the verb as well as other
+elements within the clause (ex. Is the verb the nucleus of a main clause? Can it stand alone?).
+Thus, the verbs ona ‘she/he sees’ and the ona of the time constructions found in the next
+section are not the same. The latter cannot stand on its own and bear the same meaning, and
+thus must rely on the accompanying clause to help impart that meaning.
+        Converbs are essentially “non-finite verb forms whose main function is to mark
+adverbial subordination.” Converbs are not necessarily subordinate, and can also be used to
+mark coordination (Haspelmath & König 1995, as cited in Ramat 1996). Many of the adverbial
+phrases in this section are subordinate, meaning that they derive some of their grammatical
+information from other elements in the sentence, and therefore cannot be complete sentences
+in their own right. However, some of the adverbial examples listed here contain finite verbs
+
+                                                                        Adverbial Clauses and Converbs 159
+
+that can, alone, form simple sentences. Thus the term converb is a better term for the
+conjunctions and verbs that introduce these phrases, as it would not be appropriate to call
+these adverbial clauses.
+       The semantic categories of adverbial constructions discussed in this section are time,
+manner, location, conditional, substitutive, additive, and concessive. All are adapted from
+Thompson et al., 2007.
+
+7.3.1 Time
+
+7.3.1.1 ‘Before’
+
+       Time adverbials modify the main clause by temporally situating it. In Gĩkũyũ, events
+that post-date the main clause event (i.e. events that the main clause event comes ‘before’,
+temporally) are expressed with the posterior-clause morpheme ta- or tana-. Further research
+needs to be conducted on the distribution of these allomorphs. Verbs in these constructions
+are subordinate, as they cannot stand alone.
+
+(513) atanona ngũkũ ĩyo nĩtũrarĩrire
+   a- tana- on -a N- gũkũ ĩyo                      nĩ- tũ-         ra       rĩr -ir      -e
+    SC1- POST- find -FV NC9- chicken ANA.DEM9 FOC- 1PL.SUBJ- NR.PST- cry -COMPL -FV
+               3
+
+    ‘Before he found the chicken, we cried (yesterday).’
+
+Example (514) below simply shows that the order of the clauses can vary.
+
+(514) nĩtũrarĩrire atanona ngũkũ
+    nĩ- tũ-     ra     rĩr -ir   -e a- tana- on -a N- gũkũ
+    FOC- 1PL.SUBJ- NR.PST- cry -COMPL -FV SC1- POST- find -FV NC9- chicken
+    ‘We cried (yesterday) before he found the chicken.’
+
+Below is a more complex example of this construction. Note that the ta- allomorph is being
+used.
+
+3
+ This is not the negative morpheme ta-. If it were, the verb form here would be ndanona 'he did not see', since the
+subject prefix is a- and would therefore take the nd- negative allomorph as the negative prefix. This is strong
+evidence that the negative prefix ti-/ta- and the posterior-clause prefix tana-/ta- are in fact distinct morphemes in
+both form and meaning.

@@ -1,0 +1,17 @@
+{
+ "lessonId": "2.2.1",
+ "title": "Pronouns",
+ "slides": [
+  {
+   "id": "2.2.1_slide1",
+   "lessonId": "2.2.1",
+   "order": 0,
+   "type": "concept",
+   "title": "Pronouns",
+   "contentMarkdown": "2.2.1 Pronouns",
+   "grammarRef": "2.2.1",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

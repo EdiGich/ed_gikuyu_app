@@ -1,0 +1,26 @@
+2.1.1.1 Classes 1/2
+
+       Classes 1 and 2 comprise mostly human, animate nouns. However, some non-human
+nouns (e.g. wakahare ‘squirrel’) belong to these classes.
+       Classes 1 and 2 seem to consist of two different types of mostly person nouns that
+pattern differently in terms of class prefixes, already exhibited in Table 1. Besides the split in
+prefix patterning, all members of the class pattern the same way in terms of concord.
+Collapsing these two types into two Classes 1 and 2, where 1 is singular and 2 is plural, seems
+beneficial as it highlights the semantic similarity among class members as well as the concord
+marking on verbs.
+       Classes 1 and 2 are formed as follows:
+
+       Class 1: mũ- + stem
+       Class 2: a- + stem
+
+Some examples are given below:
+
+(52) mwarĩ, arĩ
+    mũ- arĩ                     a- arĩ
+   NC1- daughter                NC2- daughter
+   ‘daughter, daughters’
+
+(53) mũndũ, andũ
+    mũ- ndũ                   a- ndũ
+   NC1- person                NC2- person
+   ‘person, people’

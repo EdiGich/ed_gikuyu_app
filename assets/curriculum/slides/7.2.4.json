@@ -1,0 +1,47 @@
+{
+ "lessonId": "7.2.4",
+ "title": "CTPs and Their Complements",
+ "slides": [
+  {
+   "id": "7.2.4_slide1",
+   "lessonId": "7.2.4",
+   "order": 0,
+   "type": "concept",
+   "title": "CTPs and Their Complements",
+   "contentMarkdown": "7.2.4 CTPs and Their Complements\n\nThis section briefly discusses different complement-taking predicates (CTPs) in Gĩkũyũ\nand their complements. A given CTP can only take certain types of complements, and this\ndepends to a large extent on the general semantic class of verbs the particular CTP is a\nmember of. Data were elicited for 31 CTPs to see which types of complements each predicate\n\n156 Lisa Jeon\n\ncould take. The results are listed in Table 31, which shows the semantic verb class of each CTP,\nand which of the three syntactic complement type(s) it can take (denoted by a check mark).\n\nTable 31: Gĩkũyũ CTPs and their complement types",
+   "grammarRef": "7.2.4",
+   "xpReward": 5
+  },
+  {
+   "id": "7.2.4_slide2",
+   "lessonId": "7.2.4",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "Complement Types\n   CTP Type                         CTP               Finite          Less finite     Non-finite\n                                                   (Indicative)     (Subjunctive)    (Infinitival)\n   utterance       uga ‘say’                           ✓\n                   ĩra ‘tell’                          ✓\n                   riboti ‘report’                     ✓\n                   anĩrĩra ‘announce’                  ✓\n  perception       igua ‘hear’                         ✓\n                   ona ‘see’                           ✓\n   cognition       gwĩtĩkia ‘believe’                  ✓\n                   ririkana ‘remember’                 ✓\n                   ĩcirie ‘think’                      ✓\n                   ĩtue ‘pretend’                      ✓\n                   rota ‘dream’                        ✓\n                   ĩrire ‘regret’                      ✓\n                   kena ‘be happy’                     ✓\n                   rakara ‘be angry’                   ✓\n desiderative      ĩhoke ‘hope’                        ✓                 ✓                ✓\n                   enda ‘want/wish/like’               ✓                 ✓                ✓\n   modality        no ‘can/must’                                         ✓\n                   hota ‘might’                                                           ✓\n manipulation      tũma ‘force’                                          ✓\n                   ringĩrĩria ‘persuade’                                 ✓\n                   ĩtĩkĩra ‘allow’                                                        ✓\n                   atha ‘order’                                                           ✓\n                   rega ‘refuse’                                                          ✓\n                   geria ‘try’                                                            ✓\n                   ĩrĩgĩrĩra ‘expect/intend’                                              ✓\n                   banga ‘plan’                                                           ✓\n   aspectual       amba ‘begin’                                                           ✓\n                   rĩka ‘finish’                                                          ✓",
+   "grammarRef": "7.2.4",
+   "xpReward": 5
+  },
+  {
+   "id": "7.2.4_slide3",
+   "lessonId": "7.2.4",
+   "order": 2,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "At the top of Table 31 are finite (indicative) complements, where the matrix clause and\ncomplement clause undergo no structural integration, and the verb in the complement clause\ncan have its own independent TAM marking. Unlike some of the complement types further\n\nObject Complements 157",
+   "grammarRef": "7.2.4",
+   "xpReward": 5
+  },
+  {
+   "id": "7.2.4_slide4",
+   "lessonId": "7.2.4",
+   "order": 3,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "down on the table, this complement type occurs with finite verb forms. As the table shows, the\ntypes of CTPs that finite complements can take include verbs of utterance, perception, and\ncognition.\n        The CTPs in the middle of Table 31 show more variation in the types of complements\nthey can take and include desiderative and modality verbs. Desiderative CTPs such as ĩhoka\n‘hope’ and enda ‘want/wish/like’ can take all three types of complements – finite, less finite,\nand non-finite. By contrast, modality verbs show a split in the types of complements they can\ntake; the CTP no ‘can/must’ may take only less finite (subjunctive) complements whereas the\nCTP hota ‘might’ may take only non-finite (infinitival) complements. The other CTPs in the\nmiddle of Table 31 are verbs of manipulation that Givón (1980) terms other manipulation\nsuccess (implicative) CTPs, e.g., tũma ‘force’ and rĩngĩra ‘persuade’. Different from other verbs\nof manipulation that occur at the bottom of the table, these CTPs take subjunctive\ncomplements, which undergo more structural integration and are marked as less finite with\nthe subjunctive suffix -e.\n        Lastly, we see that at the bottom of Table 31, non-finite (infinitival) complements\nprimarily occur with CTPs that include aspectual verbs and verbs of manipulation. Non-finite\ncomplements do not occur at all at the top of the chart, occur with hota ‘might’ in the middle of\nthe chart, and appear alone towards the bottom of the table. Thus, we see that different CTPs\npattern similarly in terms of the complement types they can take depending on their semantic\nverb class.\n        Table 31 also illustrates that Gĩkũyũ generally conforms to Givón‘s (1980) Binding\nHierarchy, a full discussion of which lies outside the scope of this sketch grammar (see Givón\n1980, Givón 2001).",
+   "grammarRef": "7.2.4",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 4
+}

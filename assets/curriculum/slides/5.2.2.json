@@ -1,0 +1,37 @@
+{
+ "lessonId": "5.2.2",
+ "title": "Verbs with Two Object Slots",
+ "slides": [
+  {
+   "id": "5.2.2_slide1",
+   "lessonId": "5.2.2",
+   "order": 0,
+   "type": "concept",
+   "title": "Verbs with Two Object Slots",
+   "contentMarkdown": "5.2.2 Verbs with Two Object Slots\n\nMost ditransitive verbs in Gĩkũyũ have only one object-marking slot in the verb\ntemplate. However, for a small subset of verbs, like ikia ‘throw!’ inyerera ‘look after carefully!’\nĩra ‘promise!’ and twara ‘take!’ the primary and secondary object can each be expressed on the\nverb using noun concord markers, thus giving evidence for the possibility of two object slots.\nIn such cases, the object concord for the primary object marker precedes the one for the\nsecondary object. In (353), for instance, the class 2 primary object ma- precedes the class 1\nsecondary object mũ-. Examples (354) and (355) illustrate the same principle.\n\n(353) nĩndĩramamũtwarĩire.\n    nĩ- N- ra-  ma- mũ- twar -ĩ                  -ir     -e\n   FOC- 1SG- NR.PST- OC2- OC1- take -APP -COMPL -FV\n   ‘I took them to him/her (yesterday).’\n\n(354) nĩaramũmamenyerera.\n    nĩ- a- ra- mũ- ma- menyerer -a\n   FOC- SC1- NR.PST- OC1- OC2- look.after        -FV\n   ‘She is looking after him/her carefully for them.’\n\n(355) nĩmaramũmũĩrĩire.\n    nĩ- ma- ra- mũ- mũ- ĩr                  -ĩ     -ir        -e\n   FOC- SC2- NR.PST- OC1- OC1- promise -APP -COMPL -FV\n   ‘They promised her to him (yesterday).’",
+   "grammarRef": "5.2.2",
+   "xpReward": 5
+  },
+  {
+   "id": "5.2.2_slide2",
+   "lessonId": "5.2.2",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "It is uncommon to our consultant, but not unattested, to mark a third person singular primary\nobject and third person plural secondary object on the verb. Example (356) below, for instance,\nis very common and acceptable to our consultant, whereas (357) is uncommon but acceptable\nto her, and (358) is ungrammatical to her.\n\n(356) nĩndĩramũmatwarĩire\n    nĩ- N- ra-  mũ- ma- twar -ĩ                  -ir     -e\n   FOC- 1SG- NR.PST- OC1- OC2- take -APP -COMPL -FV\n   ‘I took him/her to them.’\n\n110 Lisa Jeon & Samantha Mauney\n\n(357) nĩndĩramũmaikĩirie.\n    nĩ- N- ra-  mũ- ma- ik          -ĩ    -ir        -i   -e\n   FOC- 1SG- NR.PST- OC1- OC2- threw -APP -COMPL -TRNS -FV\n   ‘I threw him/her to them.’\n\n(358) * nĩndĩramũmerira.\n    * nĩ- N- ra-  mũ- ma- ĩr             -ir        -a\n     FOC- 1SG- NR.PST- OC1- OC2- promise -COMPL -FV\n\nAmbiguity can arise because ditransitive verbs allow both primary and secondary objects to be\nexpressed on the verb at the same time. In such cases, speakers must rely on context to\ndetermine the referent. This is illustrated in (359).",
+   "grammarRef": "5.2.2",
+   "xpReward": 5
+  },
+  {
+   "id": "5.2.2_slide3",
+   "lessonId": "5.2.2",
+   "order": 2,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(359) nĩmamũmũĩrĩire.\n    nĩ- ma- mũ- mũ- ĩr        -ĩ   -ir         -e\n   FOC- SC2- OC1- OC1- promise -APP -COMPL -FV\n   ‘They promised him/her to him/her (before yesterday).’\n\nIn (359), both the primary and secondary object ‘him/her’ are marked with the third person\nsingular object prefix mũ- in the two object slots on the verb ĩra ‘promise.’ Therefore, it is up to\nthe hearer to work out which referent is intended by the speaker as the primary or secondary\nobject. Typically this is either anaphoric in the discourse or determined by the physical\ncontext of the utterance.",
+   "grammarRef": "5.2.2",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 3
+}

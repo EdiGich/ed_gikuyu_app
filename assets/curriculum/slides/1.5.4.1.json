@@ -1,0 +1,17 @@
+{
+ "lessonId": "1.5.4.1",
+ "title": "Blocking Lengthening",
+ "slides": [
+  {
+   "id": "1.5.4.1_slide1",
+   "lessonId": "1.5.4.1",
+   "order": 0,
+   "type": "concept",
+   "title": "Blocking Lengthening",
+   "contentMarkdown": "1.5.4.1 Blocking Lengthening\n\n        The vowel lengthening processes described throughout sections 1.5.2 are blocked when\nthe otherwise long vowel becomes part of a syllable with another vowel. The vowels in the\nexamples in (38), for example, still coalesce but do not undergo the compensatory lengthening\nwe would expect. Rather than allow the vowels to lengthen and therefore form CVV: or CV:V\nsyllables in conjunction with another vowel, the lengthening is blocked and bimoraic syllables\nare maintained. Similarly, instances of identical consecutive vowels, as seen in the examples in\n(39), collapse into only one instance of the vowel due to the presence of a third vowel in the\nsame syllable.\n\n(38)   nĩ-a-ũk-aga = nĩo.kaga                 ‘he/she comes’\n       nĩ-a-ĩ-thamb-ire = nĩe.thambire        ‘he/she washed him/herself (today)’\n       nĩa-ega = nĩe.ga                       ‘they (NC2) are good’\n       kahĩ: nĩka-o-ũ = nĩkoũ                 ‘who is the boy?’\n\n(39)   ndi-ra-a-ina = ndirai.na               ‘I am not currently singing’",
+   "grammarRef": "1.5.4.1",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

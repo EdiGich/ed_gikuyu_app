@@ -1,0 +1,47 @@
+{
+ "lessonId": "1.5.2",
+ "title": "Combining Vowels Across Morpheme Boundaries",
+ "slides": [
+  {
+   "id": "1.5.2_slide1",
+   "lessonId": "1.5.2",
+   "order": 0,
+   "type": "concept",
+   "title": "Combining Vowels Across Morpheme Boundaries",
+   "contentMarkdown": "1.5.2 Combining Vowels Across Morpheme Boundaries\n\nWhen a morpheme ending in a vowel combines with a morpheme that begins with a\nvowel, this can lead to one of four possibilities: vowel lengthening, the creation of a diphthong,\nthe coalescence of the two vowels into one, or a change in the quality of the first vowel,\ndepending on which two vowels come into contact.\n       When the same vowel ends one morpheme and starts the next, a long vowel is\nproduced. This occurs both within words and across word boundaries.\n\n(29)   nĩ-i-in-ag-a = nĩ.i:.naga   ‘they (NC10) sing’\n\nmĩ-ĩrĩ = mĩ:.rĩ             ‘bodies’\n\na-arĩ = a:.rĩ               ‘daughters’\n\nkũ-ũra = kũ:.ra             ‘to run away’\n\nVowel combinations that are permissible diphthongs (see section 1.2.4) become tautosyllabic,\nresulting in a diphthong that crosses the morpheme boundary and a mismatch between\nsyllable structure and morpheme structure. Some examples are:\n\n(30)   ma-inabu = mai.nabu                         ‘pineapples’\n\nrĩ-ithori = rĩi.thori                       ‘tear’\n\nnĩ-a-mũ-end-ĩr-i-e = nĩa.mwe.ndei.rie       ‘he/she sold him/her something’",
+   "grammarRef": "1.5.2",
+   "xpReward": 5
+  },
+  {
+   "id": "1.5.2_slide2",
+   "lessonId": "1.5.2",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "Certain vowel combinations which are not allowable diphthongs undergo coalescence in all\ninstances. These are shown below in (31). Note that coalesced vowels undergo compensatory\nlengthening.\n\nPhonology 11\n\n(31)   a + ũ = o:     ka-ũra = ko:ra                             ‘small frog’\n                      nda-ũk-aga = ndo:kaga                      ‘s/he doesn’t usually come’\n\na + ĩ = e:     ma-ĩkũ = me:kũ                             ‘where are they (NC2)?’\n                      andũ a-ĩrĩ = andũ e:rĩ                     ‘two people’\n                      ma-ĩciria = me:ciria                       ‘thoughts’\n\na + e = e:     ũra-endia = ũre:ndia                       ‘you are selling’\n                      mbuku njega-ega = mbuku njege:ga           ‘better books’\n\na + o = o:     ma-oko = mo:ko                             ‘arms’\n                      nĩ-a-on-ag-a = nĩo:naga                    ‘he/she sees’\n\ne + ĩ = e:     thegere ĩmwe = thegere:mwe                 ‘one wildcat’\n\nThe combination ũ + u results in u: in most instances (32), but this does not occur in the\ndemonstrative determiners, as seen in (33).",
+   "grammarRef": "1.5.2",
+   "xpReward": 5
+  },
+  {
+   "id": "1.5.2_slide3",
+   "lessonId": "1.5.2",
+   "order": 2,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(32)   ũ + u = u:     kũ-ura = ku:ra                             ‘to rain’\n                      kũ-una = ku:na                             ‘to bend’\n                      tũ-uma a-arimũ = tu:ma a:rimũ              ‘we were teachers today’\n\n(33)   ũ + u = ũu     kũ-gũrũ kũ-u = kũgũrũ kũu                  ‘that leg’\n                      mũ-tĩ ũ-u = mũtĩ ũu                        ‘that tree’\n\nOther vowel combinations across morphemes result in a change in quality in the first vowel.\n\n(34)   ũ + o = uo     kũ-oha = kuo.ha                            ‘to tie’\n                      rũ-oya = ruo.ya                            ‘feather’\n\nĩ + u = iu     ga-kĩ-uma = gakiu.ma                       ‘and then it (NC9) came out\n                                                                 (before yesterday)’\n                      kĩ-umia = kiu.mia                          ‘week’\n                      ndĩ-um-aga = ndiu.maga                     ‘it (NC9) doesn’t get out\n                                                                 (habitually)’\n\n12 Anaí Navarro",
+   "grammarRef": "1.5.2",
+   "xpReward": 5
+  },
+  {
+   "id": "1.5.2_slide4",
+   "lessonId": "1.5.2",
+   "order": 3,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "Both of these changes have exceptions. (35) shows an example where both ũo and uo are\nacceptable pronunciations of a ũ+o sequence. (36) shows that the change in vowel quality from\nĩ+u to iu is blocked in the demonstrative determiners, like in the preceding examples in (32).\n\n(35)     kũona ~ kuona                                     ‘to see’\n\n(36)     rĩ-itho rĩ-u = rĩitho rĩu                         ‘that eye’\n         kĩ-ongo kĩ-u = kĩongo kĩu                         ‘that head’\n\nThat all of the vowel combinations in the examples in section 1.5.2 produce bimoraic syllables\nsuggests that vowel sequences have a tendency to combine into a single syllable nucleus and\nalso that syllable weight is important in Gĩkũyũ.",
+   "grammarRef": "1.5.2",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 4
+}

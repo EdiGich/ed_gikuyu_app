@@ -1,0 +1,17 @@
+{
+ "lessonId": "6.2.8",
+ "title": "‘Which’",
+ "slides": [
+  {
+   "id": "6.2.8_slide1",
+   "lessonId": "6.2.8",
+   "order": 0,
+   "type": "concept",
+   "title": "‘Which’",
+   "contentMarkdown": "6.2.8 ‘Which’\n\n        The question word determiner for ‘which’—kũ—is a bound stem that occurs post-\nnominally, where determiners occur. It is formed from a construction of the appropriate noun\nclass copula, plus the indefinite location question word kũ, as shown in Table 29:\n\n\nTable 29: Question-word determiners for all noun classes\n\n                 QUESTION WORD\n CLASS\n                  DETERMINER\n   NC1                  ũrĩkũ\n   NC2                  arĩkũ\n   NC3                  ũrĩkũ\n   NC4                  ĩrĩkũ\n   NC5                 rĩrĩkũ\n   NC6                 marĩkũ\n   NC7                 kĩrĩkũ\n   NC8                  irĩkũ\n   NC9                  ĩrĩkũ\n  NC10                  irĩkũ\n  NC11                 rũrĩkũ\n  NC12                 karĩkũ\n  NC13                 tũrĩkũ\n  NC14                  ũrĩkũ\n  NC15                 kũrĩkũ\n  NC16                 harĩkũ\n  NC17                 kũrĩkũ\n\n\n(423) Nĩ mbuku ĩrĩkũ ũrendia?\n    nĩ N- buku ĩ- rĩ- kũ                         ũ-        ra-   ĩnd -i   -a\n    FOC NC9- book AC9- COP- where.INDEF 2SG.SUBJ- CR.PRES- sell -TRNS -FV\n    ‘Which book are you selling?’\n\n(424) Mwarimũ waku nĩ ũrĩkũ?\n    mũ- arimũ ũ- aku   nĩ ũ- rĩ- kũ\n    NC1- teacher AC1- 2SG.POS FOC AC1- COP- where.indef\n    ‘Which is your teacher?’\n\n\n\n\n\n126 Jessica Li",
+   "grammarRef": "6.2.8",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

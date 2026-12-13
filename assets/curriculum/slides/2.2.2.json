@@ -1,0 +1,27 @@
+{
+ "lessonId": "2.2.2",
+ "title": "Adjectives",
+ "slides": [
+  {
+   "id": "2.2.2_slide1",
+   "lessonId": "2.2.2",
+   "order": 0,
+   "type": "concept",
+   "title": "Adjectives",
+   "contentMarkdown": "2.2.2 Adjectives\n\nAdjectives in Gĩkũyũ, much like in other Bantu languages, seem to be a smaller, closed\nclass. The adjectives gathered so far include attributes of size, age, value, color, and human\npropensity. Adjectives in Gĩkũyũ are bound stems that must be prefixed with the appropriate\nnoun class prefix.\n        Since adjectives are such a small class, Gĩkũyũ employs other methods of showing\nattribution. One method that serves the same purpose is predicate attributive clauses, which\nwill be described in further detail in section 4.3. Another method that serves the same purpose\nas adjectives used in noun phrases is the associative construction, which will be described in\nfurther detail in section 2.2.6.3.\n        Following is a table of the adjectives gathered thus far, grouped into their semantic\ncategories.\n\nNouns and Noun Phrases 41\n\nTable 11: Adjectives in Gĩkũyũ",
+   "grammarRef": "2.2.2",
+   "xpReward": 5
+  },
+  {
+   "id": "2.2.2_slide2",
+   "lessonId": "2.2.2",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "DIMENSION                AGE            VALUE               COLOR               HUMAN\n                                                                                   PROPENSITY\n   nene                     kũrũ           ega                 tune                rũaru\n   ‘big’                    ‘old’          ‘good’              ‘red’               ‘sick’\n   nini                     erũ            ũru                 erũ                 athĩki\n   ‘small/young’            ‘new’          ‘bad’               ‘white’             ‘obedient’\n   kuhĩ                     kenge          thaka               irũ\n   ‘short’                  ‘baby’         ‘beautiful’         ‘black’\n   raihu\n   ‘tall’\n\nFollowing are some examples of adjectival noun phrases, which show noun class concord:\n\n(109) gĩtĩ kĩũru\n    gĩ- tĩ kĩ- ũru\n    NC7- chair JC7- bad\n    ‘a bad chair’\n\n(110) mũtimia mũkuhĩ\n    mũ- timia mũ- kuhĩ\n    NC1- woman JC1- short\n    ‘a short woman’\n\nIn the adjective class, Gĩkũyũ has three colors: tune ‘red’, erũ ‘white’, and irũ ‘black’. See 8.2 for a\ndiscussion of these and other expressions for color in Gĩkũyũ.",
+   "grammarRef": "2.2.2",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 2
+}

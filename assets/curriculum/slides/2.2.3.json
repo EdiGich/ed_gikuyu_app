@@ -1,0 +1,57 @@
+{
+ "lessonId": "2.2.3",
+ "title": "Demonstratives",
+ "slides": [
+  {
+   "id": "2.2.3_slide1",
+   "lessonId": "2.2.3",
+   "order": 0,
+   "type": "concept",
+   "title": "Demonstratives",
+   "contentMarkdown": "2.2.3 Demonstratives\n\nThere are three types of demonstratives in Gĩkũyũ. Demonstratives can be used to\nindicate proximity, and contrast between proximal (closer to the speaker) and distal (farther\nfrom the speaker). There is also a demonstrative that can be used anaphorically to refer to\nsomething not physically present but understood to be the topic of reference to both\ninterlocutors.\n        Thus, there are three demonstratives: a) a proximal demonstrative, b) a distal\ndemonstrative, and c) an anaphoric demonstrative. The anaphoric demonstrative can have full\nand shortened versions in some noun classes. In other noun classes, only a shortened version\nexists.\n\n42 Jessica Li",
+   "grammarRef": "2.2.3",
+   "xpReward": 5
+  },
+  {
+   "id": "2.2.3_slide2",
+   "lessonId": "2.2.3",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "The proximal demonstrative seems to be formed from reduplication of the agreement\nclass prefix of each noun class, where if the agreement class prefix begins with a vowel, a y is\ninserted between each repetition. However, this explains only the behavior of noun classes 1,\n2, 3, 5, 7, 8, 10, 11, 12, 13, 14, 15, 16, and 17. It is unclear what principle is behind the patterning\nof noun classes 4, 6, and 9.\n         The distal demonstrative is formed by prefixing the stem rĩa with the appropriate\nagreement class prefix. As can be seen from section 2.2.1.4, the distal demonstratives have the\nsame orthography as the relative pronouns. However, the two are distinguished in spoken\nGĩkũyũ by vowel length, as the first syllable of the relative pronouns is a short vowel, while the\nfirst syllable of the distal demonstratives is a long vowel.\n         The anaphoric demonstrative common to all noun classes is formed by prefixing the\nstem u with the appropriate agreement class prefix. Noun classes 1, 2, 3, 4, 6, 8, 9, 10, and 14\ncan also form a full version of the demonstrative by prefixing the stems yo (if agreement class\nprefix vowel is ĩ) or cio (in all other cases) with the appropriate agreement class prefix. It is\nunclear why some noun classes have a full version and others do not.\n         Following is a table with the proximal, distal, and anaphoric demonstratives for all\nnoun classes:",
+   "grammarRef": "2.2.3",
+   "xpReward": 5
+  },
+  {
+   "id": "2.2.3_slide3",
+   "lessonId": "2.2.3",
+   "order": 2,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "Table 12: Demonstratives",
+   "grammarRef": "2.2.3",
+   "xpReward": 5
+  },
+  {
+   "id": "2.2.3_slide4",
+   "lessonId": "2.2.3",
+   "order": 3,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "CLASS    PROXIMAL          DISTAL            ANAPHORIC\n                       1        ũyũ               ũrĩa              ũcio / ũu\n                       2        aya               arĩa              acio / au\n                       3        ũyũ               ũrĩa              ũcio / ũu\n                       4        ĩno               ĩrĩa              ĩyo / ĩu\n                       5        rĩrĩ              rĩrĩa             rĩu\n                       6        maya              marĩa             macio / mau\n                       7        gĩkĩ              kĩrĩa             kĩu\n                       8        ici               iria              icio / iu\n                       9        ĩno               ĩrĩa              ĩyo / ĩu\n                       10       ici               iria              icio / iu\n                       11       rũrũ              rũrĩa             rũu\n                       12       gaka              karĩa             kau\n                       13       tũtũ              tũrĩa             tũu\n                       14       ũyũ               ũrĩa              ũcio / ũu\n                       15       gũkũ              kũrĩa             kũu\n                       16       haha              harĩa             hau\n                       17       gũkũ              kũrĩa             kũu",
+   "grammarRef": "2.2.3",
+   "xpReward": 5
+  },
+  {
+   "id": "2.2.3_slide5",
+   "lessonId": "2.2.3",
+   "order": 4,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "Nouns and Noun Phrases 43\n\nSome examples of noun phrases using the demonstrative are as follows:\n\n(111) mĩaki ĩno\n    mĩ- aki ĩno\n       NC4- fire PROX.DEM4\n       ‘these fires’\n\n(112) twana tũu\n    tũ- ana tũ- u\n       NC13- child NC13- ANA.DEM\n       ‘those children (referential)’",
+   "grammarRef": "2.2.3",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 5
+}

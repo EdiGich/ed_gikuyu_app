@@ -1,0 +1,68 @@
+1.5.2 Combining Vowels Across Morpheme Boundaries
+
+       When a morpheme ending in a vowel combines with a morpheme that begins with a
+vowel, this can lead to one of four possibilities: vowel lengthening, the creation of a diphthong,
+the coalescence of the two vowels into one, or a change in the quality of the first vowel,
+depending on which two vowels come into contact.
+       When the same vowel ends one morpheme and starts the next, a long vowel is
+produced. This occurs both within words and across word boundaries.
+
+(29)   nĩ-i-in-ag-a = nĩ.i:.naga   ‘they (NC10) sing’
+
+       mĩ-ĩrĩ = mĩ:.rĩ             ‘bodies’
+
+       a-arĩ = a:.rĩ               ‘daughters’
+
+       kũ-ũra = kũ:.ra             ‘to run away’
+
+Vowel combinations that are permissible diphthongs (see section 1.2.4) become tautosyllabic,
+resulting in a diphthong that crosses the morpheme boundary and a mismatch between
+syllable structure and morpheme structure. Some examples are:
+
+(30)   ma-inabu = mai.nabu                         ‘pineapples’
+
+       rĩ-ithori = rĩi.thori                       ‘tear’
+
+       nĩ-a-mũ-end-ĩr-i-e = nĩa.mwe.ndei.rie       ‘he/she sold him/her something’
+
+Certain vowel combinations which are not allowable diphthongs undergo coalescence in all
+instances. These are shown below in (31). Note that coalesced vowels undergo compensatory
+lengthening.
+
+                                                                                 Phonology 11
+
+(31)   a + ũ = o:     ka-ũra = ko:ra                             ‘small frog’
+                      nda-ũk-aga = ndo:kaga                      ‘s/he doesn’t usually come’
+
+       a + ĩ = e:     ma-ĩkũ = me:kũ                             ‘where are they (NC2)?’
+                      andũ a-ĩrĩ = andũ e:rĩ                     ‘two people’
+                      ma-ĩciria = me:ciria                       ‘thoughts’
+
+       a + e = e:     ũra-endia = ũre:ndia                       ‘you are selling’
+                      mbuku njega-ega = mbuku njege:ga           ‘better books’
+
+       a + o = o:     ma-oko = mo:ko                             ‘arms’
+                      nĩ-a-on-ag-a = nĩo:naga                    ‘he/she sees’
+
+       e + ĩ = e:     thegere ĩmwe = thegere:mwe                 ‘one wildcat’
+
+The combination ũ + u results in u: in most instances (32), but this does not occur in the
+demonstrative determiners, as seen in (33).
+
+(32)   ũ + u = u:     kũ-ura = ku:ra                             ‘to rain’
+                      kũ-una = ku:na                             ‘to bend’
+                      tũ-uma a-arimũ = tu:ma a:rimũ              ‘we were teachers today’
+
+(33)   ũ + u = ũu     kũ-gũrũ kũ-u = kũgũrũ kũu                  ‘that leg’
+                      mũ-tĩ ũ-u = mũtĩ ũu                        ‘that tree’
+
+Other vowel combinations across morphemes result in a change in quality in the first vowel.
+
+(34)   ũ + o = uo     kũ-oha = kuo.ha                            ‘to tie’
+                      rũ-oya = ruo.ya                            ‘feather’
+
+       ĩ + u = iu     ga-kĩ-uma = gakiu.ma                       ‘and then it (NC9) came out
+                                                                 (before yesterday)’
+                      kĩ-umia = kiu.mia                          ‘week’
+                      ndĩ-um-aga = ndiu.maga                     ‘it (NC9) doesn’t get out
+                                                                 (habitually)’

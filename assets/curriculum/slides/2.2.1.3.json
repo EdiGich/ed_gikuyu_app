@@ -1,0 +1,47 @@
+{
+ "lessonId": "2.2.1.3",
+ "title": "Possessive Pronouns",
+ "slides": [
+  {
+   "id": "2.2.1.3_slide1",
+   "lessonId": "2.2.1.3",
+   "order": 0,
+   "type": "concept",
+   "title": "Possessive Pronouns",
+   "contentMarkdown": "2.2.1.3 Possessive Pronouns\n\nThere are multiple methods of marking possession in Gĩkũyũ. One method uses a\npossessive pronoun, and another uses the associative construction. The method that will be\ndiscussed in this section is the first, the use of the possessive pronoun.\n        The possessive pronoun is formed by prefixing the appropriate possessive stem with\nthe agreement class prefix of the possessed noun. There are six possessive stems in Gĩkũyũ,\ncorresponding with 1SG, 2SG, NC1, 1PL, 2PL, and NC2. Though the possessive stems for NC1 and\nNC2 can be used with the other noun classes corresponding to singular and plural respectively,\nthis usage is very rare. The possessive stems are as follows.\n\n38 Jessica Li\n\nTable 8: Possessive stems",
+   "grammarRef": "2.2.1.3",
+   "xpReward": 5
+  },
+  {
+   "id": "2.2.1.3_slide2",
+   "lessonId": "2.2.1.3",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "PERSON        STEM       GLOSS\n                                     1SG           akwa       ‘my’\n                                     2SG           aku        ‘your (sg.)’\n                                     NC1           ake        ‘his/her/its’\n                                     1PL           itũ        ‘our’\n                                     2PL           anyu       ‘your (pl.)’\n                                     NC2           ao         ‘their’\n\nFollowing is a table showing the paradigm of forms of possessive pronouns for all noun classes.\n\nTable 9: Possessive pronoun paradigm",
+   "grammarRef": "2.2.1.3",
+   "xpReward": 5
+  },
+  {
+   "id": "2.2.1.3_slide3",
+   "lessonId": "2.2.1.3",
+   "order": 2,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "CLASS          1SG            2SG        NC1     1PL             2PL      NC2\n             1              wakwa          waku       wake    witũ            wanyu    wao\n             2              akwa           aku        ake     aitũ            anyu     ao\n             3              wakwa          waku       wake    witũ            wanyu    wao\n             4              yakwa          yaku       yake    iitũ            yanyu    yao\n             5              rĩakwa         rĩaku      rĩake   riitũ           rĩanyu   rĩao\n             6              makwa          maku       make    maitũ           manyu    mao\n             7              gĩakwa         gĩaku      gĩake   gitũ            kĩanyu   kĩao\n             8              ciakwa         ciaku      ciake   ciitũ           cianyu   ciao\n             9              yakwa          yaku       yake    iitũ            yanyu    yao\n             10             ciakwa         ciaku      ciake   ciitũ           cianyu   ciao\n             11             rũakwa         rũaku      rũake   ruitũ           rũanyu   rũao\n             12             gakwa          gaku       gake    gaitũ           kanyu    kao\n             13             tũakwa         tũaku      tũake   tuitũ           tũanyu   tũao\n             14             wakwa          waku       wake    witũ            wanyu    wao\n             15             gũakwa         gũaku      gũake   guitũ           kũanyu   kũao\n             16             hakwa          haku       hake    haitũ           hanyu    hao\n             17             gũakwa         gũaku      gũake   guitũ           kũanyu   kũao",
+   "grammarRef": "2.2.1.3",
+   "xpReward": 5
+  },
+  {
+   "id": "2.2.1.3_slide4",
+   "lessonId": "2.2.1.3",
+   "order": 3,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "Some examples of possessives are as follows:\n\n(103) mwaki wakwa\n    mũ- aki ũ- akwa\n    NC3- fire AC3- 1SG.POS\n    ‘my fire’\n\nNouns and Noun Phrases 39\n\n(104) huhu ciao\n    N- huhu ci- ao\n    NC10- bat      NC10- 3PL.POS\n    ‘their bats’\n\n(105) mahũa maitũ\n    ma- hũa ma- itũ\n    NC6- flower AC6- 1PL.POS\n    ‘our flowers’",
+   "grammarRef": "2.2.1.3",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 4
+}

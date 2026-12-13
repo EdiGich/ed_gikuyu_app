@@ -1,0 +1,37 @@
+{
+ "lessonId": "3.2.2.1",
+ "title": "Person",
+ "slides": [
+  {
+   "id": "3.2.2.1_slide1",
+   "lessonId": "3.2.2.1",
+   "order": 0,
+   "type": "concept",
+   "title": "Person",
+   "contentMarkdown": "3.2.2.1 Person\n\nTable 19, below, shows the underlying morpheme for the person subject prefixes.\n\nTable 19: Person subject concord (SC) prefixes\n\nGloss            Form\n  1SG               N-\n  1PL              tũ-\n  2SG               ũ-\n  2PL              mũ-\n  NC1               a-\n  NC2              ma-",
+   "grammarRef": "3.2.2.1",
+   "xpReward": 5
+  },
+  {
+   "id": "3.2.2.1_slide2",
+   "lessonId": "3.2.2.1",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "Only discourse participants (1st and 2nd person) have unique affixes that represent person\nmarking. All 3rd-person referents, on the other hand, are indexed on the verb by means of the\nsubject concord marker that corresponds with their noun-class. This is true whether the 3rd-\nperson referent is human (a- for noun-class 1 and ma- for noun-class 2) or nonhuman (the\nremaining classes). While it is tempting from the perspective of speakers of European\nlanguages to gloss a- and ma- as 3SG and 3PL respectively, there is actually no justification for\ndoing so. There is nothing to warrant treating these two noun-classes any different from the\nothers, and so we are glossing them as we would any subject concord marker, using SC 1 and\nSC2.\n       The underlying 1SG subject morpheme is N-, a nasal that takes various forms depending\non the conditioning environment. For example, underlying N- takes the form ndĩ- in (153),\nbelow:\n\n(153) nĩndĩrora\n    nĩ- N-      ra-              ũr         ∅    -a\n    FOC- 1SG.SUBJ- CR.PRES- run.away -PROG -FV\n    ‘I am running away.’",
+   "grammarRef": "3.2.2.1",
+   "xpReward": 5
+  },
+  {
+   "id": "3.2.2.1_slide3",
+   "lessonId": "3.2.2.1",
+   "order": 2,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "The form ndĩ- occurs in environments immediately preceding certain prefixes, such as tense\nprefix ra- and noun class 1 object prefix mũ-. See 1.5.5 for a complete discussion of N- and its\nconditioning environments.\n\n56 Jonas Wittke",
+   "grammarRef": "3.2.2.1",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 3
+}

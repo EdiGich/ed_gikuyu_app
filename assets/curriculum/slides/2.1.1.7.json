@@ -1,0 +1,17 @@
+{
+ "lessonId": "2.1.1.7",
+ "title": "Classes 12/13",
+ "slides": [
+  {
+   "id": "2.1.1.7_slide1",
+   "lessonId": "2.1.1.7",
+   "order": 0,
+   "type": "concept",
+   "title": "Classes 12/13",
+   "contentMarkdown": "2.1.1.7 Classes 12/13\n\n         Classes 12 and 13 are the classes for diminutives, used to denote objects that are small\nin some way. The use of this class as a diminutive will be explored in further detail in section\n2.1.4.1. There are also many nouns that inherently belong to Classes 12 and 13. However, there\ndoes not seem to be any discernable semantic motivation behind these nouns.\n\n\n\n\n\n26 Jessica Li\n\n\n\n        Classes 12 and 13 are formed as follows:\n\n        Class 12: ka-/ga- + stem\n        Class 13: tũ- + stem\n\nThe variation of ka-/ga- depends on the identity of the following consonant, as described in the\nphonology chapter. Some examples are given below:\n\n(74) kahiu, tũhiu\n    ka- hiu                      tũ- hiu\n    NC12- knife                  NC13- knife\n    ‘knife, knives’\n\n(75) kahĩĩ, tũhĩĩ\n    ka- hĩĩ                     tũ- hĩĩ\n    NC12- boy                   NC13- boy\n    ‘little boy, little boys’",
+   "grammarRef": "2.1.1.7",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

@@ -1,0 +1,27 @@
+{
+ "lessonId": "2.1.1.3",
+ "title": "Classes 5/6",
+ "slides": [
+  {
+   "id": "2.1.1.3_slide1",
+   "lessonId": "2.1.1.3",
+   "order": 0,
+   "type": "concept",
+   "title": "Classes 5/6",
+   "contentMarkdown": "2.1.1.3 Classes 5/6\n\nThe semantics of Classes 5 and 6—singular and plural, respectively—are again less\nconcrete than those of Classes 1 and 2. A general semantic trend of words in Classes 5 and 6 are\nplant and landscape terms, but again a good number of words in these noun classes also do not\nfall under these semantic categories.\n        Classes 5 and 6 are formed as follows:\n\nClass 5: rĩ-/i- + stem\n       Class 6: ma- + stem\n\nThe variation of rĩ-/i- depends on if the stem is vowel-initial. If the noun stem is vowel-initial,\nit is prefixed by rĩ-, and if it is consonant-initial, it is prefixed by i-. Some examples are given\nbelow:\n\n(58) rĩinabu, mainabu\n    rĩ- inabu                        ma- inabu\n   NC5- pineapple                    NC6- pineapple\n   ‘pineapple, pineapples’\n\n(59) rĩciria, meciria\n    rĩ- ĩciria                      ma- ĩciria\n   NC5- thought                     NC6- thought\n   ‘thought, thoughts’",
+   "grammarRef": "2.1.1.3",
+   "xpReward": 5
+  },
+  {
+   "id": "2.1.1.3_slide2",
+   "lessonId": "2.1.1.3",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "However, there are also other words in the class that do not follow this pattern exactly. The\nform of the Class 5 noun appears to match. However, the Class 6 prefix attaches to the Class 5\nform of the noun, and not to the noun stem itself. What could be happening here is that the\nClass 5 prefix has gotten reanalyzed to the stem. Some examples are given below:\n\n(60) rĩtũa, marĩtũa\n    rĩ- tũa                      ma- rĩ- tũa\n   NC5- name                     NC6- NC5- name\n   ‘name, names’\n\n(61) riũa, mariũa\n    rĩ- ũa                      ma- rĩ- ũa\n   NC5- sun                     NC6- NC5- sun\n   ‘sun, suns’\n\n22 Jessica Li\n\nNoun Class 6 seems to be a very productive way of making plurals, as it serves as a possible\nplural for various other noun classes, such as Noun Classes 1, 9, 11, 12, 14, and 15.",
+   "grammarRef": "2.1.1.3",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 2
+}

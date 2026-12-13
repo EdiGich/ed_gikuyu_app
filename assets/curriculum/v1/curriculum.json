@@ -1,0 +1,304 @@
+{
+  "version": "1.0",
+  "meta": {
+    "targetLevel": "A1-B1",
+    "source": "Rice Working Papers Vol 6",
+    "defaultCharacter": "Wanjiku",
+    "characters": ["Wanjiku", "Kamau", "Nyambura", "Gathoni"]
+  },
+  "modules": [
+    {
+      "id": "phonology-foundation",
+      "titleEn": "Sounds of Gĩkũyũ",
+      "titleKikuyu": "Matare ma Gĩkũyũ",
+      "order": 1,
+      "lessons": [
+        {
+          "id": "vowels-7",
+          "titleEn": "The 7 Vowels",
+          "titleKikuyu": "Matu ma Ĩhĩrĩ",
+          "order": 1,
+          "concept": "7 vowel phonemes with ĩ/ũ distinction",
+          "grammarRef": "§1.2.1-1.2.3",
+          "vocab": ["ini", "ĩnĩ", "mũno", "mũnõ", "kũra", "kũrã", "mwega", "mwẽga"],
+          "cards": [
+            {
+              "id": "vowels-7-card-1",
+              "type": "conceptReveal",
+              "front": {
+                "prompt": "Wanjiku says: \"Listen to these pairs — the dot changes everything!\"",
+                "examples": [
+                  {"kikuyu": "ini", "english": "liver", "ipa": "[ini]"},
+                  {"kikuyu": "ĩnĩ", "english": "in/at/by", "ipa": "[ĩnĩ]"},
+                  {"kikuyu": "mũno", "english": "much", "ipa": "[mũno]"},
+                  {"kikuyu": "mũnõ", "english": "small (diminutive)", "ipa": "[mũnõ]"}
+                ]
+              },
+              "back": {
+                "explanation": "Gĩkũyũ has 7 vowels. The dots (ĩ, ũ) are not decoration — they create different words entirely.",
+                "swahili": "Kĩkũyũ kina savoka 7. Nukta (ĩ, ũ) hazina za uzuri — hubadilisha neno kabisa.",
+                "grammarTip": "§1.2 — Never skip the dots! They're phonemic, not optional.",
+                "quiz": {
+                  "type": "minimalPair",
+                  "question": "Which means 'liver'?",
+                  "options": ["ini", "ĩnĩ"],
+                  "answer": "ini",
+                  "explanation": "ini = liver (no dot). ĩnĩ = in/at/by (with dot)."
+                }
+              },
+              "character": "Wanjiku",
+              "xpReward": 10
+            },
+            {
+              "id": "vowels-7-card-2",
+              "type": "drill",
+              "front": {
+                "prompt": "Wanjiku asks: \"Match each word to its meaning:\"",
+                "examples": [
+                  {"kikuyu": "kũra", "english": "to grow old", "ipa": "[kũra]"},
+                  {"kikuyu": "kũrã", "english": "to run away", "ipa": "[kũrã]"},
+                  {"kikuyu": "mwega", "english": "good/thank you", "ipa": "[mwega]"},
+                  {"kikuyu": "mwẽga", "english": "sharp/pointed", "ipa": "[mwẽga]"}
+                ]
+              },
+              "back": {
+                "explanation": "The tilde (~) on ũ and ĩ marks a different vowel quality. Practice hearing the difference!",
+                "swahili": "Nukta (~) kwenye ũ na ĩ inaonyesha sauti tofauti. Jaribu kusikia tofauti!",
+                "grammarTip": "§1.2.1-1.2.3 — Vowel length is also phonemic but not written.",
+                "quiz": {
+                  "type": "tapChoice",
+                  "question": "Tap the word meaning 'to run away':",
+                  "options": ["kũra", "kũrã", "mwega", "mwẽga"],
+                  "answer": "kũrã",
+                  "explanation": "kũrã has the nasalized ũ sound. kũra means 'to grow old'."
+                }
+              },
+              "character": "Wanjiku",
+              "xpReward": 15
+            },
+            {
+              "id": "vowels-7-card-3",
+              "type": "minimalPair",
+              "front": {
+                "prompt": "Kamau challenges: \"Can you hear the difference?\"",
+                "examples": [
+                  {"kikuyu": "mbũkũ", "english": "rabbit", "ipa": "[mbũkũ]"},
+                  {"kikuyu": "mboko", "english": "whips", "ipa": "[mboko]"},
+                  {"kikuyu": "mbogo", "english": "buffalo", "ipa": "[mbogo]"}
+                ]
+              },
+              "back": {
+                "explanation": "Three different back vowels: ũ (high-mid), o (mid-low), o (mid-low). The first has the dot!",
+                "swahili": "Savoka mbili za nyuma tofauti: ũ (juju-kati), o (kati-chini). Ya kwanza ina nukta!",
+                "grammarTip": "§1.2.2 — Back vowels: u, ũ, o. Only ũ has the dot.",
+                "quiz": {
+                  "type": "minimalPair",
+                  "question": "Which word means 'rabbit'?",
+                  "options": ["mbũkũ", "mboko", "mbogo"],
+                  "answer": "mbũkũ",
+                  "explanation": "mbũkũ = rabbit (both vowels have dots). mboko = whips. mbogo = buffalo."
+                }
+              },
+              "character": "Kamau",
+              "xpReward": 15
+            },
+            {
+              "id": "vowels-7-card-4",
+              "type": "dialogue",
+              "front": {
+                "prompt": "Practice with Wanjiku — she'll teach you greetings!",
+                "examples": [
+                  {"kikuyu": "Wĩ mwega?", "english": "How are you?", "swahili": "Hujambo?"},
+                  {"kikuyu": "Nĩ mwega", "english": "I am fine", "swahili": "Niko vizuri"},
+                  {"kikuyu": "Nĩ wega", "english": "Thank you", "swahili": "Asante"}
+                ]
+              },
+              "back": {
+                "explanation": "Real greetings using the vowels you just learned. Notice: Wĩ (you), Nĩ (I/affirmative), mwega (good).",
+                "swahili": "Salamu halisi zinazotumia savoka uliyojifunza. Ona: Wĩ (wewe), Nĩ (mimi/yo), mwega (nzuri).",
+                "grammarTip": "§1.2 + §2.2.1 — Nĩ = focus/affirmative marker. Wĩ = 2SG pronoun.",
+                "quiz": {
+                  "type": "fillBlank",
+                  "question": "Complete: \"___ mwega?\" (How are you?)",
+                  "options": ["Wĩ", "Nĩ", "Mũ", "Kũ"],
+                  "answer": "Wĩ",
+                  "explanation": "Wĩ = you (2SG). Nĩ = I/affirmative."
+                }
+              },
+              "character": "Wanjiku",
+              "xpReward": 20
+            },
+            {
+              "id": "vowels-7-card-5",
+              "type": "cultural",
+              "front": {
+                "prompt": "Nyambura shares a proverb about names:",
+                "examples": [
+                  {"kikuyu": "Mũndũ nĩ mũndũ na mũndũ", "english": "A person is a person through other people", "swahili": "Mtu ni mtu kwa watu wengine"}
+                ]
+              },
+              "back": {
+                "explanation": "This ʼubuntuʼ philosophy appears in many Bantu cultures. The dots on mũndũ mark the nasal vowel!",
+                "swahili": "Falsafa hii ya 'ubuntu' ipo kwenye utamaduni wengi wa Bantu. Nukta kwenye mũndũ inaonyesha savoka ya nasi!",
+                "grammarTip": "§1.2.3 + §8.4 — mũndũ (NC1) = person. The ũ is phonemic.",
+                "quiz": {
+                  "type": "tapChoice",
+                  "question": "How many dots in 'mũndũ'?",
+                  "options": ["0", "1", "2", "3"],
+                  "answer": "2",
+                  "explanation": "mũndũ has two dots: ũ and ũ. Both are phonemic!"
+                }
+              },
+              "character": "Nyambura",
+              "xpReward": 10
+            },
+            {
+              "id": "vowels-7-card-6",
+              "type": "review",
+              "front": {
+                "prompt": "Quick review! Wanjiku tests your ears:",
+                "examples": [
+                  {"kikuyu": "thũra", "english": "hate", "ipa": "[θũra]"},
+                  {"kikuyu": "thũra", "english": "hate me", "ipa": "[θũra] (different tone)"}
+                ]
+              },
+              "back": {
+                "explanation": "Same spelling, different tone = different meaning! Tone is phonemic in Gĩkũyũ but not written.",
+                "swahili": "Uandishi sawa, tofauti ya kitone = maana tofauti! Kitone ni phonemic lakini hauandishiwi.",
+                "grammarTip": "§1.4 — Tone distinguishes meaning. Not in orthography!",
+                "quiz": {
+                  "type": "tapChoice",
+                  "question": "True or False: Tone is written in Gĩkũyũ orthography",
+                  "options": ["True", "False"],
+                  "answer": "False",
+                  "explanation": "Tone is phonemic but NOT represented in the standard orthography."
+                }
+              },
+              "character": "Wanjiku",
+              "xpReward": 10
+            }
+          ]
+        },
+        {
+          "id": "consonants-core",
+          "titleEn": "Consonants & Special Sounds",
+          "titleKikuyu": "Matoki na Sauti Maalum",
+          "order": 2,
+          "lessons": [
+            {
+              "id": "consonants-prenasalized",
+              "titleEn": "Prenasalized Consonants (mb, nd, ng, nj)",
+              "titleKikuyu": "Matoki ya Mb, Nd, Ng, Nj",
+              "order": 1,
+              "concept": "Four prenasalized stops/affricate that contrast with nasals and fricatives",
+              "grammarRef": "§1.1.1",
+              "vocab": ["mbũri", "ndũri", "njũri", "ngũũri", "mbata", "mata", "ndoro", "toro"],
+              "cards": [
+                {
+                  "id": "consonants-prenasalized-card-1",
+                  "type": "conceptReveal",
+                  "front": {
+                    "prompt": "Wanjiku says: \"Four special sounds — the nose leads the way!\"",
+                    "examples": [
+                      {"kikuyu": "mbũri", "english": "goat", "ipa": "[ᵐbũri]"},
+                      {"kikuyu": "ndũri", "english": "piercer", "ipa": "[ⁿdũri]"},
+                      {"kikuyu": "njũri", "english": "always gets lost", "ipa": "[ⁿdʒũri]"},
+                      {"kikuyu": "ngũũri", "english": "tweezer", "ipa": "[ᵑgũũri]"}
+                    ]
+                  },
+                  "back": {
+                    "explanation": "These are single consonants where nasal + stop/affricate fuse. The nasal is brief — not a separate syllable!",
+                    "swahili": "Hivi ni sauti moja ambapo nasi + tebatabu/affricate huchanganyika. Nasi haifanyi sylabu yake!",
+                    "grammarTip": "§1.1.1 — Prenasalized = single segment. Contrast: mbata (duck) vs mata (saliva).",
+                    "quiz": {
+                      "type": "minimalPair",
+                      "question": "Which means 'duck'?",
+                      "options": ["mbata", "mata"],
+                      "answer": "mbata",
+                      "explanation": "mbata = duck (prenasalized mb). mata = saliva (plain m)."
+                    }
+                  },
+                  "character": "Wanjiku",
+                  "xpReward": 15
+                },
+                {
+                  "id": "consonants-prenasalized-card-2",
+                  "type": "drill",
+                  "front": {
+                    "prompt": "Kamau asks: \"Spot the prenasalized one:\"",
+                    "examples": [
+                      {"kikuyu": "mbogo", "english": "buffalo", "ipa": "[ᵐbogo]"},
+                      {"kikuyu": "mboko", "english": "whips", "ipa": "[ᵐboko]"},
+                      {"kikuyu": "mogo", "english": "(not a word)", "ipa": "[mogo]"},
+                      {"kikuyu": "moko", "english": "(not a word)", "ipa": "[moko]"}
+                    ]
+                  },
+                  "back": {
+                    "explanation": "mb- and ng- are prenasalized. The plain m- or g- versions often don't exist or mean something else!",
+                    "swahili": "mb- na ng- ni za nasi+tebatabu. Za kawaida m- au g- hazipo au zinamaanisha kitu kingine!",
+                    "grammarTip": "§1.1.1 — mb/nd/ng/nj are phonemic. §1.5.5 — N- prefix creates them.",
+                    "quiz": {
+                      "type": "tapChoice",
+                      "question": "Which are real Gĩkũyũ words? (select 2)",
+                      "options": ["mbogo", "mboko", "mogo", "moko"],
+                      "answer": "mbogo, mboko",
+                      "explanation": "mbogo = buffalo, mboko = whips. Both have prenasalized mb."
+                    }
+                  },
+                  "character": "Kamau",
+                  "xpReward": 15
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "noun-classes-core",
+          "titleEn": "Noun Classes 1-10",
+          "titleKikuyu": "Ngeli 1-10",
+          "order": 3,
+          "lessons": [
+            {
+              "id": "noun-classes-1-2",
+              "titleEn": "Classes 1/2: People",
+              "titleKikuyu": "Ngeli 1/2: Andũ",
+              "order": 1,
+              "concept": "Human nouns: mũ- (sg) / a- (pl) prefixes with concord",
+              "grammarRef": "§2.1.1.1",
+              "vocab": ["mũndũ", "andũ", "mwarĩ", "arĩ", "mũtimia", "atĩmia", "mũrimi", "arimi"],
+              "cards": [
+                {
+                  "id": "noun-classes-1-2-card-1",
+                  "type": "conceptReveal",
+                  "front": {
+                    "prompt": "Wanjiku introduces: \"Meet the people classes!\"",
+                    "examples": [
+                      {"kikuyu": "mũndũ", "english": "person", "swahili": "mtu"},
+                      {"kikuyu": "andũ", "english": "people", "swahili": "watu"},
+                      {"kikuyu": "mwarĩ", "english": "daughter", "swahili": "binti"},
+                      {"kikuyu": "arĩ", "english": "daughters", "swahili": "binti"}
+                    ]
+                  },
+                  "back": {
+                    "explanation": "Class 1 (sg) uses mũ-, Class 2 (pl) uses a-. These are mostly humans. Concord markers follow the noun!",
+                    "swahili": "Ngeli 1 (ujingina) hutumia mũ-, Ngeli 2 (wingi) hutumia a-. Hizi ni kwa watu. Viambishi vya ulinganifu vinafuata jina!",
+                    "grammarTip": "§2.1.1.1 — mũ- + stem (sg), a- + stem (pl). Table 4: SC1 = a-, SC2 = ma-.",
+                    "quiz": {
+                      "type": "minimalPair",
+                      "question": "Plural of mũtimia (woman)?",
+                      "options": ["mũtimia", "atĩmia", "mãtimia", "mũtĩmia"],
+                      "answer": "atĩmia",
+                      "explanation": "Class 1 mũ- → Class 2 a-. mũtimia → atĩmia (vowel harmony: ũ → ĩ)."
+                    }
+                  },
+                  "character": "Wanjiku",
+                  "xpReward": 15
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

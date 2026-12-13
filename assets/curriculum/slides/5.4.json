@@ -1,0 +1,37 @@
+{
+ "lessonId": "5.4",
+ "title": "Summary",
+ "slides": [
+  {
+   "id": "5.4_slide1",
+   "lessonId": "5.4",
+   "order": 0,
+   "type": "concept",
+   "title": "Summary",
+   "contentMarkdown": "5.4 Summary\n\nThis chapter has discussed the system of marking grammatical relations in Gĩkũyũ as\nwell as the grammatical properties of subjects, objects, and obliques.\n        First, this chapter has demonstrated that Gĩkũyũ has a nominative-accusative system\nfor grammatical relations. It treats S and A as morphologically the same but P as\nmorphologically different. It also treats S and A as syntactically the same but P as syntactically\ndifferent. This system of grammatical relations is reflected in both the participant reference\nmarking on verbs and in the constituent order of S, A, and P.\n        Second, subjects demonstrate some of the most important characteristics of subjects as\noutlined in Keenan (1976) and can be expressed through a noun phrase or through agreement\naffixes on the verb. Subject agreement is obligatory in all finite verb forms.\n        Objects are the other core grammatical relation in Gĩkũyũ. Ditransitive clauses have a\nprimary and secondary object which are generally argument noun phrases that occur post-\n\n112 Lisa Jeon",
+   "grammarRef": "5.4",
+   "xpReward": 5
+  },
+  {
+   "id": "5.4_slide2",
+   "lessonId": "5.4",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "verbally. Object marking occurs as a noun concord prefix on the verb when the full-NP\nargument is not expressed. In double object constructions, arguments with non-prototypical\nsemantic roles for objects (e.g. recipients, benefactives, and locatives) can be expressed\nthrough the marking of the applicative suffix on the verb, which denotes that an NP with a\nnon-prototypical semantic role is in fact a grammatical object. Although most ditransitive\nverbs in Gĩkũyũ have only one object-marking slot in the verb template, for a small subset of\nverbs the primary and secondary object can be expressed on the verb using noun concord\nmarkers that take two object slots. Gĩkũyũ also displays the behavior characteristic of a\nsymmetric object language in that both post-verbal noun phrases can display the properties of\na primary object.\n       Finally, obliques are nominal clause elements that do not bear a grammatical relation\nto the verb and are not core arguments in Gĩkũyũ. Obliques occur following any objects in a\nsentence and include many types such as comitatives, instruments, and locatives.\n\n113\n\nChapter 6\n                              Pragmatically-Marked Clause Types",
+   "grammarRef": "5.4",
+   "xpReward": 5
+  },
+  {
+   "id": "5.4_slide3",
+   "lessonId": "5.4",
+   "order": 2,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "This chapter deals with common types of non-declarative main clauses: yes/no\nquestions, content questions, negation, imperatives, and monoclausal focus and topicalization\nconstructions.",
+   "grammarRef": "5.4",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 3
+}

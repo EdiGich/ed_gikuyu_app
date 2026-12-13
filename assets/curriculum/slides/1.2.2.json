@@ -1,0 +1,17 @@
+{
+ "lessonId": "1.2.2",
+ "title": "Back Vowels",
+ "slides": [
+  {
+   "id": "1.2.2_slide1",
+   "lessonId": "1.2.2",
+   "order": 0,
+   "type": "concept",
+   "title": "Back Vowels",
+   "contentMarkdown": "1.2.2 Back Vowels\n\n       There are also three contrastive back vowels: high back (u), mid high back (ũ), and mid\nlow back (o).\n\n(17)   mbuku ‘book’\n       mbũkũ ‘rabbit’\n       mboko ‘whips’",
+   "grammarRef": "1.2.2",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

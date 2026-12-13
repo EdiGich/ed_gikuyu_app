@@ -1,0 +1,87 @@
+{
+ "lessonId": "7.1.5",
+ "title": "Relativization and the Accessibility Hierarchy",
+ "slides": [
+  {
+   "id": "7.1.5_slide1",
+   "lessonId": "7.1.5",
+   "order": 0,
+   "type": "concept",
+   "title": "Relativization and the Accessibility Hierarchy",
+   "contentMarkdown": "7.1.5 Relativization and the Accessibility Hierarchy",
+   "grammarRef": "7.1.5",
+   "xpReward": 5
+  },
+  {
+   "id": "7.1.5_slide2",
+   "lessonId": "7.1.5",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "In their well-known typological study of relative clauses from a cross-linguistic\nperspective, Keenan and Comrie (1977, 1979) observe differences in the types of core and\noblique grammatical relations that may be relativized in a given language. Some languages\nonly allow subjects to be relativized, others allow the relativization of subjects and objects,\nwhile other languages allow for the relativization of some or all types of obliques. Yet even in a\nlanguage that allows all types of arguments to be relativized, Keenan and Comrie observe that\nthere are different relativization strategies used, and propose an Accessibility Hierarchy of NP-\ntypes that are accessible to relativization. The current subsection of this sketch grammar does\nnot seek to review, critique, or assess Keenan and Comrie’s work in light of our Gĩkũyũ data,\nwhich would be a potentially-interesting topic of its own for future research. Rather, we\nsimply wish to show that all manner of NP-types are relativizable in Gĩkũyũ, and there are two\nmain strategies for recovering the relativized NP: the gap strategy, which has already been\nillustrated above and will be shown in (478)-(483) below, and the use of a resumptive pronoun,\nwhich will be shown in examples (484)-(485).\n        Examples (478)-(485) illustrate that Gĩkũyũ relative clauses may relativize the following\ntypes of arguments: subject, object (either theme or recipient), possessor, locative, instrument\noblique, and object of comparison.",
+   "grammarRef": "7.1.5",
+   "xpReward": 5
+  },
+  {
+   "id": "7.1.5_slide3",
+   "lessonId": "7.1.5",
+   "order": 2,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "144 Robert Englebretson\n\n(478) Relativized subject\n    rũĩgĩ [(rũrĩa) rũranyitire kora) …\n    rũ- ĩgĩ [(rũ- rĩa) rũ- ra-       nyit -ir       -e ka- ũra]\n   NC11- eagle AC11- REL SC11- NR.PST- catch -COMPL -FV NC12- frog\n   ‘the eagle that caught the little frog (yesterday)…’\n\nIn this example, we see that the head noun of the RC is rũĩgĩ ‘eagle’. This is the relativized\nsubject of the RC, and there is a ‘gap’ (the NP does not occur) pre-verbally within the relative\nclause, where an NP would ordinarily be expected to occur as the subject argument of ‘catch’.\n\n(479) Relativized Object\n    mũbira [(ũrĩa) kahĩĩ karaikĩirie kagui] …\n    mũ- bira [(ũ- rĩa) ka- hĩĩ ka- ra-      ik      -ĩ     -ir       -i   -e ka- gui]\n   NC3- ball AC3- REL NC12- boy SC12- NR.PST- throw -APPL -COMPL -TRNS -FV NC12- dog\n   ‘the ball that the boy threw to the little dog (yesterday)…’\n\nIn this example, the head noun mũbira ‘ball’ is the relativized object of the RC, and there is a\ncorresponding gap within the RC, where only one of the two objects is present. The next\nexample illustrates the relativization of the other object from this same clause.",
+   "grammarRef": "7.1.5",
+   "xpReward": 5
+  },
+  {
+   "id": "7.1.5_slide4",
+   "lessonId": "7.1.5",
+   "order": 3,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(480) Relativized recipient object\n    kagui [(karĩa) kahĩĩ karaikĩirie mũbira] …\n    ka- gui [(ka- rĩa) ka- hĩĩ ka- ra-      ik       -ĩ    -ir       -i   -e mũ- bira]\n   NC12- dog AC12- REL NC12- boy SC12- NR.PST- throw -APPL -COMPL -TRNS -FV NC3- ball\n   ‘the dog that the boy threw the ball to (yesterday)…’\n\nIn this example, kagui ‘little dog’ is the relativized recipient object of the RC, and again there is\na gap. The next example shows that possessors are relativized in this same way.\n\n(481) Relativized possessor\n    kahĩĩ [(karĩa) nyina aratinirie nyama] …\n    ka- hĩĩ [(ka- rĩa) nyina      a- ra-     tin -ir        -i       -e n- yama]\n   NC12- boy AC12- REL NC1.mother SC1- NR.PST- cut -COMPL -TRNS -FV NC9- meat\n   ‘the boy whose mother cut meat (yesterday)…’\n\nHere, kahĩĩ ‘boy’ is the head noun and the possessor, and is gapped from what would be the\nusual post-nominal possessor position where it would have occurred in a main clause after\nnyina ‘mother’. The following pair of examples shows that there are two possible constructions\n\nRelative Clauses 145\n\nused for relativizing locative NPs in Gĩkũyũ. Both, however, still use the gap strategy to recover\nthe relativized argument.",
+   "grammarRef": "7.1.5",
+   "xpReward": 5
+  },
+  {
+   "id": "7.1.5_slide5",
+   "lessonId": "7.1.5",
+   "order": 4,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(482) Relativized locative (option 1)\n    metha [(ĩrĩa) mbuku ĩrarĩ] …\n    N- metha [(ĩ- rĩa) m- buku ĩ- ra-           rĩ]\n   NC9- table   AC9- REL NC9- book SC9- NR.PST- COP\n   ‘the table where the book was (yesterday)… (Lit. ‘the table that book was.’)’\n\n(483) Relativized locative (option 2)\n    metha [(ĩrĩa) ĩrarĩ na mbuku] …\n    N- metha [(ĩ- rĩa) ĩ- ra-      rĩ na m- buku]\n   NC9- table   AC9- REL SC9- NR.PST- COP with NC9- book\n   ‘the table where the book was (yesterday)… (Lit. ‘the table that was with book.’)",
+   "grammarRef": "7.1.5",
+   "xpReward": 5
+  },
+  {
+   "id": "7.1.5_slide6",
+   "lessonId": "7.1.5",
+   "order": 5,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "Example (482) consists of a locative clause (see section 4.4 on locative clauses), in which the\nlocative predicate NP metha ‘table’ has been relativized. It is the head of the relative clause, and\nis gapped in the RC. Example (483) is essentially an example of an RC with a relativized subject.\nIt consists of a possessive clause (see section 4.5 on possessive clauses) that indicates a locative\nrelationship by means of fictive possession (‘The table has a book’). The subject of this\npossessive clause, metha ‘table’, is relativized as the locative head of the RC, and it is gapped\nwithin the RC. The final two examples in this subsection show the use of resumptive pronouns\nfor recoverability of the relativized NP.\n\n(484) Relativized instrumental oblique\n    kahiũ [(karĩa) mũtimia aratinirie nyama nako] …\n    ka- hiũ [(ka- rĩa) mũ- timia a- ra-      tin -ir       -i    -e n- yama nako]\n   NC12- knife AC12- REL NC1- woman SC1- NR.PST- cut -COMPL -TRNS -FV NC9- meat DEP.PRO12\n   ‘the knife that the woman cut meat with (yesterday)…’",
+   "grammarRef": "7.1.5",
+   "xpReward": 5
+  },
+  {
+   "id": "7.1.5_slide7",
+   "lessonId": "7.1.5",
+   "order": 6,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "In this example, the head of the RC is kahiũ ‘knife’. It has been relativized as an instrument\noblique. But rather than a gap occurring in the RC at its expected position, there is instead a\nresumptive pronoun—the class 12 dependent pronoun nako ‘with it’, which is anaphoric to, and\nagrees in noun-class with, the head NP. (see section 2.2.1.2 on dependent pronouns). Thus in\nRCs with relativized instrument-obliques, we can recover the relativized NP by means of the\nresumptive pronoun that occurs at the expected position for the NP in the clause, and which\nindexes the noun class of the relativized NP. The next example illustrates the relativization of\n\n146 Robert Englebretson\n\nan object of comparison, and also uses a resumptive pronoun for recoverability of the\nrelativized NP.\n\n(485) Relativized object of comparison\n    Wambũi mĩcore (ĩrĩa) mũrũthi ũrahanyũkirie makĩria yayo …\n    wambũi mĩcore (ĩ- rĩa) mũ- rũthi ũ- ra-    hanyũk -ir     -i           -e makĩria yayo\n   NC9.zebra         AC9- REL NC3- lion   SC3- NR.PST- run    -COMPL -TRNS -FV exceeding DEP.PRO9\n   ‘the zebra that the lion ran faster than (yesterday)…’",
+   "grammarRef": "7.1.5",
+   "xpReward": 5
+  },
+  {
+   "id": "7.1.5_slide8",
+   "lessonId": "7.1.5",
+   "order": 7,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "Here wambũi mĩcore ‘zebra’ is the head of the RC, and its role within the RC is the object of\ncomparison (i.e. ‘the lion ran faster than the zebra.’) The relativized argument is recoverable\nby means of a resumptive pronoun—the class 9 dependent pronoun yayo ‘with it’, which occurs\nin the expected position for the object of comparison and indexes it by means of class 9\nagreement.\n       In sum, this subsection has illustrated that all positions on the Accessibility Hierarchy\nare relativizable in Gĩkũyũ. It has also demonstrated the two strategies Gĩkũyũ uses for\nrecovering the relativized NP within the RC: the gap strategy for most NP types, and the\nresumptive pronoun strategy that is used only for instrumental obliques and objects of\ncomparison.",
+   "grammarRef": "7.1.5",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 8
+}

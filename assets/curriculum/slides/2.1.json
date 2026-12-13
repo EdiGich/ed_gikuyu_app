@@ -1,0 +1,17 @@
+{
+ "lessonId": "2.1",
+ "title": "Nominal Morphology",
+ "slides": [
+  {
+   "id": "2.1_slide1",
+   "lessonId": "2.1",
+   "order": 0,
+   "type": "concept",
+   "title": "Nominal Morphology",
+   "contentMarkdown": "2.1 Nominal Morphology",
+   "grammarRef": "2.1",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

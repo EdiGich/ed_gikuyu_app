@@ -1,0 +1,17 @@
+{
+ "lessonId": "7.1.8",
+ "title": "Summary",
+ "slides": [
+  {
+   "id": "7.1.8_slide1",
+   "lessonId": "7.1.8",
+   "order": 0,
+   "type": "review",
+   "title": "Summary",
+   "contentMarkdown": "7.1.8 Summary\n\n        This section has presented an overview of relative clauses in Gĩkũyũ based on our\ntextual data and in-class elicitation sessions. We have seen that relative clauses occur post-\nhead, after any other modifiers in the NP. Gĩkũyũ RCs are (optionally) introduced by a\nrelativizer that agrees in noun class with the head noun. Aside from a different subject\nconcord prefix for class 1 RC subjects, subject concord is identical to that found in main\nclauses. The negative prefix on RC verbs is ta-, and never ti- as found on many negative main-\nclause predicates. All core and oblique NP arguments can be relativized. For recoverability of\nthe relativized NP, Gĩkũyũ uses the gap strategy in most instances, and pronoun retention for\ninstrumental obliques and objects of comparison. Because of obligatory agreement marking,\nGĩkũyũ RCs with no overt heads are not truly headless, as a general referent for the head is\nalways inferable since its noun-class is marked with concord prefixes on the relativizer and the\nRC verb. Finally, we observed that Gĩkũyũ RCs participate in pseudocleft and inverted\npseudocleft focus constructions.",
+   "grammarRef": "7.1.8",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

@@ -1,0 +1,27 @@
+{
+ "lessonId": "7.2.5",
+ "title": "Summary",
+ "slides": [
+  {
+   "id": "7.2.5_slide1",
+   "lessonId": "7.2.5",
+   "order": 0,
+   "type": "concept",
+   "title": "Summary",
+   "contentMarkdown": "7.2.5 Summary\n\nThis section has demonstrated that Gĩkũyũ has three types of object complement\nclauses: finite indicative complements, less finite subjunctive complements, and non-finite\ninfinitival complements. Finite complements are the least integrated grammatically and are\nmost S-like in that they can stand on their own as fully-fledged independent main clauses; the\ncomplement verb can have a subject, tense, and aspect independent of the matrix verb. By\ncontrast, subjunctive complement clauses take less fully finite verbs than their indicative\ncounterparts. They are also inflected for the subjunctive mood with the suffix -e, which marks\nthem as less finite than main clause verbs. These less finite complement clauses can have a\nsubject, tense, and aspect independent of the matrix verb but may be dependent on the CTP in\nterms of time reference. On the other hand, infinitival complements are the most tightly\nintegrated grammatically and are the least S-like. Unlike the two other complement types,\n\n158 Lisa Jeon",
+   "grammarRef": "7.2.5",
+   "xpReward": 5
+  },
+  {
+   "id": "7.2.5_slide2",
+   "lessonId": "7.2.5",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "infinitival complement verbs are marked with the Class 15 noun class prefix kũ- and are non-\nfinite. These non-finite complements cannot stand alone as independent main clauses and\nmust have subjects identical to that of the matrix verb. Further, non-finite complement verbs\nare not marked for TAM and are therefore dependent on the matrix verb for both tense and\naspect. Finally, this section has also demonstrated that CTPs in Gĩkũyũ can only take certain\ntypes of complements, and this depends mainly on the general semantic class of verb the\nparticular CTP is a member of. Finite complements primarily take verbs of utterance,\nperception, and cognition; less finite (subjunctive) complements primarily take verbs of desire,\nmanipulation, and modality; and non-finite (infinitival) complements primarily take modality\nand aspectual verbs.",
+   "grammarRef": "7.2.5",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 2
+}

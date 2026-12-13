@@ -1,0 +1,17 @@
+{
+ "lessonId": "1.4",
+ "title": "Tone",
+ "slides": [
+  {
+   "id": "1.4_slide1",
+   "lessonId": "1.4",
+   "order": 0,
+   "type": "minimalPair",
+   "title": "Tone",
+   "contentMarkdown": "1.4 Tone\n\nDue to the time constraints imposed by a Field Methods course, it is unfortunately not possible\nto give tone the detailed treatment it deserves in a sketch grammar. Interested readers should\nconsult Clements (1984) for details and a thorough analysis.\n        Gĩkũyũ has two tones (high and low, represented here as H and L respectively) and\ndownstep. Although we do not treat tone in depth, we do have evidence that it is contrastive\nsince we have found many minimal pairs of words differing only in tone pattern.\n\n(24)   mata (LH)       ‘saliva’\n       mata (HH)       ‘big stomachs’\n\n       thũra (LL)      ‘hate’\n       thũra (LH)      ‘hate me’\n\nTone is essential in verb tenses (see section 3.2.5 for a discussion of this). Certain tone patterns\nindicate certain tense and aspect combinations, as seen in (25).\n\n(25)   nĩaro:kire (HHLH)      ‘he/she came early this morning’\n       nĩaro:kire (HHHL)      ‘he/she came yesterday’",
+   "grammarRef": "1.4",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

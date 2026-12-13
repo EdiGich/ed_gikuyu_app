@@ -1,0 +1,27 @@
+{
+ "lessonId": "4.7.4",
+ "title": "Existential Clauses with Koragwo",
+ "slides": [
+  {
+   "id": "4.7.4_slide1",
+   "lessonId": "4.7.4",
+   "order": 0,
+   "type": "concept",
+   "title": "Existential Clauses with Koragwo",
+   "contentMarkdown": "4.7.4 Existential Clauses with Koragwo\n\nSince existential clauses are a type of possessive clause, the copula and oblique marker\nare also optional in existential clauses with koragwo.\n\n(311) nĩgũkoragwo (kũrĩ) (na) kahũa\n    nĩ- kũ- kor -ag -wo kũ- rĩ na ka- hũa\n   FOC- SC17- find -HAB -PV SC17- COP OBL NC12- coffee\n   ‘There is usually coffee (in general).’\n\n(312) nĩhakoragwo (harĩ) (na) kahũa\n    nĩ- ha- kor -ag -wo ha- rĩ na ka- hũa\n   FOC- SC16- find -HAB -PV SC16- COP OBL NC12- coffee\n   ‘There is usually coffee (in this place).’\n\n98\n\nChapter 5\nGrammatical Relations and Argument Structure                                   Lisa Jeon\n\nGĩkũyũ has a nominative-accusative system of grammatical relations. The formal\nproperties that directly identify grammatical relations in the language are participant\nreference marking on verbs and constituent order. This chapter will describe the system for\ngrouping the three basic semantico-syntactic roles S, A, and P in single-argument and multi-\nargument clauses. Definitions for S, A, and P follow Payne (1997: 133-134)):\n\nS: the only nominal argument of a single-argument clause",
+   "grammarRef": "4.7.4",
+   "xpReward": 5
+  },
+  {
+   "id": "4.7.4_slide2",
+   "lessonId": "4.7.4",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "A: the most AGENT-like argument of a multi-argument clause (or the argument treated\n       morphosyntactically the same as prototypical AGENTS if no argument is a good AGENT)\n\nP: the most PATIENT-like argument of a multi-argument clause (or the argument\n       treated morphosyntactically the same as prototypical PATIENTS if no argument is a\n       good PATIENT)\n\nThe chapter will conclude by summarizing the properties of Gĩkũyũ subjects, objects, and\nobliques.",
+   "grammarRef": "4.7.4",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 2
+}

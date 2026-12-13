@@ -1,0 +1,17 @@
+{
+ "lessonId": "2.1.2",
+ "title": "Semantics Of Gĩkũyũ Noun Classes",
+ "slides": [
+  {
+   "id": "2.1.2_slide1",
+   "lessonId": "2.1.2",
+   "order": 0,
+   "type": "concept",
+   "title": "Semantics Of Gĩkũyũ Noun Classes",
+   "contentMarkdown": "2.1.2 Semantics Of Gĩkũyũ Noun Classes\n\n       Each of the above sections on the noun classes in Gĩkũyũ mentions some of the\nsemantic characteristics of the nouns belonging to the noun classes. Most noun classes do not\nseem to be semantically motivated. Some noun classes follow general semantic tendencies,\nthough there are always nouns in these noun classes that do not match the general tendency.\nFollowing is a table summarizing semantic tendencies of Gĩkũyũ noun classes.\n\nTable 2: Semantics of Gĩkũyũ noun classes\n\n                         CLASS         SEMANTIC TENDENCIES\n                         1/2           Humans\n                         3/4           Landscape terms, nature terms, other\n                         5/6           Plants, landscape terms, other\n                         7/8           Augmentatives, other\n                         9/10          Animals, body parts, borrowed words, other\n                         11            String- or stick-shaped objects, other\n                         12/13         Diminutives, other\n                         14            Abstract concepts, other\n                         15            Body parts, verbal infinitives\n                         16            Location (definite)\n                         17            Location (indefinite)",
+   "grammarRef": "2.1.2",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

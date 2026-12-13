@@ -1,0 +1,37 @@
+{
+ "lessonId": "7.3.5",
+ "title": "Concessive",
+ "slides": [
+  {
+   "id": "7.3.5_slide1",
+   "lessonId": "7.3.5",
+   "order": 0,
+   "type": "concept",
+   "title": "Concessive",
+   "contentMarkdown": "7.3.5 Concessive\n\nClauses that signal a concession made by the speaker are expressed with the\nconjunction onakorwo which can mean ‘even’ or ‘although.’ Further research needs to be\nconducted to determine whether or not this word is a compound that has been lexicalized.\n\n(545) onakorwo kwĩna keki ndikũmĩrĩa\n    onakorwo kwĩna keki  N- ti- kũ-                  mĩ- rĩ -a\n   even.if         when NC9.cake 1SG- NEG- CR.FUT- OC9- eat -FV\n   ‘Even if there is cake, I will not eat it (today).’\n\nThe following sentence shows that the order of the clauses is interchangeable.\n\n(546) ndikũmiria, onakorwo kwĩna keki\n    N- ti- kũ-     mĩ- rĩ -a onakorwo kwĩna keki\n   1SG- NEG- CR.FUT- OC9- eat -FV even.if        when NC9.cake\n   ‘I will not eat it (today), even if there is cake.’",
+   "grammarRef": "7.3.5",
+   "xpReward": 5
+  },
+  {
+   "id": "7.3.5_slide2",
+   "lessonId": "7.3.5",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "To form a concessive construction whose meaning can be translated as ‘although….’ onakorwo\nis still used, but the verb within the main clause must be in the subjunctive. In lieu of the focus\nmarker nĩ, the morpheme no- is used. Further research needs to be done to determine if this\nprefix is simply a type of focus marker that always accompanies the subjunctive or something\nelse entirely.\n          Example (547) below is composed of a clause without the concessive construction.\nExample (548) illustrates the addition of the concessive construction, which is introduced by a\nconjunction and requires that the verb within the main clause take the subjunctive suffix.\n\n(547) nĩnjurire\n    nĩ- N- ur           -ir     -e\n   FOC- 1SG- get.lost -COMPL -FV\n   ‘I got lost.’\n\n(548) onakorwo nyuma na mabu nonjũrire\n    onakorwo N- uma na mabu no- N- ũr                         -ir      -e\n   although        1SG- COP.BRP with NC9.map FOC- 1SG- get.lost -COMPL -SJV\n   ‘Although I had a map, I still got lost.’\n\nThompson 2007 makes a distinction between definite and indefinite concessive clauses. The\nprevious sentences in this section have all been definite. Whereas definite clauses signify that",
+   "grammarRef": "7.3.5",
+   "xpReward": 5
+  },
+  {
+   "id": "7.3.5_slide3",
+   "lessonId": "7.3.5",
+   "order": 2,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "168 Samantha Mauney\n\nthe adverbial clause event is specific or bounded in time, indefinite concessive clauses refer to\nevents that are non-specific. An example is given below.\n\n(549) ona uuge atĩa ndikuma\n    ona ũ-     ug -e atĩa N- ti-           kũ-    um -a\n   even 2SG.SUBJ- say -SJV how 1SG- NEG- CR.FUT- leave -FV\n   ‘Whatever you say, I won’t leave (today).’",
+   "grammarRef": "7.3.5",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 3
+}

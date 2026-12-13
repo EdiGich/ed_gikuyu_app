@@ -1,0 +1,17 @@
+{
+ "lessonId": "2.2.1.5",
+ "title": "Demonstrative Pronouns",
+ "slides": [
+  {
+   "id": "2.2.1.5_slide1",
+   "lessonId": "2.2.1.5",
+   "order": 0,
+   "type": "concept",
+   "title": "Demonstrative Pronouns",
+   "contentMarkdown": "2.2.1.5 Demonstrative Pronouns\n\n       Demonstrative pronouns can stand alone as pronouns. Demonstratives themselves are\ndiscussed more in detail in section 2.2.3. The following examples show demonstratives used as\npronouns.\n\n(106) ũrĩa nĩ mwathĩki\n    ũ- rĩa     nĩ mũ- athĩki\n    NC1- DIST.DEM COP JC1- obedient\n    ‘That one (the child) is obedient.’\n\n(107) ũyũ nĩ mwathĩki\n    ũyũ     nĩ mũ- athĩki\n    PROX.DEM1 COP JC1- obedient\n        ‘This one (the child) is obedient.’\n\n(108) rĩrĩa nĩ rĩthaka\n    rĩ- rĩa      nĩ rĩ- thaka\n    NC5- DIST.DEM COP JC5- beautiful\n    ‘That one (the flower) is beautiful.’",
+   "grammarRef": "2.2.1.5",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

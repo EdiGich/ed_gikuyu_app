@@ -1,0 +1,39 @@
+3.2.4 Tense
+
+        Tense and aspect appear in separate position slots in Gĩkũyũ verbs; tense morphemes
+appear before the stem, while aspect suffixes appear near the final vowel. Independent of
+aspect, there are seven tenses in Gĩkũyũ, but tense prefixes change depending on tense/aspect
+combinations. Table 21 shows tenses and their respective prefixes. Not listed in Table 21 is
+narrative tense prefix kĩ-, which I discuss below:
+
+Table 21: Tense prefixes
+
+Tense          Remote      Near       Current   Current   Current   Near        Remote
+               past        past       past      Present   future    future      future
+Prefix         a-          ra-        kũ-       ka-       kũ-       rĩĩ-        kaa-
+                                      a-        raa-                            ∅
+                                      ∅         ∅
+
+As shown in Table 21, the tense prefix cannot always be predicted by knowledge of tense;
+similarly, tense cannot always be predicted from the tense prefix alone. Consider the
+following:
+
+(168) nĩnjũkaga
+    nĩ- N-     ∅-            ũk   -ag -a
+    FOC- 1SG.SUBJ- CR.PRES- come -HAB -FV
+    ‘I come (habitually).’
+
+(169) nĩndĩroka
+    nĩ- N-      ra-          ũk   ∅     -a
+    FOC- 1SG.SUBJ- CR.PRES- come -PROG -FV
+    ‘I am coming.’
+
+For reasons illustrated above, tense must be considered alongside aspect. I chose the above
+examples to show how the meanings of the individual tense markings can vary. Typically tone
+(discussed in 1.4 and briefly in the following section) conveys additional information required
+to determine tense. In (168) “current present” tense is not marked. However, in (169), Current
+present tense is instead indicated by the prefix ra-. This serves to show that tense cannot (by a
+speaker or a researcher) be considered independently of tone.
+       Clements (1984: 312) lays out a chart of [almost] all the possible combinations of tense
+prefixes, aspect suffixes, and final vowels; it is included as Table 22 below, in Gĩkũyũ
+orthography.

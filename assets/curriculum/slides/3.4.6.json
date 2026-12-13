@@ -1,0 +1,27 @@
+{
+ "lessonId": "3.4.6",
+ "title": "Applicative",
+ "slides": [
+  {
+   "id": "3.4.6_slide1",
+   "lessonId": "3.4.6",
+   "order": 0,
+   "type": "concept",
+   "title": "Applicative",
+   "contentMarkdown": "3.4.6 Applicative\n\nThe applicative is a valence-increasing operation that “brings a peripheral participant\nonto center stage” (Payne, 1997). The most common form of the applicative marker in Gĩkũyũ\nis -ĩr. Compare (217) and (218):\n\n(217) nĩndĩramũthura\n    nĩ- N-    ra-    mũ- thur -a\n   FOC- 1SG.SUBJ- CR.PRES- OC1- elect -FV\n   ‘I am electing her/him.’\n\n(218) nĩndĩramũthurĩra\n    nĩ- N-    ra-      mũ- thur -ĩr -a\n   FOC- 1SG.SUBJ- CR.PRES- OC1- elect -APP -FV\n   ‘I am electing for her/him.’\n\nExample (217), with no applicative, involves the subject and semantic agent (‘I’) electing the\nobject and semantic patient (‘her/him’), perhaps to fulfill some job or position. The person\nbeing elected is marked as mũ-. In example (218), the action carried out by the subject is on\nbehalf of ‘him/her’; the applicative indicates that the marked object is not the semantic patient\nbut rather a third (in this case benefactive) argument. Compare with examples (219) and (220):\n\n(219) nĩmaraikia mũbira\n    nĩ- ma- ra-   ik    -i         -a mũ- bira\n   FOC- SC2- CR.PRES- throw -TRNS -FV NC3- ball\n   ‘They are throwing (a ball).’",
+   "grammarRef": "3.4.6",
+   "xpReward": 5
+  },
+  {
+   "id": "3.4.6_slide2",
+   "lessonId": "3.4.6",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(220) nĩtũramaikĩria mũbira\n    nĩ- tũ- ra-    ma- ik   -ĩr -i          -a mũ- bira\n   FOC- 1PL- CR.PRES- OC2- throw -APP -TRNS -FV NC3- ball\n   ‘We are throwing them a ball.’\n\nIn examples (219) and (220), due to the presence of the object noun phrase mũbira ‘ball’, there\nis no verb marking for this object. Example (220) involves a third argument, (recipient) ‘them’,\nmarked by ma-. The applicative marker in this example indicates to the listener that the\nmarked object is not the object being thrown, but rather is the recipient.\n\nVerbs 75\n\n(221) nĩmaikĩirio mũbira\n    nĩ- ma- ∅-    ik   -ĩ         -ir    -i     -o\n   FOC- SC2- CR.PST- throw -APP -COMPL -TRNS -PV\n   ‘They were thrown a ball (today).’\n\nThe applicative can also appear as -ĩ, as seen above in (221). This -ĩ form typically appears when\nthe applicative precedes completive aspect suffix -ir. Applicative suffix -ĩr is isomorphic with\nprocessual marker -ĩr, which I discuss later in this chapter.",
+   "grammarRef": "3.4.6",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 2
+}

@@ -1,0 +1,17 @@
+{
+ "lessonId": "1.5.1",
+ "title": "Dahl’s Law: Velar Stop and Fricative Alternation",
+ "slides": [
+  {
+   "id": "1.5.1_slide1",
+   "lessonId": "1.5.1",
+   "order": 0,
+   "type": "concept",
+   "title": "Dahl’s Law: Velar Stop and Fricative Alternation",
+   "contentMarkdown": "1.5.1 Dahl’s Law: Velar Stop and Fricative Alternation\n\n         Although k and g have been shown to contrast (section 1.1.1), there are several\nmorphological environments in which their difference is phonologically conditioned. This is\ndue to Dahl’s Law, a process of voicing dissimilation found in many Bantu languages. In Gĩkũyũ,\nvoiceless stop k surfaces as voiced fricative g when the following consonant is t, k, c, or th.\nExamples (26)-(28) show how this affects noun class markers for classes 15 (kũ-), 7 (kĩ-), and 12\n(ka-), although all other morphemes starting with k are affected by this as well.\n\n(26)   guoko           gũtara           gũce:ha       gũĩthamba\n       kũ-oko          kũ-tara          kũ-ce:ha      kũ-ĩthamba\n       ‘arm’           ‘to count’       ‘to slash’    ‘to bathe’\n\n\n\n\n\n10 Anaí Navarro\n\n\n\n\n(27)   gĩkere            gĩtĩ         gĩciko            gĩthĩrĩrĩka\n       kĩ-kere           kĩ-tĩ        kĩ-ciko           kĩ-thĩrĩrĩka\n       ‘calf’            ‘chair’      ‘spoon’           ‘big waterfall’\n\n(28)   gacũcũ                         gathugumĩra\n       ka-cũcũ                        ka-athugumĩra\n       ‘young grandchild’             ‘gnat’",
+   "grammarRef": "1.5.1",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

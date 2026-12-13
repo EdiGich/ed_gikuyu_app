@@ -1,0 +1,37 @@
+{
+ "lessonId": "7.3",
+ "title": "Adverbial Clauses and Converbs                                        Samantha Mauney",
+ "slides": [
+  {
+   "id": "7.3_slide1",
+   "lessonId": "7.3",
+   "order": 0,
+   "type": "concept",
+   "title": "Adverbial Clauses and Converbs                                        Samantha Mauney",
+   "contentMarkdown": "7.3 Adverbial Clauses and Converbs                                        Samantha Mauney",
+   "grammarRef": "7.3",
+   "xpReward": 5
+  },
+  {
+   "id": "7.3_slide2",
+   "lessonId": "7.3",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "In the broadest sense, an adverbial clause is one that modifies another clause or verb\nphrase, functioning adverbially (Longacre and Thompson 1985, as referenced in Payne 1997).\nAn adverbial clause is a dependent clause that is often, but not always, formed with a\nsubordinating morpheme or conjunction. Adverbial clauses are not arguments of the main\nverb and are therefore not complement clauses (Payne 1997). Unfortunately, determining\nwhether or not a clause is subordinate can be difficult because the difference between\nsubordinate clauses and main clauses is best described as a continuum, instead of in terms of\nclear-cut boundaries between discrete categories (Thompson et al., 2007). In Gĩkũyũ, verbs are\nsubordinate if they are not marked for tense. A clause can be called dependent if it depends on\nanother clause for at least some of its grammatical information (Payne, 2007). Despite the fact\nthat subordinate verbs may carry some other grammatical information (such as noun class\nconcord, person agreement, or even aspect), the lack of a tense morpheme is a sign that a\nparticular verb cannot stand alone as its own sentence. In the case of null-marked tenses, the\ntemporal meaning of the verb is gathered from the final vowel of the verb as well as other\nelements within the clause (ex. Is the verb the nucleus of a main clause? Can it stand alone?).\nThus, the verbs ona ‘she/he sees’ and the ona of the time constructions found in the next\nsection are not the same. The latter cannot stand on its own and bear the same meaning, and\nthus must rely on the accompanying clause to help impart that meaning.\n        Converbs are essentially “non-finite verb forms whose main function is to mark\nadverbial subordination.” Converbs are not necessarily subordinate, and can also be used to\nmark coordination (Haspelmath & König 1995, as cited in Ramat 1996). Many of the adverbial\nphrases in this section are subordinate, meaning that they derive some of their grammatical\ninformation from other elements in the sentence, and therefore cannot be complete sentences\nin their own right. However, some of the adverbial examples listed here contain finite verbs",
+   "grammarRef": "7.3",
+   "xpReward": 5
+  },
+  {
+   "id": "7.3_slide3",
+   "lessonId": "7.3",
+   "order": 2,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "Adverbial Clauses and Converbs 159\n\nthat can, alone, form simple sentences. Thus the term converb is a better term for the\nconjunctions and verbs that introduce these phrases, as it would not be appropriate to call\nthese adverbial clauses.\n       The semantic categories of adverbial constructions discussed in this section are time,\nmanner, location, conditional, substitutive, additive, and concessive. All are adapted from\nThompson et al., 2007.",
+   "grammarRef": "7.3",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 3
+}

@@ -1,0 +1,7 @@
+1.2.1 Front Vowels
+
+       Gĩkũyũ has three contrastive front vowels: high front (i), mid high front (ĩ), and mid
+low front (e). Minimal pairs are provided below.
+
+(16)   ini ‘liver’                mi:njire     ‘the one I spat’             mĩtĩ   ‘trees’
+       -inĩ ‘in/by/at’            me:njire     ‘the people who dig’         mĩte   ‘throw them away’

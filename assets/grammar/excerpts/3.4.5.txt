@@ -1,0 +1,31 @@
+3.4.5 Causative
+
+        We have already seen lexical causatives (e.g., ‘break’, ‘spill’), which do not require any
+sort of morphological causative. Gĩkũyũ also has a morphological causative, which is discussed
+here, as well as analytic causatives, illustrated in section 7.2.2. Payne (1997: 176) defines
+‘causative’ as “a linguistic expression that contains in semantic/logical structure a predicate of
+cause, one argument of which is a predicate expressing an event”. Further, “causatives can be
+divided into three types: lexical, morphological, and periphrastic/analytic. A morphological
+causative is one kind of ‘valence increasing’ operation”. Nearly every token in our data
+containing morphological causative -ith also contains the transitivizer -i (see section 3.4.8), as
+in (214) and (215), below. We were only able to elicit one token of a verb with the causative
+marker and no transitivizer, as seen below in (216):
+
+(214) gaikithirio
+    ka- ik   -ith -ir         -i     -o
+   NC12- throw -CAUS -COMPL -TRNS -PV
+   ‘(The child) was made to throw (before yesterday).’
+
+(215) gakĩgũithia mũithikiri
+    ka- kĩ- gũ -ith -i    -a mũ- ithikiri
+   SC12- SEQ- fall -CAUS -TRNS -FV NC3- bicycle
+   ‘He dropped the bicycle (before yesterday).’ (Lit. ‘He caused the bicycle to fall. / He made
+   the bicycle fall.’)
+
+(216) nĩaramũthaithire
+    nĩ- a- ra-   mũ- tha -ith -ir             -e
+   FOC- SC1- NR.PST- OC1- pity -CAUS -COMPL -FV
+   ‘He caused her to feel pity (yesterday).’
+
+It could be, however, that thaitha ‘cause to feel pity’ has become lexicalized. If so, -ith might not
+be functioning as a morphological causative in this context.

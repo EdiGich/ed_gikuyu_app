@@ -1,0 +1,47 @@
+2.1.1.5 Classes 9/10
+
+        Classes 9 and 10 do not seem to have a clear semantic motivation. However, most
+animals and a few body parts belong to this class. This class also seems to be the default class
+for words borrowed into Gĩkũyũ. Because of the borrowed words, there are inconsistencies in
+this class.
+        The prefixes proposed for Classes 9 and 10 are nasalization, indicated with N-. This is
+proposed for three main reasons:
+
+                                                                    Nouns and Noun Phrases 23
+
+       1) Most words in these noun classes begin either with a) a nasalized consonant (mb,
+          nd, ng, nj, m, n, ny, ng’), or b) a consonant in a place of articulation for which a
+          nasalized alternative does not exist (th, w, h). The words that do not begin with
+          these consonants are mostly, if not all, borrowed words such as batĩ ‘party’, karati
+          ‘carrot’, and cukuru ‘school’.
+       2) When a different class prefix, such as the diminutive class, is attached to these noun
+          stems, the prenasalized consonants (mb, nd, ng) seem to “lose” their nasality to
+          become b, t, and g, for example:
+              a) mbata ‘duck’ > kabata ‘small duck’
+              b) ndaa ‘louse’ > gataa ‘small louse’
+              c) ngui ‘dog’ > kagui ‘small dog’
+       3) The concord form for this noun class of an adjective beginning with a vowel, such as
+          ingĩ ‘many’ is nyingĩ.
+
+Thus, Classes 9 and 10 are formed as follows:
+
+       Class 9: N- + stem
+       Class 10: N- + stem
+
+If there is no nasalized alternative at the specific place of articulation, the nasalization does
+not change the stem. Some examples are given below:
+
+(64) mbakũri, mbakũri
+    N- bakũri                 N-     bakũri
+   NC9- bowl                  NC10- bowl
+   ‘bowl, bowls’
+
+(65) ndahi, ndahi
+    N- dahi                         N-   dahi
+   NC9 -grasshopper                 NC10- grasshopper
+   ‘grasshopper, grasshoppers’
+
+(66) nyamũ, nyamũ
+    N- nyamũ                   N-    nyamũ
+   NC9- animal                 NC10- animal
+   ‘animal, animals’

@@ -1,0 +1,37 @@
+{
+ "lessonId": "2.2.1.1",
+ "title": "Personal Pronouns",
+ "slides": [
+  {
+   "id": "2.2.1.1_slide1",
+   "lessonId": "2.2.1.1",
+   "order": 0,
+   "type": "concept",
+   "title": "Personal Pronouns",
+   "contentMarkdown": "2.2.1.1 Personal Pronouns\n\nPersonal pronouns for person forms and classes 1/2 are shown in the following table.\n\nTable 5: Personal pronouns for person forms\n\nPERSON           PRONOUN\n                                               1SG        niĩ / niũ\n                                               2SG        wee / weũ\n                                               NC1        we\n                                               1PL        ithuĩ\n                                               2PL        inyuĩ / inyuũ\n                                               NC2        o / mo\n\nPersonal pronouns may take the place of a noun or a noun phrase. Personal pronouns are not\nobligatory, especially since person and noun class are marked on verbs. They are usually only\nused emphatically. Personal pronoun use is shown in the following example:\n\n(99) nĩ niĩ ndĩ mwarimũ\n    nĩ niĩ    N- rĩ mũ- arimũ\n    FOC 1SG.PRO 1SG- COP NC1- teacher\n    ‘It is I who am a teacher.’",
+   "grammarRef": "2.2.1.1",
+   "xpReward": 5
+  },
+  {
+   "id": "2.2.1.1_slide2",
+   "lessonId": "2.2.1.1",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "Personal pronouns for noun classes other than 1 and 2 are used only in the response to a\nquestion. The personal pronouns for these noun classes are generally formed by prefixing the\nstem of the personal pronoun o with the corresponding agreement class prefix. Exceptions to\n\n36 Jessica Li\n\nthis rule are noun classes 3 and 14, which seem to take gũ- or gu- as a prefix instead, for an\nunknown reason. The following table shows the personal pronoun forms for classes 3-17.\n\nTable 6: Personal pronouns for noun classes 3-17",
+   "grammarRef": "2.2.1.1",
+   "xpReward": 5
+  },
+  {
+   "id": "2.2.1.1_slide3",
+   "lessonId": "2.2.1.1",
+   "order": 2,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "CLASS   PRONOUN\n                                               3       guo\n                                               4       yo\n                                               5       rĩo\n                                               6       mo\n                                               7       kĩo\n                                               8       cio\n                                               9       yo\n                                               10      cio\n                                               11      ruo\n                                               12      ko\n                                               13      tuo\n                                               14      guo\n                                               15      kuo\n                                               16      ho\n                                               17      kuo\n\nFollowing is an example of how one might answer the question, “Is the flower beautiful?”:\n\n(100) rĩo nĩ rĩthaka\n    rĩ- o nĩ rĩ- thaka\n    NC5- PRO FOC AC5- beautiful\n    ‘It (the flower) is beautiful.’",
+   "grammarRef": "2.2.1.1",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 3
+}

@@ -1,0 +1,37 @@
+{
+ "lessonId": "6.4",
+ "title": "Imperatives                                                            Samantha Mauney",
+ "slides": [
+  {
+   "id": "6.4_slide1",
+   "lessonId": "6.4",
+   "order": 0,
+   "type": "concept",
+   "title": "Imperatives                                                            Samantha Mauney",
+   "contentMarkdown": "6.4 Imperatives                                                            Samantha Mauney\n\nThe imperative is formed in Gĩkũyũ by taking the verb stem and the final vowel suffix.\nThe plural imperative is formed by adding -i or -ni. According to our consultant, the\ndistribution of these morphemes is in free variation. Because our data comes from one\nspeaker, confirming this is difficult. However, the fact that -ni is rarely used within our data\nsuggests that our consultant has a clear preference for -i. Negative imperatives are discussed\nlater in this section.\n        In most cases, the final vowel suffix used to form the imperative is -a. This can be seen\nin the following two examples.\n\nImperatives 131\n\n(443) ina!\n   in -a\n   sing -FV\n   ‘Sing!’\n\n(444) ũka!\n    ũk -a\n   come -FV\n   ‘Come!’\n\nHowever, there are words for which the final vowel differs, such as the word for ‘go!’: thiĩ.\nExample (445) shows this:\n\n(445) thiĩ!\n   thi -ĩ\n   go -FV\n   ‘Go!’\n\nThe following examples illustrate the formation of the plural imperative. Examples (447) and\n(448) are completely identical in meaning.\n\n(446) hũũra rwimbo rũrũ!\n   hũũr -a rũ- imbo rũrũ\n   hit     -FV NC11- song PROX.DEM11\n   ‘Play this song!’",
+   "grammarRef": "6.4",
+   "xpReward": 5
+  },
+  {
+   "id": "6.4_slide2",
+   "lessonId": "6.4",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(447) hũũrai rwimbo rũrũ!\n   hũũr -a -i rũ- imbo rũrũ\n   hit     -FV -PL NC11- song PROX.DEM11\n   ‘(You all) play this song!’\n\n(448) hũũrani rwimbo rũrũ!\n   hũũr -a -ni rũ- imbo rũrũ\n   hit     -FV -PL NC11- song PROX.DEM11\n   ‘(You all) play this song!’\n\nDespite the fact that -i and -ni can both be used to convey the exact same message, our\nconsultant has a clear preference for -i in all circumstances.\n\n132 Samantha Mauney\n\n(449) thiĩ!\n   thi -ĩ!\n   go -FV\n   ‘Go!’\n\n(450) thiĩi\n    thi -ĩ -i\n   go –FV -PL\n   ‘You all go!’\n\nNegative commands are expressed by inflecting the verb for person, negation, tense, and\nsubjunctive mode. The person prefixes ũ- in the singular and mũ- in the plural are marked on\nthe verb, as are negative verbal prefixes nd- and ti-. The distribution of the negative\nmorphemes is discussed in section 6.3.\n       The following examples show these elements at work. Example (451) shows a singular\nimperative, while example (452) is a singular negative imperative, and example (453) is a plural\nnegative imperative.\n\n(451) ũka!\n    ũk -a\n   come -FV\n   ‘Come!’\n\n(452) ndũgoke\n    nd- ũ-    ka-          ũk   -e\n   NEG- 2SG.SUBJ- CR.PRES- come -SJV\n   ‘Don’t come!’",
+   "grammarRef": "6.4",
+   "xpReward": 5
+  },
+  {
+   "id": "6.4_slide3",
+   "lessonId": "6.4",
+   "order": 2,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "(453) mũtigoke\n    mũ-   ti- ka-          ũk   -e\n   2PL.SUBJ- NEG- CR.PRES- come -SJV\n   ‘You all don’t come!’\n\nExamples (452) and (453) show the subjunctive suffix added in order to form the negative\nimperative in lieu of the imperative final vowel suffix. In negative imperatives, number is\nexpressed with the 2SG or 2PL person prefix markers. Thus, the -i/-ni plural imperative\nallomorphs introduced above are not used in such contexts.\n       Sentences (454)-(456) provide another example of this process.\n\nImperatives 133\n\n(454) thiĩ!\n    thi -ĩ!\n   go -FV\n   ‘Go!’\n\n(455) ndũgathiĩ!\n    nd- ũ-     ka-        thi -e\n   NEG- 2SG.SUBJ- CR.PRES- go -SJV\n   ‘Don’t go!’\n\n(456) mũtigathiĩ\n    mũ-   ti- ka-         thi -e\n   2PL.SUBJ- NEG- CR.PRES- go -SJV\n   ‘Y’all don’t go!’",
+   "grammarRef": "6.4",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 3
+}

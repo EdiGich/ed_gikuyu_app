@@ -1,0 +1,17 @@
+{
+ "lessonId": "7.3.1",
+ "title": "Time",
+ "slides": [
+  {
+   "id": "7.3.1_slide1",
+   "lessonId": "7.3.1",
+   "order": 0,
+   "type": "concept",
+   "title": "Time",
+   "contentMarkdown": "7.3.1 Time",
+   "grammarRef": "7.3.1",
+   "xpReward": 10
+  }
+ ],
+ "totalSlides": 1
+}

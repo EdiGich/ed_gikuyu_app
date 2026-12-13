@@ -1,0 +1,27 @@
+{
+ "lessonId": "2.2.1.2",
+ "title": "Dependent Pronouns",
+ "slides": [
+  {
+   "id": "2.2.1.2_slide1",
+   "lessonId": "2.2.1.2",
+   "order": 0,
+   "type": "concept",
+   "title": "Dependent Pronouns",
+   "contentMarkdown": "2.2.1.2 Dependent Pronouns\n\nThe dependent pronoun has the meaning ‘and/with X’ and is formed by fusing the\ncomitative preposition na ‘and/with’ with the appropriate personal pronouns described above\nin section 2.2.1.1. Only the dependent pronoun for noun class 1 does not follow this pattern.\nThis pronoun can be used as an oblique NP, and is a necessary component of relative clauses\nthat relativize oblique NPs. The following table shows the forms of the dependent pronouns for\nperson and noun classes.\n\nNouns and Noun Phrases 37\n\nTable 7: Dependent pronouns",
+   "grammarRef": "2.2.1.2",
+   "xpReward": 5
+  },
+  {
+   "id": "2.2.1.2_slide2",
+   "lessonId": "2.2.1.2",
+   "order": 1,
+   "type": "concept",
+   "title": "",
+   "contentMarkdown": "CLASS          DEP. PRON.      CLASS   DEP. PRON.\n                      1SG            naniĩ           8       nacio\n                      2SG            nawe            9       nayo\n                      1PL            naithuĩ         10      nacio\n                      2PL            nainyuĩ         11      naruo\n                      1              nake            12      nako\n                      2              nao             13      natuo\n                      3              naguo           14      naguo\n                      4              nayo            15      nakuo\n                      5              narĩo           16      naho\n                      6              namo            17      nakuo\n                      7              nakĩo\n\nFollowing are some examples of dependent pronouns:\n\n(101) njokire narĩo\n    N- cok -ir      -e na- rĩ- o\n    1SG- return -COMPL -FV and- AC5- PRO\n        ‘I returned with it (the flower) (today).’\n\n(102) nĩnjokire nao\n    nĩ- N- cok -ir            -e na- a- o\n    FOC- 1SG- return -COMPL -FV and- AC2- PRO\n    ‘I returned with them (the women) (today).’",
+   "grammarRef": "2.2.1.2",
+   "xpReward": 5
+  }
+ ],
+ "totalSlides": 2
+}
