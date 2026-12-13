@@ -209,3 +209,110 @@ class _RingPainter extends CustomPainter {
   @override
   bool shouldRepaint(covariant _RingPainter o) => o.v != v;
 }
+
+/// Animated Games Button with neon green color and spinning 3-ball animation.
+class GamesButton extends StatefulWidget {
+  final VoidCallback onTap;
+  const GamesButton({super.key, required this.onTap});
+
+  @override
+  State<GamesButton> createState() => _GamesButtonState();
+}
+
+class _GamesButtonState extends State<GamesButton> with SingleTickerProviderStateMixin {
+  late final AnimationController _controller;
+  late final Animation<double> _rotation;
+
+  @override
+  void initState() {
+    super.initState();
+    _controller = AnimationController(
+      duration: const Duration(seconds: 3),
+      vsync: this,
+    )..repeat();
+    _rotation = Tween<double>(begin: 0, end: 2 * math.pi).animate(
+      CurvedAnimation(parent: _controller, curve: Curves.linear),
+    );
+  }
+
+  @override
+  void dispose() {
+    _controller.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return SurfaceCard(
+      onTap: widget.onTap,
+      color: AppColors.neonGreen.withValues(alpha: 0.15),
+      border: AppColors.neonGreen,
+      padding: const EdgeInsets.all(16),
+      child: Row(children: [
+        // Animated 3-ball spinning animation
+        SizedBox(
+          width: 48,
+          height: 48,
+          child: AnimatedBuilder(
+            animation: _rotation,
+            builder: (context, child) {
+              return Stack(
+                alignment: Alignment.center,
+                children: List.generate(3, (index) {
+                  final angle = _rotation.value + (index * 2 * math.pi / 3);
+                  final radius = 18.0;
+                  return Transform.translate(
+                    offset: Offset(
+                      math.cos(angle) * radius,
+                      math.sin(angle) * radius,
+                    ),
+                    child: Container(
+                      width: 12,
+                      height: 12,
+                      decoration: BoxDecoration(
+                        color: AppColors.neonGreen,
+                        shape: BoxShape.circle,
+                        boxShadow: [
+                          BoxShadow(
+                            color: AppColors.neonGreen.withValues(alpha: 0.6),
+                            blurRadius: 8,
+                            spreadRadius: 2,
+                          ),
+                        ],
+                      ),
+                    ),
+                  );
+                }),
+              );
+            },
+          ),
+        ),
+        const SizedBox(width: 16),
+        Expanded(
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text(
+                'Play offline learning games',
+                style: TextStyle(
+                  fontWeight: FontWeight.bold,
+                  fontSize: 16,
+                  color: AppColors.foreground(context, AppColors.neonGreen),
+                ),
+              ),
+              const SizedBox(height: 4),
+              Text(
+                'Bubble pop, matching, spelling & more',
+                style: TextStyle(
+                  fontSize: 13,
+                  color: AppColors.foreground(context, AppColors.muted),
+                ),
+              ),
+            ],
+          ),
+        ),
+        const Icon(Icons.chevron_right, color: AppColors.neonGreen),
+      ]),
+    );
+  }
+}

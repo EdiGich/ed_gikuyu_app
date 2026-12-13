@@ -175,8 +175,8 @@ class _ProverbsScreenState extends ConsumerState<ProverbsScreen> with SingleTick
       );
 
   Widget _deckView(int total) => LayoutBuilder(builder: (context, c) {
-        const peek = 14.0; // how much of each card behind shows below the front card
-        final count = math.min(3, _deck.length);
+        const peek = 18.0; // how much of each card behind shows below the front card (increased for better visibility)
+        final count = math.min(4, _deck.length); // show up to 4 cards in stack for better depth perception
         final h = c.maxHeight - peek * (count - 1);
         final w = c.maxWidth;
         final t = (_drag.dx.abs() / 160).clamp(0.0, 1.0); // front card leaving => others move up
@@ -207,12 +207,12 @@ class _ProverbsScreenState extends ConsumerState<ProverbsScreen> with SingleTick
               ),
             ));
           } else {
-            final eff = depth - t; // 2 -> 1 -> 0 as the front card is dragged away
-            final scale = 1 - 0.06 * eff;
+            final eff = depth - t; // 3 -> 2 -> 1 -> 0 as the front card is dragged away
+            final scale = 1 - 0.08 * eff; // more pronounced scale difference
             cards.add(Positioned(
               top: 0, left: 0, right: 0, height: h,
               child: Transform.translate(
-                offset: Offset(0, h * 0.06 * eff + peek * eff),
+                offset: Offset(0, h * 0.04 * eff + peek * eff),
                 child: Transform.scale(
                   scale: scale,
                   alignment: Alignment.topCenter,
