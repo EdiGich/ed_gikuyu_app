@@ -38,14 +38,17 @@ print('LOCAL_QUESTION_SOURCE_IDENTITY=PASS (794 unique identities, shuffled answ
 print('ALL_APPENDIX_LINK_TARGETS=PASS')
 # Contract checks deliberately scoped to visible entry points, not UI behavior.
 read = lambda file: (root / file).read_text(encoding='utf-8')
-assert 'gemini-3.5-flash-lite' in read('lib/domain/tutor_engine.dart')
-assert 'gemini-3.5-flash-lite' in read('lib/services/practice_service.dart')
+import re
+tutor_model = re.search(r"defaultModel = '([^']+)'", read('lib/domain/tutor_engine.dart')).group(1)
+practice_model = re.search(r"GEMINI_PRACTICE_MODEL', defaultValue: '([^']+)'", read('lib/services/practice_service.dart')).group(1)
+assert tutor_model == practice_model, (tutor_model, practice_model)
+print(f'CONFIGURED_MODEL_MATCH={tutor_model} (availability not tested)')
 nav = read('lib/learning/learning_navigation.dart')
 assert 'tutorDraftProvider' in nav and 'sendMessage(' not in nav and 'generateContent(' not in nav
 for file, expected in {
     'lib/screens/lesson_screen.dart': ['askTutor(', 'grammarReference('],
     'lib/screens/practice_screen.dart': ['mistakeTutorQuestion(', 'openLearningSource('],
-    'lib/screens/tutor_screen.dart': ['Use question', 'Practise cited topic offline'],
+    'lib/screens/tutor_screen.dart': ['Use question', 'Practise topic offline'],
     'lib/screens/home_screen.dart': ['learningSummaryProvider', 'Resume practice'],
     'lib/screens/progress_screen.dart': ['learningSummaryProvider', 'Topics to revisit'],
 }.items():

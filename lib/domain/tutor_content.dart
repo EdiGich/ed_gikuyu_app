@@ -1,6 +1,7 @@
 import 'dart:convert';
 import 'dart:math' as math;
 import '../lessons/lesson_data.dart';
+import '../knowledge/knowledge_index.dart';
 
 enum TutorMode { teaching, conversation, translation, correction, assessment }
 
@@ -155,7 +156,7 @@ class GrammarExcerpt {
 
 /// Local lexical retrieval: no embeddings, remote search, or extra API calls.
 class GrammarRetriever {
-  GrammarRetriever(this.bundle) {
+  GrammarRetriever(this.bundle,{this.knowledge}) {
     for (final lesson in bundle.lessons.values.where((l)=>!l.referenceOnly || l.id == 'reference-glossary')) {
       for (var i=0;i<lesson.slides.length;i++) {
         final body = lesson.slides[i].body;
@@ -168,6 +169,7 @@ class GrammarRetriever {
     }
   }
   final LessonBundle bundle;
+  final KnowledgeIndex? knowledge;
   final _docs = <({Lesson lesson,int index,Set<String> words,Set<String> title})>[];
   final _df = <String,int>{};
   static const maxExcerptChars = 1500, maxContextChars = 6500, maxExcerpts = 5;

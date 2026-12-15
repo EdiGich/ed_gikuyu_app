@@ -1,10 +1,11 @@
 name: gikuyu_app
-description: Gĩkũyũ learning app - offline-first, no sign-in, hybrid Gemini/Gemma tutor.
+description: Gĩkũyũ learning app - offline-first, no sign-in, offline retrieval and optional Gemini tutor.
 publish_to: none
-version: 1.0.0+1
+version: 1.6.2+10
 
 environment:
-  sdk: ">=3.4.0 <4.0.0"
+  sdk: ">=3.10.3 <4.0.0"
+  flutter: ">=3.38.4"
 
 dependencies:
   flutter:
@@ -21,9 +22,9 @@ dependencies:
   just_audio: ^0.9.42
   google_generative_ai: ^0.4.6
   share_plus: ^10.1.2
+  url_launcher: ^6.3.2
   flutter_secure_storage: ^9.2.2
-  # Local inference: add ONE of flutter_gemma / llama_cpp_dart and wire it in
-  # lib/domain/tutor_engine.dart -> LocalGemmaTutorEngine._generate()
+  # Native offline generative inference is not implemented.
 
 dev_dependencies:
   flutter_test:

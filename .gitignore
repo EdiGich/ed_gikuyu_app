@@ -104,3 +104,5 @@ PHASE*_README.md
 # Build outputs
 android/
 build/
+# Private proverb review material; do not publish before clearance
+/proverb_review/

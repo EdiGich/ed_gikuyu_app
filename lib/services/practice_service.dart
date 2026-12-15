@@ -7,6 +7,8 @@ import '../lessons/lesson_data.dart';
 import '../lessons/study_content.dart';
 import '../models/practice.dart';
 import '../providers.dart';
+import '../knowledge/knowledge_index.dart';
+import '../learning/adaptive_practice.dart';
 
 /// API responses are untrusted; each question must cite exact text from a supplied slide.
 /// This is structural/source validation, not native-speaker certification.
@@ -51,6 +53,7 @@ class PracticeService {
   final LessonBundle bundle;
   final Future<String?> Function() getKey;
   final Random _random;
+  late final KnowledgeIndex _index = KnowledgeIndex(study);
   static const modelName = String.fromEnvironment('GEMINI_PRACTICE_MODEL', defaultValue: 'gemini-3.8-flash');
 
   List<StudyQuestion> localPool(String? topic) => topic == null ? study.questions : study.questionsFor(topic);
@@ -60,7 +63,7 @@ class PracticeService {
       q.options.every((v) => v.trim().isNotEmpty) && q.options.map((v) => v.toLowerCase().trim()).toSet().length == q.options.length;
   List<PracticeQuestion> _local(String? topic) {
     final pool = [...localPool(topic)]..shuffle(_random);
-    return pool.map((q) => q.asPractice('local_${q.id}')).toList();
+    return pool.map((q) => _index.practice(q, _random)).whereType<PracticeQuestion>().toList();
   }
   PracticeQuestion _fromRow(PracticeQuestionRow row) => PracticeQuestion(id: row.id, prompt: row.prompt,
     options: (jsonDecode(row.optionsJson) as List).cast<String>(), correctIndex: row.correctIndex,
@@ -131,6 +134,13 @@ class PracticeService {
 
   Future<PracticeBuild> start({required PracticeSource source, required int count, String? topic}) async {
     if (count < 1 || count > 30) throw ArgumentError('Session size must be 1–30');
+    if (source == PracticeSource.challenge) count = 5;
+    final adaptive = source == PracticeSource.challenge || source == PracticeSource.mistakes;
+    final history = adaptive ? await db.getAllPracticeSessions() : <PracticeSession>[];
+    if (source == PracticeSource.challenge) {
+      final existing = dailyChallengeFor(history, DateTime.now());
+      if (existing != null) return PracticeBuild(existing, notice: 'Today’s challenge is already saved.');
+    }
     final selected = <({PracticeQuestion q, String origin})>[];
     final used = <String>{};
     void take(Iterable<PracticeQuestion> candidates, String origin, int target) {
@@ -140,7 +150,15 @@ class PracticeService {
       }
     }
     String? notice;
-    if (source == PracticeSource.review) {
+    if (adaptive) {
+      final pool = _local(source == PracticeSource.challenge ? null : topic);
+      final byKey = {for (final q in pool) practiceIdentity(q): q};
+      final misses = latestMistakes(history, byKey.keys.toSet());
+      // Reserve up to three rounds for mistakes, and fill the challenge with
+      // fresh source-backed practice. Mistake-only mode never adds random items.
+      take(misses.map((key) => byKey[key]!), 'local', source == PracticeSource.challenge ? 3 : count);
+      if (source == PracticeSource.challenge) take(pool, 'local', count);
+    } else if (source == PracticeSource.review) {
       take(await _review(), 'review', count);
     } else if (source == PracticeSource.cached) {
       take(await _cached(), 'ai', count);
@@ -168,7 +186,7 @@ class PracticeService {
         notice = '$reason $aiCount AI, ${selected.length-aiCount} offline.';
       }
     }
-    if (selected.isEmpty) throw StateError(source == PracticeSource.review ? 'No questions are due for revision yet.' : source == PracticeSource.cached ? 'No saved AI questions yet. Generate a session first.' : 'No questions available for this topic. Select another topic or all topics.');
+    if (selected.isEmpty) throw StateError(source == PracticeSource.mistakes ? 'No outstanding source-backed mistakes in this selection. Try ordinary practice first.' : source == PracticeSource.review ? 'No questions are due for revision yet.' : source == PracticeSource.cached ? 'No saved AI questions yet. Generate a session first.' : 'No questions available for this topic. Select another topic or all topics.');
     if (selected.length < count) {
       final prefix = notice == null ? '' : '$notice ';
       notice = '${prefix}Only ${selected.length} distinct questions are available; the session length has been adjusted.';

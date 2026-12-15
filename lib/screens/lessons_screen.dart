@@ -34,34 +34,34 @@ class LessonsScreen extends ConsumerWidget {
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
               Row(mainAxisAlignment: MainAxisAlignment.spaceBetween, children: [
                 const Eyebrow('Overall progress'),
-                Text('$learned of $total topics', style: const TextStyle(color: AppColors.muted, fontSize: 13)),
+                Text('$learned of $total topics', style:  TextStyle(color: AppColors.adapt(context, AppColors.muted), fontSize: 13)),
               ]),
               const SizedBox(height: 12),
               AppProgressBar(total == 0 ? 0 : learned / total),
             ]),
           ),
           const SizedBox(height: 12),
-          SurfaceCard(onTap: () => Navigator.push(context, MaterialPageRoute<void>(builder: (_) => const GrammarReferenceScreen())), child: const Row(children: [
-            Icon(Icons.menu_book, color: AppColors.green), SizedBox(width: 12), Expanded(child: Text('Search the complete offline grammar')), Icon(Icons.chevron_right),
+          SurfaceCard(onTap: () => Navigator.push(context, MaterialPageRoute<void>(builder: (_) => const GrammarReferenceScreen())), child:  Row(children: [
+            Icon(Icons.menu_book, color: AppColors.foreground(context, AppColors.green)), SizedBox(width: 12), Expanded(child: Text('Search the offline learning reference')), Icon(Icons.chevron_right),
           ])),
           const SizedBox(height: 24),
           _PathView(chapters: list, done: done, currentIndex: current),
           const SizedBox(height: 8),
           Material(
-            color: AppColors.greenTint,
+            color: AppColors.adapt(context, AppColors.greenTint),
             borderRadius: BorderRadius.circular(20),
             child: InkWell(
               borderRadius: BorderRadius.circular(20),
               onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const OfflinePacksScreen())),
-              child: const Padding(
+              child:  Padding(
                 padding: EdgeInsets.all(18),
                 child: Row(children: [
-                  Icon(Icons.download_outlined, color: AppColors.green),
+                  Icon(Icons.download_outlined, color: AppColors.foreground(context, AppColors.green)),
                   SizedBox(width: 14),
                   Expanded(
                     child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                      Text('Take lessons with you.', style: TextStyle(fontWeight: FontWeight.w700, color: AppColors.ink)),
-                      Text('Optional flashcard packs; grammar lessons are already offline.', style: TextStyle(color: AppColors.muted, fontSize: 13)),
+                      Text('Take lessons with you.', style: TextStyle(fontWeight: FontWeight.w700, color: AppColors.adapt(context, AppColors.ink))),
+                      Text('Optional flashcard packs; grammar lessons are already offline.', style: TextStyle(color: AppColors.adapt(context, AppColors.muted), fontSize: 13)),
                     ]),
                   ),
                 ]),
@@ -101,6 +101,7 @@ class _PathView extends StatelessWidget {
               child: CustomPaint(
                 painter: _PathPainter(
                   centres: centres,
+                  track: AppColors.adapt(context, AppColors.line),
                   completed: [for (final ch in chapters) ch.isComplete(done)],
                 ),
               ),
@@ -126,9 +127,10 @@ class _PathView extends StatelessWidget {
             painter: _RingPainter(
               ch.progress(done),
               complete ? AppColors.green : AppColors.terracotta,
+              track: AppColors.adapt(context, AppColors.line),
               stroke: 6,
             ),
-            child: Center(child: _nodeFace(ch, complete: complete, isCurrent: isCurrent)),
+            child: Center(child: _nodeFace(context, ch, complete: complete, isCurrent: isCurrent)),
           ),
         ),
       ),
@@ -144,13 +146,13 @@ class _PathView extends StatelessWidget {
           onTap: open,
           child: Container(
             padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
-            decoration: BoxDecoration(color: AppColors.bg, borderRadius: BorderRadius.circular(12)),
+            decoration: BoxDecoration(color: AppColors.adapt(context, AppColors.bg), borderRadius: BorderRadius.circular(12)),
             child: Column(children: [
               Text(ch.friendlyTitle,
                   textAlign: TextAlign.center, maxLines: 2, overflow: TextOverflow.ellipsis,
                   style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 14.5, height: 1.3)),
               Text('${ch.topics.length} topics · ${ch.level}',
-                  textAlign: TextAlign.center, style: const TextStyle(color: AppColors.muted, fontSize: 12)),
+                  textAlign: TextAlign.center, style:  TextStyle(color: AppColors.adapt(context, AppColors.muted), fontSize: 12)),
             ]),
           ),
         ),
@@ -158,20 +160,20 @@ class _PathView extends StatelessWidget {
     ];
   }
 
-  Widget _nodeFace(PathChapter ch, {required bool complete, required bool isCurrent}) {
-    final fg = complete || isCurrent ? Colors.white : AppColors.ink.withValues(alpha: .78);
+  Widget _nodeFace(BuildContext context, PathChapter ch, {required bool complete, required bool isCurrent}) {
+    final fg = complete || isCurrent ? Colors.white : AppColors.adapt(context, AppColors.ink).withValues(alpha: .78);
     final colors = complete
         ? const [Color(0xFF3A7357), AppColors.green]
         : isCurrent
             ? const [Color(0xFFD9704F), AppColors.terracotta]
-            : const [Colors.white, AppColors.surface];
+            : [AppColors.adapt(context, AppColors.bg), AppColors.adapt(context, AppColors.surface)];
     return Stack(clipBehavior: Clip.none, children: [
       Container(
         width: _node, height: _node,
         decoration: BoxDecoration(
           shape: BoxShape.circle,
           gradient: LinearGradient(begin: Alignment.topLeft, end: Alignment.bottomRight, colors: colors),
-          border: Border.all(color: complete || isCurrent ? Colors.transparent : AppColors.line, width: 1.5),
+          border: Border.all(color: complete || isCurrent ? Colors.transparent : AppColors.adapt(context, AppColors.line), width: 1.5),
           boxShadow: isCurrent
               ? [BoxShadow(color: AppColors.terracotta.withValues(alpha: .38), blurRadius: 18, spreadRadius: 1)]
               : null,
@@ -184,14 +186,14 @@ class _PathView extends StatelessWidget {
           width: 26, height: 26, alignment: Alignment.center,
           decoration: BoxDecoration(
             shape: BoxShape.circle,
-            color: complete ? AppColors.green : Colors.white,
-            border: Border.all(color: complete ? Colors.white : AppColors.line, width: 2),
+            color: complete ? AppColors.green : AppColors.adapt(context, AppColors.bg),
+            border: Border.all(color: complete ? Colors.white : AppColors.adapt(context, AppColors.line), width: 2),
           ),
           child: complete
               ? const Icon(Icons.check_rounded, size: 15, color: Colors.white)
               : Text('${ch.number}',
                   style: TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, height: 1.1,
-                      color: isCurrent ? AppColors.terracotta : AppColors.ink)),
+                      color: isCurrent ? AppColors.foreground(context, AppColors.terracotta) : AppColors.adapt(context, AppColors.ink))),
         ),
       ),
     ]);
@@ -200,7 +202,8 @@ class _PathView extends StatelessWidget {
 
 /// Dashed curve joining consecutive nodes. Solid and green once the earlier chapter is complete.
 class _PathPainter extends CustomPainter {
-  _PathPainter({required this.centres, required this.completed});
+  _PathPainter({required this.centres, required this.completed, required this.track});
+  final Color track;
   final List<Offset> centres;
   final List<bool> completed;
 
@@ -215,7 +218,7 @@ class _PathPainter extends CustomPainter {
         ..style = PaintingStyle.stroke
         ..strokeWidth = 4
         ..strokeCap = StrokeCap.round
-        ..color = completed[i] ? AppColors.green.withValues(alpha: .5) : AppColors.line;
+        ..color = completed[i] ? AppColors.green.withValues(alpha: .5) : track;
       for (final PathMetric m in path.computeMetrics()) {
         var d = 0.0;
         while (d < m.length) {
@@ -227,11 +230,12 @@ class _PathPainter extends CustomPainter {
   }
 
   @override
-  bool shouldRepaint(covariant _PathPainter old) => old.completed.toString() != completed.toString() || old.centres != centres;
+  bool shouldRepaint(covariant _PathPainter old) => old.completed.toString() != completed.toString() || old.centres != centres || old.track != track;
 }
 
 class _RingPainter extends CustomPainter {
-  _RingPainter(this.value, this.color, {this.stroke = 5.0});
+  _RingPainter(this.value, this.color, {this.stroke = 5.0, this.track = AppColors.line});
+  final Color track;
   final double value;
   final Color color;
   final double stroke;
@@ -240,10 +244,10 @@ class _RingPainter extends CustomPainter {
   void paint(Canvas canvas, Size size) {
     final rect = Offset(stroke / 2, stroke / 2) & Size(size.width - stroke, size.height - stroke);
     final p = Paint()..style = PaintingStyle.stroke..strokeWidth = stroke..strokeCap = StrokeCap.round;
-    canvas.drawArc(rect, 0, math.pi * 2, false, p..color = AppColors.line);
+    canvas.drawArc(rect, 0, math.pi * 2, false, p..color = track);
     if (value > 0) canvas.drawArc(rect, -math.pi / 2, math.pi * 2 * value, false, p..color = color);
   }
 
   @override
-  bool shouldRepaint(_RingPainter old) => old.value != value || old.color != color || old.stroke != stroke;
+  bool shouldRepaint(_RingPainter old) => old.value != value || old.color != color || old.stroke != stroke || old.track != track;
 }

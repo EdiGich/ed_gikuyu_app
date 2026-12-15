@@ -162,7 +162,7 @@ class _TutorScreenState extends ConsumerState<TutorScreen> {
     return Column(children: [
       Padding(padding: const EdgeInsets.fromLTRB(16, 12, 12, 0), child: Row(children: [
         Expanded(child: Text('Mũrutani', style: Theme.of(context).textTheme.headlineMedium)),
-        IconButton(tooltip: 'Gemini API settings', onPressed: _busy ? null : _settings, icon: const Icon(Icons.settings_outlined)),
+        IconButton(tooltip: 'AI provider settings', onPressed: _busy ? null : _settings, icon: const Icon(Icons.settings_outlined)),
         IconButton(tooltip: 'Clear conversation', onPressed: _busy || _loading ? null : _clear, icon: const Icon(Icons.delete_outline)),
       ])),
       Padding(padding: const EdgeInsets.symmetric(horizontal: 16), child: Wrap(spacing: 12, crossAxisAlignment: WrapCrossAlignment.center, children: [
@@ -171,12 +171,13 @@ class _TutorScreenState extends ConsumerState<TutorScreen> {
         DropdownButton<EngineMode>(value: engineMode, onChanged: _busy ? null : (v) { if (v != null) ref.read(engineModeProvider.notifier).state = v; }, items: const [
           DropdownMenuItem(value: EngineMode.auto, child: Text('Auto')),
           DropdownMenuItem(value: EngineMode.cloud, child: Text('Gemini')),
+          DropdownMenuItem(value: EngineMode.openai, child: Text('OpenAI')),
           DropdownMenuItem(value: EngineMode.offline, child: Text('Offline reference')),
         ]),
       ])),
       Padding(padding: const EdgeInsets.fromLTRB(16, 0, 16, 8), child: Align(alignment: Alignment.centerLeft, child: Text(
-        offline ? 'Local grammar search · no AI inference' : 'Gemini · personal key · local grammar context',
-        style: const TextStyle(color: AppColors.muted, fontSize: 12)))),
+        offline ? 'Local grammar search · no AI inference' : '${engineMode == EngineMode.openai ? 'OpenAI' : 'Gemini'} · personal key · local grammar context',
+        style:  TextStyle(color: AppColors.adapt(context, AppColors.muted), fontSize: 12)))),
       if (draft != null) Padding(padding: const EdgeInsets.fromLTRB(16,0,16,8),child: SurfaceCard(child: Column(crossAxisAlignment: CrossAxisAlignment.start,children: [
         const Text('From your learning session',style: TextStyle(fontWeight: FontWeight.bold)),
         Text(draft.question,maxLines:3,overflow:TextOverflow.ellipsis),
@@ -193,9 +194,9 @@ class _TutorScreenState extends ConsumerState<TutorScreen> {
           },child: const Text('Use question')),
           TextButton(onPressed:()=>ref.read(tutorDraftProvider.notifier).state=null,child:const Text('Dismiss')),
         ]),
-        const Text('Edit before sending. No API request has been made.',style:TextStyle(fontSize:12,color:AppColors.muted)),
+         Text('Edit before sending. No API request has been made.',style:TextStyle(fontSize:12,color:AppColors.adapt(context, AppColors.muted))),
       ]))),
-      if (_historyWarning != null) Padding(padding: const EdgeInsets.symmetric(horizontal: 16), child: Text(_historyWarning!, style: const TextStyle(color: AppColors.terracotta))),
+      if (_historyWarning != null) Padding(padding: const EdgeInsets.symmetric(horizontal: 16), child: Text(_historyWarning!, style:  TextStyle(color: AppColors.foreground(context, AppColors.terracotta)))),
       Expanded(child: _loading ? const Center(child: CircularProgressIndicator()) : ListView(
         controller: _scroll, padding: const EdgeInsets.fromLTRB(16, 8, 16, 12), children: [
           if (_turns.isEmpty && _pendingQuestion == null) _welcome(),
@@ -207,17 +208,17 @@ class _TutorScreenState extends ConsumerState<TutorScreen> {
             _question(_pendingQuestion!, _mode),
             const Padding(padding: EdgeInsets.all(16), child: Row(children: [SizedBox(width: 20, height: 20, child: CircularProgressIndicator(strokeWidth: 2)), SizedBox(width: 12), Expanded(child: Text('Preparing learning content…'))])),
           ],
-          if (_error != null) Container(padding: const EdgeInsets.all(12), decoration: BoxDecoration(color: AppColors.roseTint, borderRadius: BorderRadius.circular(12)), child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          if (_error != null) Container(padding: const EdgeInsets.all(12), decoration: BoxDecoration(color: AppColors.adapt(context, AppColors.roseTint), borderRadius: BorderRadius.circular(12)), child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             Text(_error!), Wrap(spacing: 8, children: [TextButton(onPressed: _busy ? null : _settings, child: const Text('Settings')), TextButton(onPressed: _busy ? null : () => _send(referenceOnly: true), child: const Text('Search offline'))]),
           ])),
         ],
       )),
-      Container(padding: const EdgeInsets.fromLTRB(16, 6, 16, 8), decoration: const BoxDecoration(color: AppColors.bg, border: Border(top: BorderSide(color: AppColors.line))), child: Column(children: [
+      Container(padding: const EdgeInsets.fromLTRB(16, 6, 16, 8), decoration:  BoxDecoration(color: AppColors.adapt(context, AppColors.bg), border: Border(top: BorderSide(color: AppColors.adapt(context, AppColors.line)))), child: Column(children: [
         Align(alignment: Alignment.centerLeft, child: SingleChildScrollView(scrollDirection: Axis.horizontal, child: DiacriticBar(controller: _ctrl))),
         const SizedBox(height: 6),
         Row(crossAxisAlignment: CrossAxisAlignment.end, children: [
           Expanded(child: TextField(controller: _ctrl, enabled: !_busy && !_loading, minLines: 1, maxLines: 4, maxLength: GeminiTutorEngine.maxQuestionChars,
-            decoration: InputDecoration(counterText: '', hintText: 'Ask in Gĩkũyũ, English or Kiswahili', filled: true, fillColor: AppColors.surface, border: OutlineInputBorder(borderRadius: BorderRadius.circular(16), borderSide: BorderSide.none)))),
+            decoration: InputDecoration(counterText: '', hintText: 'Ask in Gĩkũyũ, English or Kiswahili', filled: true, fillColor: AppColors.adapt(context, AppColors.surface), border: OutlineInputBorder(borderRadius: BorderRadius.circular(16), borderSide: BorderSide.none)))),
           const SizedBox(width: 8),
           IconButton.filled(tooltip: 'Send question', onPressed: _busy || _loading ? null : () => _send(), icon: const Icon(Icons.arrow_upward)),
         ]),
@@ -247,9 +248,9 @@ class _TutorScreenState extends ConsumerState<TutorScreen> {
     if (content.isEmpty) return const SizedBox.shrink();
     return Padding(padding: const EdgeInsets.only(top: 10), child: Container(
       width: double.infinity, padding: const EdgeInsets.all(12),
-      decoration: BoxDecoration(color: tint ?? AppColors.bg, borderRadius: BorderRadius.circular(10)),
+      decoration: BoxDecoration(color: tint ?? AppColors.adapt(context, AppColors.bg), borderRadius: BorderRadius.circular(10)),
       child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-        Text(label, style: const TextStyle(color: AppColors.muted, fontWeight: FontWeight.w600, fontSize: 12)),
+        Text(label, style:  TextStyle(color: AppColors.adapt(context, AppColors.muted), fontWeight: FontWeight.w600, fontSize: 12)),
         const SizedBox(height: 4), SelectableText(content, style: const TextStyle(height: 1.45, fontSize: 15)),
       ]),
     ));
@@ -264,41 +265,40 @@ class _TutorScreenState extends ConsumerState<TutorScreen> {
   Widget _answer(TutorTurn turn) {
     final r = turn.response;
     return Container(margin: const EdgeInsets.only(bottom: 16), padding: const EdgeInsets.all(14),
-      decoration: BoxDecoration(color: AppColors.surface, borderRadius: BorderRadius.circular(18)),
+      decoration: BoxDecoration(color: AppColors.adapt(context, AppColors.surface), borderRadius: BorderRadius.circular(18)),
       child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-        Text(r.offlineReference ? 'OFFLINE GRAMMAR' : 'MŨRUTANI · GEMINI', style: const TextStyle(color: AppColors.green, fontWeight: FontWeight.w600, fontSize: 12)),
+        Text(r.offlineReference ? 'OFFLINE GRAMMAR' : (r.model.startsWith('openai:') ? 'MŨRUTANI · OPENAI' : 'MŨRUTANI · GEMINI'), style:  TextStyle(color: AppColors.foreground(context, AppColors.green), fontWeight: FontWeight.w600, fontSize: 12)),
         const SizedBox(height: 8),
         Text(r.title.isEmpty ? 'Learning response' : r.title, style: Theme.of(context).textTheme.titleLarge),
-        if (r.notice.isNotEmpty) _section('Service notice', r.notice, tint: AppColors.roseTint),
-        if (r.replyKikuyu.isNotEmpty) _section('Gĩkũyũ', r.replyKikuyu, tint: AppColors.greenTint),
+        if (r.notice.isNotEmpty) _section('Service notice', r.notice, tint: AppColors.adapt(context, AppColors.roseTint)),
+        if (r.replyKikuyu.isNotEmpty) _section('Gĩkũyũ', r.replyKikuyu, tint: AppColors.adapt(context, AppColors.greenTint)),
         _section('English translation', r.englishTranslation),
         _section('Kiswahili translation', r.swahiliTranslation),
         _section(r.offlineReference ? 'How to use these passages' : 'Explanation', r.explanation),
-        _section('Correction', r.correction, tint: AppColors.roseTint),
-        _section('Grammar rule', r.grammarTip, tint: AppColors.greenTint),
+        _section('Correction', r.correction, tint: AppColors.adapt(context, AppColors.roseTint)),
+        _section('Grammar rule', r.grammarTip, tint: AppColors.adapt(context, AppColors.greenTint)),
         if (r.examples.isNotEmpty) ...[
           const SizedBox(height: 12), Text('Worked examples', style: Theme.of(context).textTheme.titleMedium),
-          for (final e in r.examples) _section(e.kikuyu, [e.english, if(e.swahili.isNotEmpty) 'Kiswahili: ${e.swahili}', e.note].where((s) => s.isNotEmpty).join('\n'), tint: AppColors.bg),
+          for (final e in r.examples) _section(e.kikuyu, [e.english, if(e.swahili.isNotEmpty) 'Kiswahili: ${e.swahili}', e.note].where((s) => s.isNotEmpty).join('\n'), tint: AppColors.adapt(context, AppColors.bg)),
         ],
         if (r.wordBreakdown.isNotEmpty) ...[
           const SizedBox(height: 12), Text('Word breakdown', style: Theme.of(context).textTheme.titleMedium),
           for (final w in r.wordBreakdown) Padding(padding: const EdgeInsets.symmetric(vertical: 5), child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Expanded(flex: 2, child: SelectableText(w.form, style: const TextStyle(fontWeight: FontWeight.w600, color: AppColors.green))),
+            Expanded(flex: 2, child: SelectableText(w.form, style:  TextStyle(fontWeight: FontWeight.w600, color: AppColors.foreground(context, AppColors.green)))),
             const SizedBox(width: 12), Expanded(flex: 3, child: SelectableText(w.meaning)),
           ])),
         ],
         _section('Pronunciation guidance (not audio)', r.pronunciationGuide),
-        _section('Uncertainty / limitations', r.uncertainty, tint: AppColors.roseTint),
+        _section('Uncertainty / limitations', r.uncertainty, tint: AppColors.adapt(context, AppColors.roseTint)),
         const SizedBox(height: 12),
-        if (!r.offlineReference) Text(r.citations.isEmpty ? 'AI explanation · No validated grammar quotation. Verify language usage.' : 'AI explanation · Quotations checked against the grammar; interpretations and generated examples are not independently verified.', style: const TextStyle(color: AppColors.muted, fontSize: 12)),
+        if (!r.offlineReference) Text(r.citations.isEmpty ? 'AI explanation · No validated grammar quotation. Verify language usage.' : 'AI explanation · Quotations checked against the grammar; interpretations and generated examples are not independently verified.', style:  TextStyle(color: AppColors.adapt(context, AppColors.muted), fontSize: 12)),
         if (r.citations.isNotEmpty) ...[
           const SizedBox(height: 8), Text('Grammar sources', style: Theme.of(context).textTheme.titleMedium),
-          for (final citation in r.citations) Padding(padding: const EdgeInsets.only(top: 8), child: Container(padding: const EdgeInsets.all(10), decoration: BoxDecoration(color: AppColors.bg, borderRadius: BorderRadius.circular(10)), child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Text('${citation.lessonId} · ${citation.title}', style: const TextStyle(fontWeight: FontWeight.w600)),
-            Text(citation.sourceLabel, style: const TextStyle(color: AppColors.muted, fontSize: 12)),
-            const SizedBox(height: 6), SelectableText(citation.quote),
-            TextButton.icon(onPressed: () => _openSource(citation), icon: const Icon(Icons.menu_book_outlined), label: const Text('Open source slide')),
-            if (_canPractise(citation)) TextButton.icon(onPressed: _busy ? null : () => Navigator.push(context,MaterialPageRoute<void>(builder:(_)=>PracticeScreen(topicId:citation.lessonId,standalone:true))),icon:const Icon(Icons.bolt_outlined),label:const Text('Practise cited topic offline')),
+          for (final citation in r.citations) Padding(padding: const EdgeInsets.only(top: 8), child: Container(padding: const EdgeInsets.all(10), decoration: BoxDecoration(color: AppColors.adapt(context, AppColors.bg), borderRadius: BorderRadius.circular(10)), child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Text(citation.title, style: const TextStyle(fontWeight: FontWeight.w600)),
+            ExpansionTile(title: const Text('Supporting excerpt'), children: [SelectableText(citation.quote)]),
+            TextButton.icon(onPressed: () => _openSource(citation), icon: const Icon(Icons.menu_book_outlined), label: const Text('Open lesson')),
+            if (_canPractise(citation)) TextButton.icon(onPressed: _busy ? null : () => Navigator.push(context,MaterialPageRoute<void>(builder:(_)=>PracticeScreen(topicId:citation.lessonId,standalone:true))),icon:const Icon(Icons.bolt_outlined),label:const Text('Practise topic offline')),
           ]))),
         ],
         _section('Your next step', r.followUpQuestion),

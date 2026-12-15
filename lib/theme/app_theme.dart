@@ -11,7 +11,6 @@ class AppColors {
   static const muted = Color(0xFF7A6B60);
   static const line = Color(0xFFE6DCCF);
   static const gold = Color(0xFFE2A21F);
-  static const neonGreen = Color(0xFF00FF7F);
 
   /// Map the legacy light palette to readable dark surfaces. Accent fills stay
   /// dark enough for white text; foreground accents use [foreground].
@@ -25,7 +24,6 @@ class AppColors {
       AppColors.ink => const Color(0xFFF1E9DF),
       AppColors.muted => const Color(0xFFBFB4A7),
       AppColors.line => const Color(0xFF526057),
-      AppColors.neonGreen => const Color(0xFF00CC6A),
       _ => color,
     };
   }
@@ -46,11 +44,14 @@ const _ipaFallbacks = [
 ];
 
 class AppTheme {
-  static ThemeData light() {
+  static ThemeData light() => _build(Brightness.light);
+  static ThemeData dark() => _build(Brightness.dark);
+  static ThemeData _build(Brightness brightness) {
+    final dark = brightness == Brightness.dark;
     // height 1.35 so the tildes on ĩ / ũ never clip.
-    final base = ThemeData.light().textTheme.apply(
-      bodyColor: AppColors.ink,
-      displayColor: AppColors.ink,
+    final base = ThemeData(brightness: brightness).textTheme.apply(
+      bodyColor: dark ? const Color(0xFFF1E9DF) : AppColors.ink,
+      displayColor: dark ? const Color(0xFFF1E9DF) : AppColors.ink,
     );
     final text = base.copyWith(
       headlineMedium: base.headlineMedium?.copyWith(fontWeight: FontWeight.w700, height: 1.35, fontFamilyFallback: _ipaFallbacks),
@@ -63,45 +64,19 @@ class AppTheme {
     );
     return ThemeData(
       useMaterial3: true,
-      scaffoldBackgroundColor: AppColors.bg,
+      scaffoldBackgroundColor: dark ? const Color(0xFF171D19) : AppColors.bg,
       colorScheme: ColorScheme.fromSeed(
         seedColor: AppColors.terracotta,
-        primary: AppColors.terracotta,
-        secondary: AppColors.green,
-        surface: AppColors.bg,
+        brightness: brightness,
+        primary: dark ? const Color(0xFFFFAA91) : AppColors.terracotta,
+        onPrimary: dark ? const Color(0xFF382018) : Colors.white,
+        secondary: dark ? const Color(0xFFA3D5AD) : AppColors.green,
+        onSecondary: dark ? const Color(0xFF183321) : Colors.white,
+        surface: dark ? const Color(0xFF171D19) : AppColors.bg,
       ),
       textTheme: text,
-      dividerColor: AppColors.line,
-    );
-  }
-
-  static ThemeData dark() {
-    // height 1.35 so the tildes on ĩ / ũ never clip.
-    final base = ThemeData.dark().textTheme.apply(
-      bodyColor: AppColors.ink,
-      displayColor: AppColors.ink,
-    );
-    final text = base.copyWith(
-      headlineMedium: base.headlineMedium?.copyWith(fontWeight: FontWeight.w700, height: 1.35, fontFamilyFallback: _ipaFallbacks),
-      headlineSmall: base.headlineSmall?.copyWith(fontWeight: FontWeight.w700, height: 1.35, fontFamilyFallback: _ipaFallbacks),
-      titleLarge: base.titleLarge?.copyWith(fontWeight: FontWeight.w700, height: 1.35, fontFamilyFallback: _ipaFallbacks),
-      titleMedium: base.titleMedium?.copyWith(fontWeight: FontWeight.w600, height: 1.35, fontFamilyFallback: _ipaFallbacks),
-      bodyMedium: base.bodyMedium?.copyWith(height: 1.4, fontFamilyFallback: _ipaFallbacks),
-      bodyLarge: base.bodyLarge?.copyWith(height: 1.4, fontFamilyFallback: _ipaFallbacks),
-      labelLarge: base.labelLarge?.copyWith(fontFamilyFallback: _ipaFallbacks),
-    );
-    return ThemeData(
-      useMaterial3: true,
-      scaffoldBackgroundColor: const Color(0xFF171D19),
-      colorScheme: ColorScheme.fromSeed(
-        seedColor: AppColors.terracotta,
-        brightness: Brightness.dark,
-        primary: const Color(0xFFFFAA91),
-        secondary: const Color(0xFFA3D5AD),
-        surface: const Color(0xFF171D19),
-      ),
-      textTheme: text,
-      dividerColor: const Color(0xFF526057),
+      dividerColor: dark ? const Color(0xFF526057) : AppColors.line,
+      materialTapTargetSize: MaterialTapTargetSize.padded,
     );
   }
 }

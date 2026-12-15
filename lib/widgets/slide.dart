@@ -21,8 +21,8 @@ class _OptionCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final color = isCorrect ? AppColors.greenTint : (isSelected ? AppColors.terracotta.withValues(alpha: 0.1) : AppColors.surface);
-    final borderColor = isCorrect ? AppColors.green : (isSelected ? AppColors.terracotta : AppColors.line);
+    final color = isCorrect ? AppColors.adapt(context, AppColors.greenTint) : (isSelected ? AppColors.terracotta.withValues(alpha: 0.1) : AppColors.adapt(context, AppColors.surface));
+    final borderColor = isCorrect ? AppColors.green : (isSelected ? AppColors.terracotta : AppColors.adapt(context, AppColors.line));
     
     return InkWell(
       onTap: onTap,
@@ -41,12 +41,12 @@ class _OptionCard extends StatelessWidget {
               height: 36,
               alignment: Alignment.center,
               decoration: BoxDecoration(
-                color: isCorrect ? AppColors.green : AppColors.surface,
+                color: isCorrect ? AppColors.green : AppColors.adapt(context, AppColors.surface),
                 borderRadius: BorderRadius.circular(10),
               ),
               child: isCorrect
                   ? const Icon(Icons.check, color: Colors.white, size: 20)
-                  : Text('${index + 1}', style: const TextStyle(color: AppColors.muted, fontWeight: FontWeight.w600)),
+                  : Text('${index + 1}', style:  TextStyle(color: AppColors.adapt(context, AppColors.muted), fontWeight: FontWeight.w600)),
             ),
             const SizedBox(width: 14),
             Expanded(child: Text(text, style: const TextStyle(fontSize: 19, fontWeight: FontWeight.w500, height: 1.35))),
@@ -105,7 +105,7 @@ class ConceptSlide extends BaseSlideWidget {
             if (slide.title.isNotEmpty) ...[
               Text(slide.title, style: Theme.of(context).textTheme.headlineSmall?.copyWith(
                 fontWeight: FontWeight.w700,
-                color: AppColors.ink,
+                color: AppColors.adapt(context, AppColors.ink),
               )),
               const SizedBox(height: 16),
             ],
@@ -121,30 +121,32 @@ class ConceptSlide extends BaseSlideWidget {
                 child: Row(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    const Icon(Icons.school_outlined, size: 20, color: AppColors.terracotta),
+                     Icon(Icons.school_outlined, size: 20, color: AppColors.foreground(context, AppColors.terracotta)),
                     const SizedBox(width: 12),
                     Expanded(child: Text(slide.explanation!,
-                        style: const TextStyle(color: AppColors.terracotta, fontSize: 14, height: 1.5))),
+                        style:  TextStyle(color: AppColors.foreground(context, AppColors.terracotta), fontSize: 14, height: 1.5))),
                   ],
                 ),
               ),
+            ],
             if (slide.swahiliTranslation != null) ...[
               const SizedBox(height: 12),
               Container(
                 padding: const EdgeInsets.all(12),
                 decoration: BoxDecoration(
-                  color: AppColors.surface,
+                  color: AppColors.adapt(context, AppColors.surface),
                   borderRadius: BorderRadius.circular(12),
                 ),
                 child: Row(
                   children: [
-                    const Icon(Icons.translate_outlined, size: 20, color: AppColors.muted),
+                     Icon(Icons.translate_outlined, size: 20, color: AppColors.adapt(context, AppColors.muted)),
                     const SizedBox(width: 8),
                     Expanded(child: Text(slide.swahiliTranslation!,
-                        style: const TextStyle(color: AppColors.muted, fontSize: 14, height: 1.4))),
+                        style:  TextStyle(color: AppColors.adapt(context, AppColors.muted), fontSize: 14, height: 1.4))),
                   ],
                 ),
               ),
+            ],
             const SizedBox(height: 32),
             Row(
               children: [
@@ -155,10 +157,11 @@ class ConceptSlide extends BaseSlideWidget {
                     label: const Text('Back'),
                     style: OutlinedButton.styleFrom(
                       padding: const EdgeInsets.symmetric(vertical: 16),
-                      side: const BorderSide(color: AppColors.terracotta),
+                      side:  BorderSide(color: AppColors.foreground(context, AppColors.terracotta)),
                       shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
                     ),
                   ),
+                ),
                 const SizedBox(width: 16),
                 Expanded(
                   child: FilledButton.icon(
@@ -166,7 +169,7 @@ class ConceptSlide extends BaseSlideWidget {
                     icon: const Icon(Icons.arrow_forward),
                     label: const Text('Next'),
                     style: FilledButton.styleFrom(
-                      backgroundColor: AppColors.terracotta,
+                      backgroundColor: AppColors.terracotta, foregroundColor: Colors.white,
                       padding: const EdgeInsets.symmetric(vertical: 16),
                       shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
                     ),
@@ -175,6 +178,7 @@ class ConceptSlide extends BaseSlideWidget {
               ],
             ),
           ],
+        ),
       );
 }
 
@@ -205,7 +209,7 @@ class DrillSlide extends ConsumerWidget {
               children: [
                 if (slide.title.isNotEmpty) ...[
                   Text(slide.title, style: Theme.of(context).textTheme.headlineSmall?.copyWith(
-                    fontWeight: FontWeight.w700, color: AppColors.ink)),
+                    fontWeight: FontWeight.w700, color: AppColors.adapt(context, AppColors.ink))),
                   const SizedBox(height: 24),
                 ],
                 _MarkdownBody(content: slide.contentMarkdown),
@@ -239,10 +243,11 @@ class DrillSlide extends ConsumerWidget {
                   label: const Text('Back'),
                   style: OutlinedButton.styleFrom(
                     padding: const EdgeInsets.symmetric(vertical: 16),
-                    side: const BorderSide(color: AppColors.terracotta),
+                    side:  BorderSide(color: AppColors.foreground(context, AppColors.terracotta)),
                     shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
                   ),
                 ),
+              ),
               const SizedBox(width: 16),
               Expanded(
                 child: FilledButton.icon(
@@ -250,7 +255,7 @@ class DrillSlide extends ConsumerWidget {
                   icon: const Icon(Icons.arrow_forward),
                   label: const Text('Next'),
                   style: FilledButton.styleFrom(
-                    backgroundColor: AppColors.terracotta,
+                    backgroundColor: AppColors.terracotta, foregroundColor: Colors.white,
                     padding: const EdgeInsets.symmetric(vertical: 16),
                     shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
                   ),
@@ -290,7 +295,7 @@ class MinimalPairSlide extends ConsumerWidget {
                 children: [
                   if (slide.title.isNotEmpty) ...[
                     Text(slide.title, style: Theme.of(context).textTheme.headlineSmall?.copyWith(
-                      fontWeight: FontWeight.w700, color: AppColors.ink)),
+                      fontWeight: FontWeight.w700, color: AppColors.adapt(context, AppColors.ink))),
                     const SizedBox(height: 24),
                   ],
                   _MarkdownBody(content: slide.contentMarkdown),
@@ -324,10 +329,11 @@ class MinimalPairSlide extends ConsumerWidget {
                     label: const Text('Back'),
                     style: OutlinedButton.styleFrom(
                       padding: const EdgeInsets.symmetric(vertical: 16),
-                      side: const BorderSide(color: AppColors.terracotta),
+                      side:  BorderSide(color: AppColors.foreground(context, AppColors.terracotta)),
                       shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
                     ),
                   ),
+                ),
                 const SizedBox(width: 16),
                 Expanded(
                   child: FilledButton.icon(
@@ -335,7 +341,7 @@ class MinimalPairSlide extends ConsumerWidget {
                     icon: const Icon(Icons.arrow_forward),
                     label: const Text('Next'),
                     style: FilledButton.styleFrom(
-                      backgroundColor: AppColors.terracotta,
+                      backgroundColor: AppColors.terracotta, foregroundColor: Colors.white,
                       padding: const EdgeInsets.symmetric(vertical: 16),
                       shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
                     ),
@@ -374,7 +380,7 @@ class ClozeSlide extends ConsumerWidget {
                 children: [
                   if (slide.title.isNotEmpty) ...[
                     Text(slide.title, style: Theme.of(context).textTheme.headlineSmall?.copyWith(
-                      fontWeight: FontWeight.w700, color: AppColors.ink)),
+                      fontWeight: FontWeight.w700, color: AppColors.adapt(context, AppColors.ink))),
                     const SizedBox(height: 24),
                   ],
                   _MarkdownBody(content: slide.contentMarkdown),
@@ -396,10 +402,11 @@ class ClozeSlide extends ConsumerWidget {
                     label: const Text('Back'),
                     style: OutlinedButton.styleFrom(
                       padding: const EdgeInsets.symmetric(vertical: 16),
-                      side: const BorderSide(color: AppColors.terracotta),
+                      side:  BorderSide(color: AppColors.foreground(context, AppColors.terracotta)),
                       shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
                     ),
                   ),
+                ),
                 const SizedBox(width: 16),
                 Expanded(
                   child: FilledButton.icon(
@@ -407,7 +414,7 @@ class ClozeSlide extends ConsumerWidget {
                     icon: const Icon(Icons.arrow_forward),
                     label: const Text('Next'),
                     style: FilledButton.styleFrom(
-                      backgroundColor: AppColors.terracotta,
+                      backgroundColor: AppColors.terracotta, foregroundColor: Colors.white,
                       padding: const EdgeInsets.symmetric(vertical: 16),
                       shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
                     ),
@@ -446,10 +453,10 @@ class CulturalSlide extends ConsumerWidget {
                 children: [
                   if (slide.title.isNotEmpty) ...[
                     Row(children: [
-                      const Icon(Icons.auto_awesome, color: AppColors.terracotta, size: 24),
+                       Icon(Icons.auto_awesome, color: AppColors.foreground(context, AppColors.terracotta), size: 24),
                       const SizedBox(width: 8),
                       Text(slide.title, style: Theme.of(context).textTheme.headlineSmall?.copyWith(
-                        fontWeight: FontWeight.w700, color: AppColors.ink)),
+                        fontWeight: FontWeight.w700, color: AppColors.adapt(context, AppColors.ink))),
                     ]),
                     const SizedBox(height: 24),
                   ],
@@ -468,24 +475,25 @@ class CulturalSlide extends ConsumerWidget {
                           const Icon(Icons.auto_awesome, size: 20, color: AppColors.gold),
                           const SizedBox(width: 12),
                           Expanded(child: Text(slide.explanation!,
-                              style: const TextStyle(color: AppColors.ink, fontSize: 14, height: 1.5))),
+                              style:  TextStyle(color: AppColors.adapt(context, AppColors.ink), fontSize: 14, height: 1.5))),
                         ],
                       ),
                     ),
+                  ],
                   if (slide.swahiliTranslation != null) ...[
                     const SizedBox(height: 12),
                     Container(
                       padding: const EdgeInsets.all(12),
                       decoration: BoxDecoration(
-                        color: AppColors.surface,
+                        color: AppColors.adapt(context, AppColors.surface),
                         borderRadius: BorderRadius.circular(12),
                       ),
                       child: Row(
                         children: [
-                          const Icon(Icons.translate_outlined, size: 20, color: AppColors.muted),
+                           Icon(Icons.translate_outlined, size: 20, color: AppColors.adapt(context, AppColors.muted)),
                           const SizedBox(width: 8),
                           Expanded(child: Text(slide.swahiliTranslation!,
-                              style: const TextStyle(color: AppColors.muted, fontSize: 14, height: 1.4))),
+                              style:  TextStyle(color: AppColors.adapt(context, AppColors.muted), fontSize: 14, height: 1.4))),
                         ],
                       ),
                     ),
@@ -506,10 +514,11 @@ class CulturalSlide extends ConsumerWidget {
                     label: const Text('Back'),
                     style: OutlinedButton.styleFrom(
                       padding: const EdgeInsets.symmetric(vertical: 16),
-                      side: const BorderSide(color: AppColors.terracotta),
+                      side:  BorderSide(color: AppColors.foreground(context, AppColors.terracotta)),
                       shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
                     ),
                   ),
+                ),
                 const SizedBox(width: 16),
                 Expanded(
                   child: FilledButton.icon(
@@ -517,7 +526,7 @@ class CulturalSlide extends ConsumerWidget {
                     icon: const Icon(Icons.arrow_forward),
                     label: const Text('Next'),
                     style: FilledButton.styleFrom(
-                      backgroundColor: AppColors.terracotta,
+                      backgroundColor: AppColors.terracotta, foregroundColor: Colors.white,
                       padding: const EdgeInsets.symmetric(vertical: 16),
                       shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
                     ),
@@ -556,7 +565,7 @@ class ReviewSlide extends ConsumerWidget {
                 children: [
                   if (slide.title.isNotEmpty) ...[
                     Text(slide.title, style: Theme.of(context).textTheme.headlineSmall?.copyWith(
-                      fontWeight: FontWeight.w700, color: AppColors.ink)),
+                      fontWeight: FontWeight.w700, color: AppColors.adapt(context, AppColors.ink))),
                     const SizedBox(height: 24),
                   ],
                   _MarkdownBody(content: slide.contentMarkdown),
@@ -576,10 +585,11 @@ class ReviewSlide extends ConsumerWidget {
                     label: const Text('Back'),
                     style: OutlinedButton.styleFrom(
                       padding: const EdgeInsets.symmetric(vertical: 16),
-                      side: const BorderSide(color: AppColors.terracotta),
+                      side:  BorderSide(color: AppColors.foreground(context, AppColors.terracotta)),
                       shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
                     ),
                   ),
+                ),
                 const SizedBox(width: 16),
                 Expanded(
                   child: FilledButton.icon(
@@ -587,7 +597,7 @@ class ReviewSlide extends ConsumerWidget {
                     icon: const Icon(Icons.arrow_forward),
                     label: const Text('Next'),
                     style: FilledButton.styleFrom(
-                      backgroundColor: AppColors.terracotta,
+                      backgroundColor: AppColors.terracotta, foregroundColor: Colors.white,
                       padding: const EdgeInsets.symmetric(vertical: 16),
                       shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
                     ),

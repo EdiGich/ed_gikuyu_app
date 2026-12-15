@@ -29,6 +29,8 @@ class AboutSourcesScreen extends StatelessWidget {
       const SizedBox(height: 12),
       _Credit(title: 'Traditional proverb research collection',
         description: 'African Manners, Gikuyu Proverbs (1000 in Total), 2012. Additional research reference for the proposed collection; original traditional knowledge belongs to the Agĩkũyũ community. Individual provenance for the original app collection was not recorded.', url: proverbCollection),
+      const SizedBox(height: 12),
+      _Credit(title: 'Spotify · Gĩkũyũ gospel songs', description: 'External song searches by title and performing artist. Music and recordings remain with their respective rights holders. No lyrics or audio are bundled, and no endorsement or affiliation is implied.', url: 'https://open.spotify.com/'),
       const SizedBox(height: 16),
       const Text('With respect and gratitude to the Agĩkũyũ community, language speakers, elders and researchers who preserve and share Gĩkũyũ knowledge.'),
     ]),

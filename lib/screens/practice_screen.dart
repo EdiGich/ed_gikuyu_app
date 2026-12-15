@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../lessons/lesson_data.dart';
+import '../lessons/learner_content.dart';
 import '../learning/learning_links.dart';
 import '../learning/learning_navigation.dart';
 import '../learning/learning_providers.dart';
@@ -11,6 +12,7 @@ import '../services/practice_service.dart';
 import '../theme/app_theme.dart';
 import '../widgets/common.dart';
 import 'settings_screen.dart';
+import 'games_screen.dart';
 
 String practiceSourceLabel(PracticeSource source) => switch (source) {
   PracticeSource.daily => 'Offline curriculum',
@@ -18,6 +20,8 @@ String practiceSourceLabel(PracticeSource source) => switch (source) {
   PracticeSource.mixed => 'Mixed AI + offline',
   PracticeSource.cached => 'Saved AI questions',
   PracticeSource.review => 'Spaced revision',
+  PracticeSource.challenge => 'Daily challenge',
+  PracticeSource.mistakes => 'Practise mistakes',
 };
 
 class PracticeScreen extends ConsumerStatefulWidget {
@@ -165,17 +169,19 @@ class _PracticeScreenState extends ConsumerState<PracticeScreen> {
 
   Widget _noticeView() => _notice == null ? const SizedBox.shrink() : Padding(
     padding: const EdgeInsets.only(bottom: 12), child: SurfaceCard(color: AppColors.roseTint,
-      child: Text(_notice!, style: const TextStyle(color: AppColors.ink))));
+      child: Text(_notice!, style:  TextStyle(color: AppColors.adapt(context, AppColors.ink)))));
 
   Widget _setup() {
     final bundle = ref.watch(lessonBundleProvider);
     final service = ref.watch(practiceServiceProvider);
     final available = service.valueOrNull?.localPool(_topic).length;
-    final topicSupported = _source != PracticeSource.cached && _source != PracticeSource.review;
+    final topicSupported = _source != PracticeSource.cached && _source != PracticeSource.review && _source != PracticeSource.challenge;
     final options = bundle.valueOrNull?.lessons.values.where((l) => !l.referenceOnly).toList() ?? <Lesson>[];
     final topicValue = options.any((l) => l.id == _topic) ? _topic : null;
     return ListView(padding: const EdgeInsets.fromLTRB(24, 16, 24, 24), children: [
       const ScreenHeader(eyebrow: 'Learn by doing', title: 'Practise Gĩkũyũ.', subtitle: 'Choose a source and complete a finite session.'),
+      SurfaceCard(color: AppColors.greenTint, onTap: _busy ? null : () => Navigator.push(context, MaterialPageRoute<void>(builder: (_) => GamesScreen(topicIds: widget.topicId == null ? null : {widget.topicId!}))), child:  Row(children: [Icon(Icons.sports_esports_outlined, color: AppColors.foreground(context, AppColors.green)), SizedBox(width: 12), Expanded(child: Text('Learning games · Bubble Pop and more')), Icon(Icons.chevron_right)])),
+      const SizedBox(height: 12),
       _noticeView(),
       if (_busy) const LinearProgressIndicator(),
       for (final source in PracticeSource.values)
@@ -183,7 +189,7 @@ class _PracticeScreenState extends ConsumerState<PracticeScreen> {
           border: _source == source ? AppColors.terracotta : AppColors.line,
           color: _source == source ? AppColors.roseTint : AppColors.surface,
           onTap: _busy ? null : () => setState(() => _source = source),
-          child: Row(children: [Icon(_source == source ? Icons.radio_button_checked : Icons.radio_button_off, color: AppColors.terracotta),
+          child: Row(children: [Icon(_source == source ? Icons.radio_button_checked : Icons.radio_button_off, color: AppColors.foreground(context, AppColors.terracotta)),
             const SizedBox(width: 12), Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
               Text(practiceSourceLabel(source), style: const TextStyle(fontWeight: FontWeight.bold)),
               Text(switch(source) {
@@ -192,7 +198,9 @@ class _PracticeScreenState extends ConsumerState<PracticeScreen> {
                 PracticeSource.mixed => 'AI questions combined with offline curriculum',
                 PracticeSource.cached => '$_cached saved questions · offline',
                 PracticeSource.review => '$_due due questions · offline',
-              }, style: const TextStyle(color: AppColors.muted, fontSize: 13)),
+                PracticeSource.challenge => 'Five questions personalised to recent mistakes · one saved session per day',
+                PracticeSource.mistakes => 'Retry source-backed questions you last answered incorrectly',
+              }, style:  TextStyle(color: AppColors.adapt(context, AppColors.muted), fontSize: 13)),
             ]))],
           ))),
       const SizedBox(height: 16),
@@ -202,14 +210,16 @@ class _PracticeScreenState extends ConsumerState<PracticeScreen> {
           value: topicValue ?? 'all', isExpanded: true,
           decoration: const InputDecoration(labelText: 'Curriculum topic'),
           items: [const DropdownMenuItem<String>(value: 'all', child: Text('All topics')),
-            for (final l in options) DropdownMenuItem<String>(value: l.id, child: Text('${l.id} · ${l.title}', maxLines: 1, overflow: TextOverflow.ellipsis))],
+            for (final l in options) DropdownMenuItem<String>(value: l.id, child: Text(l.title, maxLines: 1, overflow: TextOverflow.ellipsis))],
           onChanged: _busy ? null : (value) => setState(() => _topic = value == 'all' ? null : value)),
-        if (available != null) Padding(padding: const EdgeInsets.only(top: 8), child: Text('$available bundled questions for this selection (includes subtopics).', style: const TextStyle(color: AppColors.muted))),
+        if (available != null) Padding(padding: const EdgeInsets.only(top: 8), child: Text('$available bundled questions for this selection (includes subtopics).', style:  TextStyle(color: AppColors.adapt(context, AppColors.muted)))),
         const SizedBox(height: 16),
       ],
+      if (_source != PracticeSource.challenge) ...[
       const Eyebrow('Session length'),
       const SizedBox(height: 8),
       Wrap(spacing: 8, children: [for (final n in [5,10,20,30]) ChoiceChip(label: Text('$n'), selected: _count == n, onSelected: _busy ? null : (_) => setState(() => _count = n))]),
+      ] else const Text('Today’s challenge has up to five questions. Your existing session will resume or show results.'),
       const SizedBox(height: 12),
       FilledButton(onPressed: _busy || service.isLoading || service.hasError ? null : _start,
         child: Text(_busy ? 'Loading…' : 'Start practice')),
@@ -237,24 +247,25 @@ class _PracticeScreenState extends ConsumerState<PracticeScreen> {
       Expanded(child: ListView(key: ValueKey(q.id), padding: const EdgeInsets.fromLTRB(24, 12, 24, 24), children: [
         Row(children: [IconButton(tooltip: 'Save and exit', onPressed: _busy ? null : _exit, icon: const Icon(Icons.close)),
           Expanded(child: Text(practiceSourceLabel(s.source), textAlign: TextAlign.center, style: const TextStyle(fontWeight: FontWeight.w700))),
-          Text('${s.currentIndex + 1} / ${s.questions.length}', style: const TextStyle(color: AppColors.terracotta, fontWeight: FontWeight.w700))]),
+          Text('${s.currentIndex + 1} / ${s.questions.length}', style:  TextStyle(color: AppColors.foreground(context, AppColors.terracotta), fontWeight: FontWeight.w700))]),
         const SizedBox(height: 12), AppProgressBar(s.answeredCount / s.questions.length),
         const SizedBox(height: 12), _noticeView(),
         if (_busy) const LinearProgressIndicator(),
         Eyebrow(q.id.endsWith('|ai') ? 'AI-generated · source checked' : s.source == PracticeSource.review ? 'Revision' : 'Curriculum practice'),
-        const SizedBox(height: 10), Text(q.prompt, style: Theme.of(context).textTheme.headlineSmall),
+        const SizedBox(height: 10), Text(learnerQuestionPrompt(q.prompt), style: Theme.of(context).textTheme.headlineSmall),
         const SizedBox(height: 20),
         for (var k = 0; k < q.options.length; k++) Padding(padding: const EdgeInsets.only(bottom: 10), child: SurfaceCard(
           color: q.isAnswered && k == q.correctIndex ? AppColors.greenTint : q.isAnswered && q.userAnswer == k ? AppColors.roseTint : AppColors.bg,
           border: q.isAnswered && k == q.correctIndex ? AppColors.green : q.isAnswered && q.userAnswer == k ? AppColors.terracotta : AppColors.line,
           onTap: _busy || q.isAnswered ? null : () => _answer(k),
           child: Row(children: [Icon(q.isAnswered && k == q.correctIndex ? Icons.check_circle : q.isAnswered && q.userAnswer == k ? Icons.cancel_outlined : Icons.radio_button_unchecked,
-            color: q.isAnswered && k == q.correctIndex ? AppColors.green : AppColors.muted), const SizedBox(width: 12), Expanded(child: Text(q.options[k], style: const TextStyle(fontSize: 18, height: 1.4)))]))),
+            color: q.isAnswered && k == q.correctIndex ? AppColors.foreground(context, AppColors.green) : AppColors.adapt(context, AppColors.muted)), const SizedBox(width: 12), Expanded(child: Text(q.options[k], style: const TextStyle(fontSize: 18, height: 1.4)))]))),
         if (q.isAnswered) SurfaceCard(color: correct ? AppColors.greenTint : AppColors.roseTint,
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Text(correct ? 'Correct' : 'Not quite', style: TextStyle(fontWeight: FontWeight.bold, fontSize: 20, color: correct ? AppColors.green : AppColors.terracotta)),
-            const SizedBox(height: 8), Text('Answer: ${q.options[q.correctIndex]}', style: const TextStyle(fontWeight: FontWeight.w600)),
-            const SizedBox(height: 8), SelectableText(q.explanation),
+            Text(correct ? 'Correct' : 'Not quite', style: TextStyle(fontWeight: FontWeight.bold, fontSize: 20, color: correct ? AppColors.foreground(context, AppColors.green) : AppColors.foreground(context, AppColors.terracotta))),
+            if (!correct) Padding(padding: const EdgeInsets.only(top: 8), child: Text('Correct answer: ${q.options[q.correctIndex]}')) ,
+            if (learnerFeedback(q.explanation).isNotEmpty) SelectableText(learnerFeedback(q.explanation)),
+            if (q.id.endsWith('|ai'))  Text('AI-generated; not native-speaker verified.', style: TextStyle(color: AppColors.adapt(context, AppColors.muted))),
             if (q.swahili.isNotEmpty) Text(q.swahili),
             _learningActions(q),
           ])),
@@ -268,7 +279,7 @@ class _PracticeScreenState extends ConsumerState<PracticeScreen> {
     final source = ref.watch(learningSourceIndexProvider).valueOrNull?.resolve(q);
     if (source == null) return const SizedBox.shrink();
     return Wrap(spacing: 4, children: [
-      TextButton.icon(onPressed: _busy ? null : () => openLearningSource(context,ref,source), icon: const Icon(Icons.menu_book_outlined), label: const Text('Review source')),
+      TextButton.icon(onPressed: _busy ? null : () => openLearningSource(context,ref,source), icon: const Icon(Icons.menu_book_outlined), label: const Text('Review lesson')),
       if (q.isAnswered && q.userAnswer != q.correctIndex)
         TextButton.icon(onPressed: _busy ? null : () => askTutor(context,ref,
           mistakeTutorQuestion(q, source)),
@@ -285,10 +296,10 @@ class _PracticeScreenState extends ConsumerState<PracticeScreen> {
     const SizedBox(height: 16), _noticeView(),
     Text('Answer review', style: Theme.of(context).textTheme.titleLarge),
     for (final q in s.questions) ExpansionTile(
-      leading: Icon(q.userAnswer == q.correctIndex ? Icons.check_circle : Icons.cancel_outlined, color: q.userAnswer == q.correctIndex ? AppColors.green : AppColors.terracotta),
-      title: Text(q.prompt), subtitle: Text('Correct: ${q.options[q.correctIndex]}'),
+      leading: Icon(q.userAnswer == q.correctIndex ? Icons.check_circle : Icons.cancel_outlined, color: q.userAnswer == q.correctIndex ? AppColors.foreground(context, AppColors.green) : AppColors.foreground(context, AppColors.terracotta)),
+      title: Text(learnerQuestionPrompt(q.prompt)), subtitle: Text('Correct: ${q.options[q.correctIndex]}'),
       children: [Padding(padding: const EdgeInsets.all(16), child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-        if (q.userAnswer != null) Text('Your answer: ${q.options[q.userAnswer!]}'), const SizedBox(height: 8), SelectableText(q.explanation), _learningActions(q),
+        if (q.userAnswer != null) Text('Your answer: ${q.options[q.userAnswer!]}'), const SizedBox(height: 8), if (learnerFeedback(q.explanation).isNotEmpty) SelectableText(learnerFeedback(q.explanation)), _learningActions(q),
       ]))]),
     FilledButton(onPressed: _busy ? null : _exit, child: const Text('Back to practice')),
   ]);

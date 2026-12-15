@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../grammar_path/grammar_path_data.dart';
 import '../lessons/lesson_data.dart';
+import '../lessons/learner_content.dart';
 import '../theme/app_theme.dart';
 import 'lesson_screen.dart';
 
@@ -25,20 +26,21 @@ class _GrammarReferenceScreenState extends ConsumerState<GrammarReferenceScreen>
           final q = _query.trim().toLowerCase();
           final matches = <({Lesson lesson, int? slide})>[];
           for (final lesson in bundle.lessons.values) {
+            if (isPublicationMatter(lesson.id)) continue;
             if (q.isEmpty || '${lesson.id} ${lesson.title}'.toLowerCase().contains(q)) {
               matches.add((lesson: lesson, slide: null));
             } else {
-              for (var index = 0; index < lesson.slides.length; index++) {
-                if (lesson.slides[index].body.toLowerCase().contains(q)) {
+              for (final index in learnerSlideIndexes(lesson)) {
+                if (learnerText(lesson.slides[index].body, title: lesson.title).toLowerCase().contains(q)) {
                   matches.add((lesson: lesson, slide: index));
                 }
               }
             }
           }
           return Column(children: [
-            const Padding(padding: EdgeInsets.fromLTRB(16, 8, 16, 8), child: Text(
-              'A Basic Sketch Grammar of Gĩkũyũ (Englebretson, ed., 2015). CC BY-NC 3.0. Supplied Markdown transcription; figures and tables may be incomplete. Available entirely offline.',
-              style: TextStyle(color: AppColors.muted, fontSize: 13))),
+             Padding(padding: EdgeInsets.fromLTRB(16, 8, 16, 8), child: Text(
+              'A Basic Sketch Grammar of Gĩkũyũ (Englebretson, ed., 2015). CC BY-NC 3.0. Adapted for offline learning; some diagrams may be incomplete. Available entirely offline.',
+              style: TextStyle(color: AppColors.adapt(context, AppColors.muted), fontSize: 13))),
             Padding(padding: const EdgeInsets.all(16), child: TextField(
               decoration: const InputDecoration(prefixIcon: Icon(Icons.search), hintText: 'Search words, examples or sections'),
               onChanged: (value) => setState(() => _query = value),
@@ -48,7 +50,7 @@ class _GrammarReferenceScreenState extends ConsumerState<GrammarReferenceScreen>
               itemBuilder: (_, index) {
                 final match = matches[index];
                 final lesson = match.lesson;
-                return ListTile(title: Text(lesson.title), subtitle: Text(match.slide == null ? '${lesson.slides.length} slides' : lesson.slides[match.slide!].sourceLabel),
+                return ListTile(title: Text(lesson.title), subtitle: Text(match.slide == null ? '${learnerSlideIndexes(lesson).length} cards' : 'Matching learning card'),
                   trailing: const Icon(Icons.chevron_right), onTap: () {
                     final node = PathNode(id: lesson.id, title: lesson.title, children: const []);
                     final chapter = PathChapter(id: 'reference', number: 0, title: 'Grammar reference', friendlyTitle: 'Grammar reference', blurb: '', level: '', icon: 'menu_book', topics: [node]);

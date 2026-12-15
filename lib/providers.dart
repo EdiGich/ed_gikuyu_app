@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'data/app_database.dart';
 import 'domain/tutor_engine.dart';
 import 'lessons/lesson_data.dart';
+import 'knowledge/knowledge_index.dart';
 import 'services/tutor_history.dart';
 import 'curriculum/lesson_service.dart';
 import 'curriculum/lesson_generator.dart';
@@ -49,7 +50,7 @@ final curriculumSyncProvider = FutureProvider<void>((ref) async {
   await ref.read(lessonServiceProvider).syncCurriculum();
 });
 
-enum EngineMode { auto, cloud, offline }
+enum EngineMode { auto, cloud, offline, openai }
 
 final engineModeProvider = StateProvider<EngineMode>((_) => EngineMode.auto);
 
@@ -75,35 +76,31 @@ final usingLocalProvider = Provider<bool>((ref) {
 });
 
 final grammarRetrieverProvider = FutureProvider<GrammarRetriever>((ref) async {
-  return GrammarRetriever(await ref.watch(lessonBundleProvider.future));
+  final bundle=await ref.watch(lessonBundleProvider.future);
+  KnowledgeIndex? index;
+  try { index=await ref.watch(knowledgeProvider.future); } catch (_) { /* canonical retrieval remains available */ }
+  return GrammarRetriever(bundle,knowledge:index);
 });
 final tutorHistoryProvider = Provider((_) => TutorHistory());
-
-// Initialize default Gemini key on app startup
-final _defaultKeyInitProvider = FutureProvider<void>((ref) async {
-  final storage = ref.watch(secureStorageProvider);
-  await storage.initializeDefaultKeyIfNeeded();
-});
-
-// Ensure default key is initialized before creating tutor engine
-final _initAndGetKeyProvider = FutureProvider<String>((ref) async {
-  await ref.watch(_defaultKeyInitProvider.future);
-  final storage = ref.watch(secureStorageProvider);
-  return await storage.getGeminiApiKeyOrDefault();
-});
 
 final tutorEngineProvider = FutureProvider<KikuyuTutorEngine>((ref) async {
   final mode = ref.watch(engineModeProvider);
   final useLocal = ref.watch(usingLocalProvider);
   final retriever = await ref.watch(grammarRetrieverProvider.future);
   if (useLocal) return OfflineGrammarTutorEngine(retriever);
-  final apiKey = await ref.watch(_initAndGetKeyProvider.future);
+  String apiKey;
+  final storage = ref.watch(secureStorageProvider);
+  final useOpenAI = mode == EngineMode.openai;
+  try { apiKey = useOpenAI ? (await storage.getOpenAIApiKey() ?? '') : await ref.watch(lessonApiKeyProvider.future); } catch (_) {
+    if (mode == EngineMode.auto) return OfflineGrammarTutorEngine(retriever, notice: 'Secure key storage unavailable. Using offline grammar.');
+    throw const TutorFailure('Could not access secure key storage.');
+  }
   if (apiKey.trim().isEmpty) {
     if (mode == EngineMode.auto) return OfflineGrammarTutorEngine(retriever,
       notice: 'No personal Gemini key configured. Add one in Settings to use AI.');
-    throw const TutorFailure('Add your personal Gemini API key in Settings.');
+    throw TutorFailure('Add your personal ${useOpenAI ? 'OpenAI' : 'Gemini'} API key in Settings.');
   }
-  return GeminiTutorEngine(apiKey: apiKey, retriever: retriever);
+  return useOpenAI ? OpenAITutorEngine(apiKey: apiKey, retriever: retriever) : GeminiTutorEngine(apiKey: apiKey, retriever: retriever);
 });
 
 class DueItem {

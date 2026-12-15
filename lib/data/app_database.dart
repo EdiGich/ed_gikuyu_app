@@ -249,30 +249,62 @@ class AppDatabase extends _$AppDatabase {
   }
 
   // ---- No-sign-in backup: one JSON file the user can share / move to a new phone ----
-  Future<String> exportJson() async {
+  /// Consistent snapshot of every table, including generated lesson metadata.
+  Future<String> exportJson() => transaction(() async {
     final data = {
-      'version': 2,
+      'version': 3,
       'practiceSessions': (await select(practiceSessions).get()).map((e) => e.toJson()).toList(),
       'practiceQuestions': (await select(practiceQuestions).get()).map((e) => e.toJson()).toList(),
       'units': (await select(units).get()).map((e) => e.toJson()).toList(),
+      'lessons': (await select(lessons).get()).map((e) => e.toJson()).toList(),
       'flashcards': (await select(flashcards).get()).map((e) => e.toJson()).toList(),
       'savedTutorNotes': (await select(savedTutorNotes).get()).map((e) => e.toJson()).toList(),
     };
     return const JsonEncoder.withIndent('  ').convert(data);
-  }
+  });
 
-  Future<void> importJson(String json) async {
+  /// Legacy import merges; full restore replaces all tables in one transaction.
+  Future<void> importJson(String json, {bool replace = false}) async {
     final m = jsonDecode(json) as Map<String, dynamic>;
-    await batch((b) {
-      b.insertAll(units, (m['units'] as List).map((e) => Unit.fromJson(e)), mode: InsertMode.insertOrReplace);
-      b.insertAll(flashcards, (m['flashcards'] as List).map((e) => Flashcard.fromJson(e)),
-          mode: InsertMode.insertOrReplace);
-      b.insertAll(savedTutorNotes, (m['savedTutorNotes'] as List).map((e) => SavedTutorNote.fromJson(e)),
-          mode: InsertMode.insertOrReplace);
-      if (m['practiceSessions'] is List) {
-        b.insertAll(practiceSessions, (m['practiceSessions'] as List).map((e) => PracticeSessionRow.fromJson(e)), mode: InsertMode.insertOrReplace);
-        b.insertAll(practiceQuestions, (m['practiceQuestions'] as List).map((e) => PracticeQuestionRow.fromJson(e)), mode: InsertMode.insertOrReplace);
+    if (m['version'] != 1 && m['version'] != 2 && m['version'] != 3) throw const FormatException('Unknown database backup version');
+    if (replace && m['version'] != 3) throw const FormatException('Full restore requires version 3');
+    List<T> rows<T>(String key, T Function(Map<String,dynamic>) parse) =>
+        (m[key] as List).map((e) => parse(e as Map<String,dynamic>)).toList();
+    final u=rows('units',Unit.fromJson);
+    final f=rows('flashcards',Flashcard.fromJson);
+    final n=rows('savedTutorNotes',SavedTutorNote.fromJson);
+    final l=m['version']==3?rows('lessons',Lesson.fromJson):<Lesson>[];
+    final ps=m['practiceSessions'] is List?rows('practiceSessions',PracticeSessionRow.fromJson):<PracticeSessionRow>[];
+    final pq=m['practiceQuestions'] is List?rows('practiceQuestions',PracticeQuestionRow.fromJson):<PracticeQuestionRow>[];
+    if (replace) {
+      if (m['practiceSessions'] is! List || m['practiceQuestions'] is! List) throw const FormatException('Missing practice records');
+      final unitIds=u.map((e)=>e.id).toSet(), sessionIds=ps.map((e)=>e.id).toSet();
+      if(unitIds.length!=u.length || sessionIds.length!=ps.length ||
+        f.map((e)=>e.id).toSet().length!=f.length || n.map((e)=>e.id).toSet().length!=n.length ||
+        l.map((e)=>e.id).toSet().length!=l.length || pq.map((e)=>e.id).toSet().length!=pq.length ||
+        f.any((e)=>!unitIds.contains(e.unitId)) || l.any((e)=>!unitIds.contains(e.unitId)) ||
+        pq.any((e)=>!sessionIds.contains(e.sessionId))) throw const FormatException('Invalid backup record links');
+      for(final session in ps) { PracticeSource.values.byName(session.source); }
+      for(final q in pq) {
+        final type=QuestionType.values.byName(q.type);
+        final options=(jsonDecode(q.optionsJson) as List).cast<String>();
+        if(type==QuestionType.multipleChoice && (q.correctIndex<0 || q.correctIndex>=options.length)) throw const FormatException('Invalid answer index');
       }
+    }
+    await transaction(() async {
+      if(replace) {
+        await delete(practiceQuestions).go(); await delete(practiceSessions).go();
+        await delete(flashcards).go(); await delete(lessons).go();
+        await delete(units).go(); await delete(savedTutorNotes).go();
+      }
+      await batch((b) {
+        b.insertAll(units,u,mode:InsertMode.insertOrReplace);
+        b.insertAll(lessons,l,mode:InsertMode.insertOrReplace);
+        b.insertAll(flashcards,f,mode:InsertMode.insertOrReplace);
+        b.insertAll(savedTutorNotes,n,mode:InsertMode.insertOrReplace);
+        b.insertAll(practiceSessions,ps,mode:InsertMode.insertOrReplace);
+        b.insertAll(practiceQuestions,pq,mode:InsertMode.insertOrReplace);
+      });
     });
   }
 
@@ -346,11 +378,14 @@ class AppDatabase extends _$AppDatabase {
     );
   }
 
-  Future<List<PracticeSession>> getAllPracticeSessions() async {
+  Future<List<PracticeSession>> getAllPracticeSessions() => transaction(() async {
     final sessions = await select(practiceSessions).get();
+    final rows = await (select(practiceQuestions)..orderBy([(q) => OrderingTerm.asc(q.id)])).get();
+    final bySession = <String,List<PracticeQuestionRow>>{};
+    for (final row in rows) { bySession.putIfAbsent(row.sessionId, () => []).add(row); }
     final result = <PracticeSession>[];
     for (final s in sessions) {
-      final questions = await (select(practiceQuestions)..where((q) => q.sessionId.equals(s.id))..orderBy([(q) => OrderingTerm.asc(q.id)])).get();
+      final questions = bySession[s.id] ?? const <PracticeQuestionRow>[];
       final questionsList = questions.map((q) => PracticeQuestion(
         id: q.id,
         prompt: q.prompt,
@@ -381,7 +416,7 @@ class AppDatabase extends _$AppDatabase {
       ));
     }
     return result;
-  }
+  });
 
   /// Only new, ordered sessions are resumed. Older prototype data is retained.
   Future<PracticeSession?> latestIncompletePractice() async {

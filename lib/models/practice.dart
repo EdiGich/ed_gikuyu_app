@@ -2,7 +2,7 @@ import 'dart:convert';
 
 /// Practice session models for the redesigned practice screen
 
-enum PracticeSource { daily, generated, mixed, cached, review }
+enum PracticeSource { daily, generated, mixed, cached, review, challenge, mistakes }
 
 enum QuestionType { multipleChoice, cloze }
 

@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../grammar_path/grammar_path_data.dart';
 import '../lessons/lesson_data.dart';
+import '../lessons/learner_content.dart';
+import 'games_screen.dart';
 import 'lesson_screen.dart';
 import '../theme/app_theme.dart';
 import '../widgets/common.dart';
@@ -16,12 +18,19 @@ void openLesson(BuildContext context, WidgetRef ref, PathChapter chapter, PathNo
 }
 
 /// All topics and subtopics of one chapter, as an expandable list with tick-off items.
-class ChapterScreen extends ConsumerWidget {
+class ChapterScreen extends ConsumerStatefulWidget {
   const ChapterScreen({super.key, required this.chapter});
   final PathChapter chapter;
 
   @override
-  Widget build(BuildContext context, WidgetRef ref) {
+  ConsumerState<ChapterScreen> createState() => _ChapterScreenState();
+}
+
+class _ChapterScreenState extends ConsumerState<ChapterScreen> {
+  bool _journey = true;
+  PathChapter get chapter => widget.chapter;
+  @override
+  Widget build(BuildContext context) {
     final done = ref.watch(grammarProgressProvider);
     final notifier = ref.read(grammarProgressProvider.notifier);
     final lessonState = ref.watch(lessonBundleProvider);
@@ -32,8 +41,8 @@ class ChapterScreen extends ConsumerWidget {
 
     return Scaffold(
       appBar: AppBar(
-        backgroundColor: AppColors.bg, elevation: 0, scrolledUnderElevation: 0,
-        foregroundColor: AppColors.ink,
+        backgroundColor: AppColors.adapt(context, AppColors.bg), elevation: 0, scrolledUnderElevation: 0,
+        foregroundColor: AppColors.adapt(context, AppColors.ink),
       ),
       body: ListView(padding: const EdgeInsets.fromLTRB(24, 0, 24, 32), children: [
         Row(children: [
@@ -49,10 +58,7 @@ class ChapterScreen extends ConsumerWidget {
         const SizedBox(height: 14),
         Text(chapter.friendlyTitle, style: t.headlineMedium),
         const SizedBox(height: 6),
-        Text(chapter.blurb, style: const TextStyle(color: AppColors.muted, fontSize: 14.5, height: 1.4)),
-        const SizedBox(height: 4),
-        Text('Grammar chapter ${chapter.number}: ${chapter.title}',
-            style: const TextStyle(color: AppColors.muted, fontSize: 12.5)),
+        Text(chapter.blurb, style:  TextStyle(color: AppColors.adapt(context, AppColors.muted), fontSize: 14.5, height: 1.4)),
         const SizedBox(height: 18),
         const KenteStripe(),
         const SizedBox(height: 18),
@@ -60,7 +66,7 @@ class ChapterScreen extends ConsumerWidget {
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             Row(mainAxisAlignment: MainAxisAlignment.spaceBetween, children: [
               const Eyebrow('Your progress'),
-              Text('$count of $total learned', style: const TextStyle(color: AppColors.muted, fontSize: 13)),
+              Text('$count of $total learned', style:  TextStyle(color: AppColors.adapt(context, AppColors.muted), fontSize: 13)),
             ]),
             const SizedBox(height: 12),
             AppProgressBar(chapter.progress(done), color: complete ? AppColors.green : AppColors.terracotta),
@@ -75,11 +81,15 @@ class ChapterScreen extends ConsumerWidget {
           ]),
         ),
         const SizedBox(height: 20),
-        Text('Topics', style: t.titleLarge),
+        SegmentedButton<bool>(segments: const [ButtonSegment(value: true, label: Text('Journey'), icon: Icon(Icons.route)), ButtonSegment(value: false, label: Text('Topics'), icon: Icon(Icons.list))], selected: {_journey}, onSelectionChanged: (v) => setState(() => _journey = v.first)),
+        const SizedBox(height: 12),
         if (lessonState.isLoading) const LinearProgressIndicator(),
         if (lessonState.hasError) TextButton(onPressed: () => ref.invalidate(lessonBundleProvider), child: const Text('Could not load offline lessons. Retry')),
         const SizedBox(height: 12),
-        for (var i = 0; i < chapter.topics.length; i++)
+        if (_journey) ...[
+          _TopicJourney(chapter: chapter, done: done),
+          FilledButton.icon(onPressed: () => Navigator.push(context, MaterialPageRoute<void>(builder: (_) => GamesScreen(topicIds: chapter.topics.expand((n) => flattenNodes([n])).map((n) => n.id).toSet()))), icon: const Icon(Icons.emoji_events_outlined), label: const Text('Stage challenge')),
+        ] else for (var i = 0; i < chapter.topics.length; i++)
           Padding(
             padding: const EdgeInsets.only(bottom: 12),
             child: _TopicCard(chapter: chapter, node: chapter.topics[i], startOpen: i == 0),
@@ -100,9 +110,9 @@ class _TopicCard extends ConsumerWidget {
     final done = ref.watch(grammarProgressProvider);
     return Container(
       decoration: BoxDecoration(
-        color: AppColors.surface,
+        color: AppColors.adapt(context, AppColors.surface),
         borderRadius: BorderRadius.circular(20),
-        border: Border.all(color: AppColors.line),
+        border: Border.all(color: AppColors.adapt(context, AppColors.line)),
       ),
       clipBehavior: Clip.antiAlias,
       child: node.isLeaf
@@ -122,7 +132,8 @@ class _BranchTile extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    final hasOverview = ref.watch(lessonBundleProvider).value?.has(node.id) ?? false;
+    final lesson = ref.watch(lessonBundleProvider).value?.lesson(node.id);
+    final hasOverview = lesson != null && learnerSlideIndexes(lesson).isNotEmpty;
     final leaves = node.leaves;
     final count = leaves.where((l) => done.contains(l.id)).length;
     final all = count == leaves.length;
@@ -130,15 +141,13 @@ class _BranchTile extends ConsumerWidget {
       data: Theme.of(context).copyWith(dividerColor: Colors.transparent),
       child: ExpansionTile(
         initiallyExpanded: startOpen,
-        tilePadding: EdgeInsets.only(left: 16 + depth * 14.0, right: 12),
+        tilePadding: EdgeInsets.only(left: 16 + depth.clamp(0, 3).toDouble() * 10.0, right: 12),
         childrenPadding: EdgeInsets.zero,
         shape: const Border(),
         collapsedShape: const Border(),
-        iconColor: AppColors.muted,
-        collapsedIconColor: AppColors.muted,
+        iconColor: AppColors.adapt(context, AppColors.muted),
+        collapsedIconColor: AppColors.adapt(context, AppColors.muted),
         title: Row(children: [
-          _IdChip(node.id, highlight: all),
-          const SizedBox(width: 10),
           Expanded(
             child: Text(node.title,
                 style: TextStyle(
@@ -149,19 +158,19 @@ class _BranchTile extends ConsumerWidget {
         subtitle: Padding(
           padding: const EdgeInsets.only(left: 2, top: 2),
           child: Text('$count of ${leaves.length} learned',
-              style: TextStyle(fontSize: 12.5, color: all ? AppColors.green : AppColors.muted)),
+              style: TextStyle(fontSize: 12.5, color: all ? AppColors.foreground(context, AppColors.green) : AppColors.adapt(context, AppColors.muted))),
         ),
         children: [
           if (hasOverview)
             InkWell(
               onTap: () => openLesson(context, ref, chapter, node),
               child: Padding(
-                padding: EdgeInsets.fromLTRB(16 + (depth + 1) * 14.0, 10, 14, 10),
-                child: const Row(children: [
-                  Icon(Icons.play_circle_outline, color: AppColors.terracotta, size: 22),
+                padding: EdgeInsets.fromLTRB(16 + (depth + 1).clamp(0, 3).toDouble() * 10.0, 10, 14, 10),
+                child:  Row(children: [
+                  Icon(Icons.play_circle_outline, color: AppColors.foreground(context, AppColors.terracotta), size: 22),
                   SizedBox(width: 10),
-                  Expanded(child: Text('Read the overview', style: TextStyle(fontSize: 15, fontWeight: FontWeight.w600, color: AppColors.terracotta))),
-                  Icon(Icons.chevron_right, color: AppColors.muted),
+                  Expanded(child: Text('Read the overview', style: TextStyle(fontSize: 15, fontWeight: FontWeight.w600, color: AppColors.foreground(context, AppColors.terracotta)))),
+                  Icon(Icons.chevron_right, color: AppColors.adapt(context, AppColors.muted)),
                 ]),
               ),
             ),
@@ -192,26 +201,23 @@ class _LeafRow extends ConsumerWidget {
       // Never mark a missing or still-loading lesson as learned by opening it.
       onTap: hasLesson ? () => openLesson(context, ref, chapter, node) : null,
       child: Padding(
-        padding: EdgeInsets.fromLTRB(16 + depth * 14.0, 4, 4, 4),
+        padding: EdgeInsets.fromLTRB(16 + depth.clamp(0, 3).toDouble() * 10.0, 4, 4, 4),
         child: Row(children: [
-          _IdChip(node.id, highlight: isDone),
-          const SizedBox(width: 10),
           Expanded(
             child: Padding(
               padding: const EdgeInsets.symmetric(vertical: 8),
               child: Text(node.title,
                   style: TextStyle(
                       fontSize: 15, height: 1.35,
-                      color: isDone ? AppColors.muted : AppColors.ink,
-                      decoration: isDone ? TextDecoration.lineThrough : null)),
+                      color: isDone ? AppColors.adapt(context, AppColors.muted) : AppColors.adapt(context, AppColors.ink),
+                      fontWeight: FontWeight.w500)),
             ),
           ),
-          if (hasLesson) const Icon(Icons.slideshow_outlined, size: 18, color: AppColors.muted),
           IconButton(
             tooltip: isDone ? 'Mark as not learned' : 'Mark as learned',
             onPressed: hasLesson ? () => notifier.toggle(node.id) : null,
             icon: Icon(isDone ? Icons.check_circle : Icons.radio_button_unchecked,
-                color: isDone ? AppColors.green : AppColors.line, size: 24),
+                color: isDone ? AppColors.foreground(context, AppColors.green) : AppColors.adapt(context, AppColors.line), size: 24),
           ),
         ]),
       ),
@@ -219,20 +225,38 @@ class _LeafRow extends ConsumerWidget {
   }
 }
 
-class _IdChip extends StatelessWidget {
-  const _IdChip(this.id, {required this.highlight});
-  final String id;
-  final bool highlight;
+class _TopicJourney extends ConsumerWidget {
+  const _TopicJourney({required this.chapter, required this.done});
+  final PathChapter chapter;
+  final Set<String> done;
   @override
-  Widget build(BuildContext context) => Container(
-        padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 3),
-        decoration: BoxDecoration(
-          color: highlight ? AppColors.greenTint : AppColors.bg,
-          borderRadius: BorderRadius.circular(8),
-        ),
-        child: Text(id,
-            style: TextStyle(
-                fontSize: 11.5, fontWeight: FontWeight.w700,
-                color: highlight ? AppColors.green : AppColors.muted)),
-      );
+  Widget build(BuildContext context, WidgetRef ref) {
+    final bundle = ref.watch(lessonBundleProvider).valueOrNull;
+    final nodes = chapter.leaves;
+    final current = nodes.indexWhere((n) => !done.contains(n.id));
+    return Column(children: [
+      for (var i = 0; i < nodes.length; i++) ...[
+        if (i > 0) Container(width: 3, height: 16, color: AppColors.adapt(context, AppColors.line)),
+        Row(children: [
+          if (i.isOdd) const Spacer(),
+          Expanded(flex: 5, child: InkWell(
+            borderRadius: BorderRadius.circular(20),
+            onTap: bundle == null ? null : () => openLesson(context, ref, chapter, nodes[i]),
+            child: Padding(padding: const EdgeInsets.symmetric(vertical: 5), child: Column(children: [
+              Container(width: 70, height: 70, decoration: BoxDecoration(shape: BoxShape.circle,
+                color: done.contains(nodes[i].id) ? AppColors.green : i == current ? AppColors.terracotta : AppColors.adapt(context, AppColors.greenTint),
+                border: Border.all(color: i == current ? AppColors.gold : AppColors.green, width: i == current ? 3 : 1),
+                boxShadow: const [BoxShadow(color: Color(0x22000000), offset: Offset(0, 4), blurRadius: 3)]),
+                child: Icon(done.contains(nodes[i].id) ? Icons.check : i == current ? Icons.play_arrow : Icons.menu_book_outlined,
+                  color: done.contains(nodes[i].id) || i == current ? Colors.white : AppColors.foreground(context, AppColors.green), size: 30)),
+              const SizedBox(height: 7), Text(nodes[i].title, textAlign: TextAlign.center),
+              if (i == current)  Text('Up next', style: TextStyle(color: AppColors.foreground(context, AppColors.terracotta), fontWeight: FontWeight.bold)),
+            ])),
+          )),
+          if (i.isEven) const Spacer(),
+        ]),
+      ],
+      const SizedBox(height: 16),
+    ]);
+  }
 }

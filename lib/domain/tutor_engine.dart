@@ -124,6 +124,72 @@ Teach using plain text fields, not Markdown, and preserve original Gĩkũyũ ort
   }
 }
 
+/// Optional personal OpenAI provider. Shares retrieval and citation validation.
+class OpenAITutorEngine implements KikuyuTutorEngine {
+  OpenAITutorEngine({required this.apiKey, required this.retriever, this.model = defaultModel,
+    Future<String> Function(Map<String,dynamic>)? transport}) : _transport = transport;
+  static const defaultModel = String.fromEnvironment('OPENAI_TUTOR_MODEL', defaultValue: 'gpt-4o-mini');
+  final String apiKey, model;
+  final GrammarRetriever retriever;
+  final Future<String> Function(Map<String,dynamic>)? _transport;
+
+  Map<String,dynamic> buildRequest(String question, TutorMode mode, List<TutorTurn> history,
+      List<GrammarExcerpt> excerpts, String scenario) => {
+    'model':model, 'store':false, 'max_completion_tokens':GeminiTutorEngine.maxOutputTokens,
+    'response_format':{'type':'json_object'},
+    'messages':[
+      {'role':'system','content':GeminiTutorEngine._system + '\nReturn a JSON object following this field specification: ' + jsonEncode(GeminiTutorEngine.schema)},
+      {'role':'user','content':jsonEncode({
+        'mode':mode.name,'task':GeminiTutorEngine._modeInstructions[mode], 'learnerQuestion':question,
+        if(scenario.trim().isNotEmpty) 'scenario':boundedText(scenario,300),
+        'recentDialogue':GeminiTutorEngine.compactHistory(history,mode),
+        'grammarExcerpts':excerpts.map((e)=>e.toPrompt()).toList(),
+      })},
+    ],
+  };
+  static TutorFailure failureForStatus(int? status) => switch(status) {
+    429 => const TutorFailure('OpenAI quota or rate limit reached. Check API billing and usage limits. Offline grammar remains available.',quota:true),
+    401 || 403 => const TutorFailure('OpenAI rejected this key or project. Check your API key and permissions.'),
+    404 => const TutorFailure('The OpenAI model is unavailable to your project. Check model access.'),
+    400 => const TutorFailure('OpenAI rejected the request. Check model configuration or try a shorter question.'),
+    _ => const TutorFailure('Could not complete the OpenAI request. Check connectivity or use offline grammar.'),
+  };
+  @override
+  Future<TutorResponse> sendMessage({required String userMessage, String scenarioContext = '',
+      TutorMode mode = TutorMode.teaching, List<TutorTurn> history = const []}) async {
+    final question=userMessage.trim();
+    if(question.isEmpty || question.runes.length>GeminiTutorEngine.maxQuestionChars) throw const TutorFailure('Enter a question of up to 1,200 characters.');
+    if(apiKey.trim().isEmpty) throw const TutorFailure('Add your personal OpenAI API key in Settings.');
+    final sameMode=history.where((t)=>t.mode==mode).toList();
+    final excerpts=retriever.search(question,previousQuestion:sameMode.isEmpty?null:sameMode.last.question);
+    try {
+      final raw=await (_transport ?? _request)(buildRequest(question,mode,history,excerpts,scenarioContext));
+      return TutorResponse.parseCloud(raw,excerpts,'openai:$model');
+    } on TutorFailure { rethrow; }
+      on FormatException { throw const TutorFailure('OpenAI returned incomplete or invalid learning content. Try a shorter question or use offline grammar.'); }
+      on DioException catch(e) { throw failureForStatus(e.response?.statusCode); }
+      catch(_) { throw failureForStatus(null); }
+  }
+  Future<String> _request(Map<String,dynamic> request) async {
+    final dio=Dio(BaseOptions(connectTimeout:const Duration(seconds:12),sendTimeout:const Duration(seconds:15),receiveTimeout:const Duration(seconds:40),followRedirects:false));
+    try {
+      final response=await dio.post<Map<String,dynamic>>('https://api.openai.com/v1/chat/completions',
+        data:request,options:Options(headers:{'Authorization':'Bearer ${apiKey.trim()}','Content-Type':'application/json'}));
+      return extractContent(response.data);
+    } finally { dio.close(force:true); }
+  }
+  static String extractContent(Map<String,dynamic>? data) {
+    final choices=data?['choices'];
+    if(choices is! List || choices.isEmpty || choices.first is! Map) throw const FormatException('No choice');
+    final choice=choices.first as Map;
+    if(choice['finish_reason']!='stop') throw const FormatException('Incomplete response');
+    final message=choice['message'];
+    final content=message is Map ? message['content'] : null;
+    if(content is! String || content.trim().isEmpty) throw const FormatException('No response content');
+    return content;
+  }
+}
+
 /// Offline reference search is deliberately NOT represented as AI inference.
 class OfflineGrammarTutorEngine implements KikuyuTutorEngine {
   OfflineGrammarTutorEngine(this.retriever,{this.notice=''});
@@ -131,6 +197,20 @@ class OfflineGrammarTutorEngine implements KikuyuTutorEngine {
   final String notice;
   @override
   Future<TutorResponse> sendMessage({required String userMessage,String scenarioContext='',TutorMode mode=TutorMode.teaching,List<TutorTurn> history=const []}) async {
+    if(mode==TutorMode.teaching || mode==TutorMode.translation) {
+      final matches=retriever.knowledge?.lookup(userMessage) ?? [];
+      final citations=<TutorCitation>[];final examples=<TutorExample>[];
+      for(final e in matches.take(5)) {
+        final lesson=retriever.bundle.lesson(e.lessonId);
+        if(lesson==null || e.slideIndex<0 || e.slideIndex>=lesson.slides.length || !lesson.slides[e.slideIndex].body.contains(e.card.evidence))continue;
+        final excerpt=GrammarExcerpt(lesson,e.slideIndex,e.card.evidence,retriever.bundle.sourceSha256);
+        examples.add(TutorExample(e.card.form,e.card.meaning,'',e.label));
+        if(!citations.any((c)=>c.id==excerpt.id && c.quote==e.card.evidence))citations.add(excerpt.cite(e.card.evidence));
+      }
+      if(examples.isNotEmpty)return TutorResponse(title:'Offline vocabulary lookup',offlineReference:true,notice:notice,
+        explanation:'These are recorded Gĩkũyũ forms and English meanings. Context may change usage; this is a dictionary lookup, not a generated translation.',examples:examples,citations:citations,
+        uncertainty:matches.length>5?'Showing the first five recorded matches. Open the offline library for more.':'');
+    }
     final sameMode=history.where((t)=>t.mode==mode).toList();
     final excerpts=retriever.search(userMessage,previousQuestion:sameMode.isEmpty?null:sameMode.last.question);
     return TutorResponse(title:'Offline grammar reference',offlineReference:true,notice:notice,

@@ -4,6 +4,7 @@ import '../lessons/lesson_data.dart';
 import '../lessons/reading_position.dart';
 import '../lessons/study_content.dart';
 import '../models/practice.dart';
+import 'adaptive_practice.dart';
 
 class LearningSource {
   const LearningSource(this.lessonId, this.slideIndex);
@@ -18,10 +19,10 @@ class LearningSourceIndex {
     for (final q in study.questions) {
       final key = _key(q.prompt, q.options[q.correctIndex], q.explanation);
       final previous = _local[key];
-      if (_local.containsKey(key) && (previous?.lessonId != q.lessonId || previous?.slideIndex != q.slideIndex)) {
-        _local[key] = null; // ambiguous identity: do not attribute it
-      } else {
+      if (!_local.containsKey(key)) {
         _local[key] = LearningSource(q.lessonId, q.slideIndex);
+      } else if (previous?.lessonId != q.lessonId || previous?.slideIndex != q.slideIndex) {
+        _local[key] = null; // ambiguous identity: do not attribute it
       }
     }
   }
@@ -62,17 +63,18 @@ class TopicReview {
 
 class LearningSummary {
   const LearningSummary({required this.totalTopics, required this.learnedTopics, required this.completedSessions,
-    required this.answered, required this.correct, required this.todayAnswers, required this.due,
+    required this.answered, required this.correct, required this.todayAnswers, this.todayCorrect = 0, required this.due,
     required this.savedNotes, required this.tutorTurns, required this.activeDays, required this.week,
     required this.reviews, required this.resumeTopic, required this.resumePage, required this.incompleteSession,
-    required this.unattributed, required this.warnings});
+    required this.unattributed, required this.warnings, this.todayChallenge});
   final int totalTopics, learnedTopics, completedSessions, answered, correct, todayAnswers, due, savedNotes, tutorTurns, unattributed;
+  final int todayCorrect;
   final Set<String> activeDays;
   final List<String> week;
   final List<TopicReview> reviews;
   final LearningTopic? resumeTopic;
   final int? resumePage;
-  final PracticeSession? incompleteSession;
+  final PracticeSession? incompleteSession, todayChallenge;
   final List<String> warnings;
   double get completion => totalTopics == 0 ? 0 : learnedTopics / totalTopics;
   double? get accuracy => answered == 0 ? null : correct / answered;
@@ -107,7 +109,7 @@ class LearningSummary {
     final latest = <String,({PracticeQuestion q, LearningSource source, DateTime when})>{};
     final active = {...reading.days};
     for (final t in turns) { active.add(learningDay(t.createdAt)); }
-    var answered=0, correct=0, today=0, unattributed=0;
+    var answered=0, correct=0, today=0, todayCorrect=0, unattributed=0;
     final todayKey = learningDay(now);
     for (final s in valid) {
       for (final q in s.questions) {
@@ -115,7 +117,7 @@ class LearningSummary {
         answered++;
         if (q.userAnswer == q.correctIndex) correct++;
         final date = q.answeredAt;
-        if (date != null) { final day = learningDay(date); active.add(day); if (day == todayKey) today++; }
+        if (date != null) { final day = learningDay(date); active.add(day); if (day == todayKey) { today++; if (q.userAnswer == q.correctIndex) todayCorrect++; } }
         final source = index.resolve(q);
         if (source == null || !byId.containsKey(source.lessonId)) { unattributed++; continue; }
         final key = '${source.lessonId}\u0000${q.prompt}\u0000${q.options[q.correctIndex]}';
@@ -141,8 +143,8 @@ class LearningSummary {
     final local = now.toLocal();
     final week = [for(var i=6;i>=0;i--) learningDay(DateTime(local.year,local.month,local.day-i))];
     return LearningSummary(totalTopics:leaves.length, learnedTopics:leaves.where((t)=>learned.contains(t.node.id)).length,
-      completedSessions:valid.where((s)=>s.isCompleted).length, answered:answered, correct:correct,todayAnswers:today,due:due,
+      completedSessions:valid.where((s)=>s.isCompleted).length, answered:answered, correct:correct,todayAnswers:today,todayCorrect:todayCorrect,due:due,
       savedNotes:savedNotes,tutorTurns:turns.length,activeDays:active,week:week,reviews:reviews,resumeTopic:next,
-      resumePage:next==null?null:validPage(next),incompleteSession:incomplete,unattributed:unattributed,warnings:warnings);
+      resumePage:next==null?null:validPage(next),incompleteSession:incomplete,todayChallenge:dailyChallengeFor(valid,now),unattributed:unattributed,warnings:warnings);
   }
 }

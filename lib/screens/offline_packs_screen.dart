@@ -14,12 +14,12 @@ class OfflinePacksScreen extends ConsumerWidget {
     final due = ref.watch(dueCardsProvider).value?.length ?? 0;
     final t = Theme.of(context).textTheme;
     return Scaffold(
-      appBar: AppBar(backgroundColor: AppColors.bg, elevation: 0, scrolledUnderElevation: 0, foregroundColor: AppColors.ink),
+      appBar: AppBar(backgroundColor: AppColors.adapt(context, AppColors.bg), elevation: 0, scrolledUnderElevation: 0, foregroundColor: AppColors.adapt(context, AppColors.ink)),
       body: ListView(padding: const EdgeInsets.fromLTRB(24, 0, 24, 24), children: [
         Row(mainAxisAlignment: MainAxisAlignment.spaceBetween, crossAxisAlignment: CrossAxisAlignment.start, children: [
           Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             Text('Wĩrute Gĩkũyũ', style: t.headlineMedium),
-            const Text('Your language. Your rhythm.', style: TextStyle(color: AppColors.muted)),
+             Text('Your language. Your rhythm.', style: TextStyle(color: AppColors.adapt(context, AppColors.muted))),
           ]),
           const Column(crossAxisAlignment: CrossAxisAlignment.end, children: [
             PillTag('🔥 5 Days', bg: AppColors.roseTint, fg: AppColors.terracotta),
@@ -35,7 +35,7 @@ class OfflinePacksScreen extends ConsumerWidget {
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             Text('Daily Spaced Repetition', style: t.titleLarge?.copyWith(fontSize: 24)),
             const SizedBox(height: 6),
-            Text('$due cards due • Kikuyu ↔ Kiswahili', style: const TextStyle(color: AppColors.muted)),
+            Text('$due cards due • Kikuyu ↔ Kiswahili', style:  TextStyle(color: AppColors.adapt(context, AppColors.muted))),
             const SizedBox(height: 16),
             PrimaryButton('Review Now', onTap: due == 0 ? null : () => _review(context, ref)),
           ]),
@@ -43,7 +43,7 @@ class OfflinePacksScreen extends ConsumerWidget {
         const SizedBox(height: 24),
         Row(mainAxisAlignment: MainAxisAlignment.spaceBetween, children: [
           Text('Your learning path', style: t.titleLarge),
-          Text('${units.length} units', style: const TextStyle(color: AppColors.muted)),
+          Text('${units.length} units', style:  TextStyle(color: AppColors.adapt(context, AppColors.muted))),
         ]),
         const SizedBox(height: 12),
         for (final u in units) Padding(padding: const EdgeInsets.only(bottom: 12), child: _UnitCard(u)),
@@ -60,14 +60,14 @@ class OfflinePacksScreen extends ConsumerWidget {
       if (!context.mounted) return;
       final q = await showModalBottomSheet<int>(
         context: context,
-        backgroundColor: AppColors.surface,
+        backgroundColor: AppColors.adapt(context, AppColors.surface),
         builder: (_) => Padding(
           padding: const EdgeInsets.all(24),
           child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start, children: [
             Text(c.kikuyuPhrase, style: Theme.of(context).textTheme.headlineMedium),
-            Text('${c.swahiliTranslation} · ${c.englishTranslation}', style: const TextStyle(color: AppColors.muted, fontSize: 16)),
+            Text('${c.swahiliTranslation} · ${c.englishTranslation}', style:  TextStyle(color: AppColors.adapt(context, AppColors.muted), fontSize: 16)),
             const SizedBox(height: 6),
-            Text(c.grammarNote, style: const TextStyle(color: AppColors.green)),
+            Text(c.grammarNote, style:  TextStyle(color: AppColors.foreground(context, AppColors.green))),
             const SizedBox(height: 18),
             Row(children: [
               for (final g in const [('Again', 1), ('Good', 4), ('Easy', 5)])
@@ -75,7 +75,7 @@ class OfflinePacksScreen extends ConsumerWidget {
                   child: Padding(
                     padding: const EdgeInsets.only(right: 8),
                     child: FilledButton(
-                      style: FilledButton.styleFrom(backgroundColor: g.$2 == 1 ? AppColors.muted : AppColors.terracotta),
+                      style: FilledButton.styleFrom(backgroundColor: g.$2 == 1 ? AppColors.adapt(context, AppColors.muted) : AppColors.terracotta),
                       onPressed: () => Navigator.pop(context, g.$2),
                       child: Text(g.$1),
                     ),
@@ -106,33 +106,33 @@ class _UnitCard extends ConsumerWidget {
           width: 52, height: 52,
           child: !u.isDownloaded
               ? Container(
-                  decoration: BoxDecoration(shape: BoxShape.circle, border: Border.all(color: AppColors.line, width: 3)),
-                  child: const Icon(Icons.lock_outline, color: AppColors.muted))
+                  decoration: BoxDecoration(shape: BoxShape.circle, border: Border.all(color: AppColors.adapt(context, AppColors.line), width: 3)),
+                  child:  Icon(Icons.lock_outline, color: AppColors.adapt(context, AppColors.muted)))
               : done
                   ? Container(
-                      decoration: BoxDecoration(shape: BoxShape.circle, border: Border.all(color: AppColors.green, width: 3)),
-                      child: const Icon(Icons.check, color: AppColors.green, size: 28))
-                  : RingProgress(size: 52, value: pct, child: Text('${(pct * 100).round()}%', style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w700, color: AppColors.terracotta))),
+                      decoration: BoxDecoration(shape: BoxShape.circle, border: Border.all(color: AppColors.foreground(context, AppColors.green), width: 3)),
+                      child:  Icon(Icons.check, color: AppColors.foreground(context, AppColors.green), size: 28))
+                  : RingProgress(size: 52, value: pct, child: Text('${(pct * 100).round()}%', style:  TextStyle(fontSize: 11, fontWeight: FontWeight.w700, color: AppColors.foreground(context, AppColors.terracotta)))),
         ),
         const SizedBox(width: 14),
         Expanded(
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             Text('Unit ${u.id}: ${u.titleKikuyu} (${u.description})', style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 16, height: 1.35)),
-            Text(u.titleSwahili, style: const TextStyle(color: AppColors.muted, fontSize: 14)),
+            Text(u.titleSwahili, style:  TextStyle(color: AppColors.adapt(context, AppColors.muted), fontSize: 14)),
             const SizedBox(height: 10),
             if (done) const PillTag('Downloaded', bg: AppColors.greenTint),
             if (active)
               Align(
                 alignment: Alignment.centerLeft,
                 child: FilledButton.icon(
-                  style: FilledButton.styleFrom(backgroundColor: AppColors.terracotta, shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14))),
+                  style: FilledButton.styleFrom(backgroundColor: AppColors.terracotta, foregroundColor: Colors.white, shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14))),
                   onPressed: () {},
                   icon: const Icon(Icons.arrow_forward, size: 18),
                   label: const Text('Continue'),
                   iconAlignment: IconAlignment.end,
                 ),
               ),
-            if (!u.isDownloaded) const Text('QUEUED', style: TextStyle(fontSize: 11.5, fontWeight: FontWeight.w700, color: AppColors.muted, letterSpacing: .5)),
+            if (!u.isDownloaded)  Text('QUEUED', style: TextStyle(fontSize: 11.5, fontWeight: FontWeight.w700, color: AppColors.adapt(context, AppColors.muted), letterSpacing: .5)),
           ]),
         ),
         if (!u.isDownloaded)
@@ -151,11 +151,11 @@ class _GemmaPackCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) => SurfaceCard(
     color: AppColors.greenTint,
-    child: const Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+    child:  Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
       Text('Offline grammar reference', style: TextStyle(fontWeight: FontWeight.w700, fontSize: 16)),
       SizedBox(height: 4),
       Text('All bundled grammar and local practice work offline. The AI tutor can search the grammar without a key. On-device Gemma inference is not implemented; no model download is needed.',
-        style: TextStyle(color: AppColors.muted, fontSize: 13.5)),
+        style: TextStyle(color: AppColors.adapt(context, AppColors.muted), fontSize: 13.5)),
     ]),
   );
 }

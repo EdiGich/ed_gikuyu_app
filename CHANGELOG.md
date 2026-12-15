@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.6.2+10 — Optional OpenAI tutor
+
+- Based on the delivered 1.6.1 Gospel Songs ZIP. Add explicit OpenAI tutor mode, separate secure key storage, connection test, and provider-labelled history.
+- Preserve Gemini, Auto (Gemini/offline), offline reference, and all existing content. Gemini-only lesson generation and AI practice unchanged. No additional dependencies.
+- Direct personal-device API access has key exposure risks; use a backend for distribution. Flutter and live API tests pending.
+
+## 1.6.1+9 — Gospel songs catalogue (original 1.6.0 baseline)
+
+- Add a local catalogue of 20 artist/title pairs with external Spotify search links and copy-link fallback.
+- Add Home navigation and Spotify attribution in About & sources.
+- Add url_launcher dependency; resolve the dependency lock using flutter pub get.
+- This is not the missing combined 1.7.0 build. Existing learning assets and features are unchanged. Flutter/device testing pending.
+
 ## 1.6.0+8 — Thimo research review and project credits
 
 - Add About & sources in Settings and Progress, with GitHub repository EdiGich/ed_gikuyu_app, grammar credit and proverb research references. Links are selectable and copyable; no new dependency.

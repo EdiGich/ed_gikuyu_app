@@ -29,7 +29,18 @@ for s in all_slides:
     expected = ''.join(lines[cursor-1:s['endLine']])
     assert expected == s['sourceText']
     display = ''.join(l for l in expected.splitlines(keepends=True) if not re.fullmatch(r'\s*(?:<!-- PDF page \d+ -->|```(?:text)?)\s*', l)).strip('\n')
-    assert s['body'] == display and display.strip()
+    # The bundled generator also removes known page headers, standalone page
+    # numbers and pure uppercase gloss rows, then normalizes blank lines.
+    headers = {'Phonology','Nouns and Noun Phrases','Verbs','Grammatical Relations','Clause Combining','Texts','Glossing Abbreviations','Acknowledgements','Preface','List of Tables','List of Figures','Orthography','References','Appendices','Glossed Sample Texts'}
+    def retained(line):
+        text = line.strip()
+        if re.fullmatch(r'\d+', text): return False
+        if any(re.fullmatch(re.escape(h)+r'\s+\d+', text) for h in headers): return False
+        if re.search(r'\.{4,}',line) and not re.search(r'[a-z]',line): return False
+        if not re.search(r'[a-z]',line) and re.search(r'(?:^|\s)[A-Z]{2,}\d*[-.][A-Z]{2,}',line) and len(re.findall(r'[A-Z]{2,}\d*[-.][A-Z]{2,}',line)) >= 2: return False
+        return True
+    display = re.sub(r'\n{3,}', '\n\n', '\n'.join(line for line in display.splitlines() if retained(line))).strip()
+    assert s['body'] == display and display.strip(), (s['startLine'],s['endLine'])
     cursor = s['endLine'] + 1
 assert cursor == len(lines) + 1
 assert ''.join(s['sourceText'] for s in all_slides).encode() == source

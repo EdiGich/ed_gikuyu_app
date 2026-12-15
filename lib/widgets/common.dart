@@ -35,7 +35,7 @@ class Eyebrow extends StatelessWidget {
   final Color color;
   @override
   Widget build(BuildContext context) => Text(text.toUpperCase(),
-      style: TextStyle(fontSize: 11.5, fontWeight: FontWeight.w600, letterSpacing: .6, color: color));
+      style: TextStyle(fontSize: 11.5, fontWeight: FontWeight.w600, letterSpacing: .6, color: AppColors.foreground(context, color)));
 }
 
 class SurfaceCard extends StatelessWidget {
@@ -51,10 +51,10 @@ class SurfaceCard extends StatelessWidget {
   final double radius;
   @override
   Widget build(BuildContext context) => Material(
-        color: color,
+        color: AppColors.adapt(context, color),
         shape: RoundedRectangleBorder(
           borderRadius: BorderRadius.circular(radius),
-          side: border == null ? BorderSide(color: AppColors.line.withValues(alpha: .6)) : BorderSide(color: border!, width: 1.6),
+          side: border == null ? BorderSide(color: AppColors.adapt(context, AppColors.line).withValues(alpha: .6)) : BorderSide(color: AppColors.foreground(context, border!), width: 1.6),
         ),
         child: InkWell(
           borderRadius: BorderRadius.circular(radius),
@@ -72,10 +72,10 @@ class PillTag extends StatelessWidget {
   @override
   Widget build(BuildContext context) => Container(
         padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
-        decoration: BoxDecoration(color: bg, borderRadius: BorderRadius.circular(10)),
+        decoration: BoxDecoration(color: AppColors.adapt(context, bg), borderRadius: BorderRadius.circular(10)),
         child: Row(mainAxisSize: MainAxisSize.min, children: [
-          if (dot) ...[Container(width: 7, height: 7, decoration: BoxDecoration(color: fg, shape: BoxShape.circle)), const SizedBox(width: 6)],
-          Text(text, style: TextStyle(fontSize: 12, fontWeight: FontWeight.w600, color: fg)),
+          if (dot) ...[Container(width: 7, height: 7, decoration: BoxDecoration(color: AppColors.foreground(context, fg), shape: BoxShape.circle)), const SizedBox(width: 6)],
+          Text(text, style: TextStyle(fontSize: 12, fontWeight: FontWeight.w600, color: AppColors.foreground(context, fg))),
         ]),
       );
 }
@@ -116,12 +116,12 @@ class ScreenHeader extends StatelessWidget {
   final Widget? trailing;
   @override
   Widget build(BuildContext context) => Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-        Row(mainAxisAlignment: MainAxisAlignment.spaceBetween, children: [Eyebrow(eyebrow), if (trailing != null) trailing!]),
+        Wrap(alignment: WrapAlignment.spaceBetween, crossAxisAlignment: WrapCrossAlignment.center, spacing: 12, runSpacing: 8, children: [Eyebrow(eyebrow), if (trailing != null) trailing!]),
         const SizedBox(height: 10),
         Text(title, style: Theme.of(context).textTheme.headlineMedium),
         if (subtitle != null) ...[
           const SizedBox(height: 6),
-          Text(subtitle!, style: const TextStyle(color: AppColors.muted, fontSize: 14.5)),
+          Text(subtitle!, style: TextStyle(color: AppColors.adapt(context, AppColors.muted), fontSize: 14.5)),
         ],
         const SizedBox(height: 18),
         const KenteStripe(),
@@ -140,7 +140,7 @@ class AppProgressBar extends StatelessWidget {
         borderRadius: BorderRadius.circular(height),
         child: LinearProgressIndicator(
           value: value, minHeight: height, color: color,
-          backgroundColor: track ?? AppColors.line,
+          backgroundColor: track ?? AppColors.adapt(context, AppColors.line),
         ),
       );
 }
@@ -162,18 +162,18 @@ class DiacriticBar extends StatelessWidget {
   }
 
   @override
-  Widget build(BuildContext context) => Row(children: [
+  Widget build(BuildContext context) => Wrap(runSpacing: 6, children: [
         for (final c in chars)
           Padding(
             padding: const EdgeInsets.only(right: 8),
             child: Material(
-              color: AppColors.surface,
+              color: AppColors.adapt(context, AppColors.surface),
               borderRadius: BorderRadius.circular(10),
               child: InkWell(
                 borderRadius: BorderRadius.circular(10),
                 onTap: () => _insert(c),
                 child: Container(
-                  width: 44, height: 38, alignment: Alignment.center,
+                  width: 48, height: 48, alignment: Alignment.center,
                   child: Text(c, style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w600, height: 1.35)),
                 ),
               ),
@@ -190,129 +190,23 @@ class RingProgress extends StatelessWidget {
   @override
   Widget build(BuildContext context) => SizedBox(
         width: size, height: size,
-        child: CustomPaint(painter: _RingPainter(value), child: Center(child: child)),
+        child: CustomPaint(painter: _RingPainter(value, AppColors.adapt(context, AppColors.line)), child: Center(child: child)),
       );
 }
 
 class _RingPainter extends CustomPainter {
-  _RingPainter(this.v);
+  _RingPainter(this.v, this.track);
   final double v;
+  final Color track;
   @override
   void paint(Canvas c, Size s) {
     const stroke = 9.0;
     final rect = Offset(stroke / 2, stroke / 2) & Size(s.width - stroke, s.height - stroke);
     final p = Paint()..style = PaintingStyle.stroke..strokeWidth = stroke..strokeCap = StrokeCap.round;
-    c.drawArc(rect, 0, math.pi * 2, false, p..color = AppColors.line);
+    c.drawArc(rect, 0, math.pi * 2, false, p..color = track);
     c.drawArc(rect, -math.pi / 2, math.pi * 2 * v, false, p..color = AppColors.terracotta);
   }
 
   @override
-  bool shouldRepaint(covariant _RingPainter o) => o.v != v;
-}
-
-/// Animated Games Button with neon green color and spinning 3-ball animation.
-class GamesButton extends StatefulWidget {
-  final VoidCallback onTap;
-  const GamesButton({super.key, required this.onTap});
-
-  @override
-  State<GamesButton> createState() => _GamesButtonState();
-}
-
-class _GamesButtonState extends State<GamesButton> with SingleTickerProviderStateMixin {
-  late final AnimationController _controller;
-  late final Animation<double> _rotation;
-
-  @override
-  void initState() {
-    super.initState();
-    _controller = AnimationController(
-      duration: const Duration(seconds: 3),
-      vsync: this,
-    )..repeat();
-    _rotation = Tween<double>(begin: 0, end: 2 * math.pi).animate(
-      CurvedAnimation(parent: _controller, curve: Curves.linear),
-    );
-  }
-
-  @override
-  void dispose() {
-    _controller.dispose();
-    super.dispose();
-  }
-
-  @override
-  Widget build(BuildContext context) {
-    return SurfaceCard(
-      onTap: widget.onTap,
-      color: AppColors.neonGreen.withValues(alpha: 0.15),
-      border: AppColors.neonGreen,
-      padding: const EdgeInsets.all(16),
-      child: Row(children: [
-        // Animated 3-ball spinning animation
-        SizedBox(
-          width: 48,
-          height: 48,
-          child: AnimatedBuilder(
-            animation: _rotation,
-            builder: (context, child) {
-              return Stack(
-                alignment: Alignment.center,
-                children: List.generate(3, (index) {
-                  final angle = _rotation.value + (index * 2 * math.pi / 3);
-                  final radius = 18.0;
-                  return Transform.translate(
-                    offset: Offset(
-                      math.cos(angle) * radius,
-                      math.sin(angle) * radius,
-                    ),
-                    child: Container(
-                      width: 12,
-                      height: 12,
-                      decoration: BoxDecoration(
-                        color: AppColors.neonGreen,
-                        shape: BoxShape.circle,
-                        boxShadow: [
-                          BoxShadow(
-                            color: AppColors.neonGreen.withValues(alpha: 0.6),
-                            blurRadius: 8,
-                            spreadRadius: 2,
-                          ),
-                        ],
-                      ),
-                    ),
-                  );
-                }),
-              );
-            },
-          ),
-        ),
-        const SizedBox(width: 16),
-        Expanded(
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Text(
-                'Play offline learning games',
-                style: TextStyle(
-                  fontWeight: FontWeight.bold,
-                  fontSize: 16,
-                  color: AppColors.foreground(context, AppColors.neonGreen),
-                ),
-              ),
-              const SizedBox(height: 4),
-              Text(
-                'Bubble pop, matching, spelling & more',
-                style: TextStyle(
-                  fontSize: 13,
-                  color: AppColors.foreground(context, AppColors.muted),
-                ),
-              ),
-            ],
-          ),
-        ),
-        const Icon(Icons.chevron_right, color: AppColors.neonGreen),
-      ]),
-    );
-  }
+  bool shouldRepaint(covariant _RingPainter o) => o.v != v || o.track != track;
 }
