@@ -45,6 +45,11 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+/android/app/build
+/android/.gradle
+/android/.kotlin
+/android/local.properties
+/android/*.iml
 
 # Local configuration / secrets
 *.env
@@ -102,7 +107,6 @@ check_*.py
 PHASE*_README.md
 
 # Build outputs
-android/
 build/
 # Private proverb review material; do not publish before clearance
 /proverb_review/
