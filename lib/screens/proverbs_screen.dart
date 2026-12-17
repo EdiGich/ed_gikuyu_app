@@ -9,8 +9,9 @@ import '../widgets/common.dart';
 /// Stack of proverb cards. Swipe left = next, swipe right = favourite + next.
 /// The deck loops 1..N forever.
 class ProverbsScreen extends ConsumerStatefulWidget {
-  const ProverbsScreen({super.key,this.showDaily=false});
+  const ProverbsScreen({super.key, this.showDaily = false, this.initialProverbId});
   final bool showDaily;
+  final int? initialProverbId;
   @override
   ConsumerState<ProverbsScreen> createState() => _ProverbsScreenState();
 }
@@ -110,13 +111,21 @@ class _ProverbsScreenState extends ConsumerState<ProverbsScreen> with SingleTick
       body: async.when(
         loading: () => const Center(child: CircularProgressIndicator()),
         error: (e, _) => Center(child: Text('Could not load proverbs: $e')),
-        data: (all) {
-          if (!_ready) {
-            _all = all;
-            _deck = all;
-            if(widget.showDaily && all.isNotEmpty){final d=DateTime.now();_index=DateTime.utc(d.year,d.month,d.day).difference(DateTime.utc(2020)).inDays % all.length;}
-            _ready = true;
-          }
+          data: (all) {
+            if (!_ready) {
+              _all = all;
+              _deck = all;
+              int startIndex = 0;
+              if (widget.initialProverbId != null) {
+                startIndex = all.indexWhere((p) => p.id == widget.initialProverbId);
+                if (startIndex < 0) startIndex = 0;
+              } else if (widget.showDaily && all.isNotEmpty) {
+                final d = DateTime.now();
+                startIndex = DateTime.utc(d.year, d.month, d.day).difference(DateTime.utc(2020)).inDays % all.length;
+              }
+              _index = startIndex;
+              _ready = true;
+            }
           if (_favOnly && !_busy && !_anim.isAnimating) {
             final previous = _deck.isEmpty ? null : _deck[_index].id;
             _deck = all.where((p) => favs.contains(p.id)).toList();
@@ -253,37 +262,73 @@ class _ProverbCard extends ConsumerWidget {
           ),
         ]),
         const SizedBox(height: 8),
-        Expanded(
-          child: SingleChildScrollView(
-            padding: const EdgeInsets.only(right: 10),
-            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              Text(proverb.kikuyu, style: t.headlineSmall?.copyWith(fontSize: 25, height: 1.4, color: AppColors.foreground(context, AppColors.green))),
-              const SizedBox(height: 20),
-              const KenteStripe(),
-              const SizedBox(height: 18),
-              const Eyebrow('Meaning', color: AppColors.muted),
-              const SizedBox(height: 8),
-              Text(proverb.meaning, style:  TextStyle(fontSize: 16.5, height: 1.5, color: AppColors.adapt(context, AppColors.ink))),
-              if (proverb.whenToUse != null) ...[
-                const SizedBox(height: 16),
-                const Eyebrow('When to use it', color: AppColors.muted),
-                const SizedBox(height: 8), Text(proverb.whenToUse!),
-              ],
-              if (proverb.example != null) ...[
-                const SizedBox(height: 16),
-                const Eyebrow('Illustrative example', color: AppColors.muted),
-                const SizedBox(height: 8), Text(proverb.example!),
-              ],
-              if (proverb.community != null) ...[
-                const SizedBox(height: 16), Text('Traditional knowledge: ${proverb.community}'),
-              ],
-              if (proverb.sourceUrl != null) ...[
-                const SizedBox(height: 8), SelectableText(proverb.sourceUrl!),
-              ],
-            ]),
-          ),
-        ),
+        Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          Text(proverb.kikuyu, style: t.headlineSmall?.copyWith(fontSize: 25, height: 1.4, color: AppColors.foreground(context, AppColors.green))),
+          const SizedBox(height: 20),
+          const KenteStripe(),
+          const SizedBox(height: 18),
+          const Eyebrow('Meaning', color: AppColors.muted),
+          const SizedBox(height: 8),
+          Text(proverb.meaning, style:  TextStyle(fontSize: 16.5, height: 1.5, color: AppColors.adapt(context, AppColors.ink))),
+          if (proverb.wordByWord.isNotEmpty) ...[
+            const SizedBox(height: 16),
+            const Eyebrow('Word by word', color: AppColors.muted),
+            const SizedBox(height: 8),
+            _buildWordByWordChips(context),
+          ],
+          if (proverb.whenToUse != null) ...[
+            const SizedBox(height: 16),
+            const Eyebrow('When to use it', color: AppColors.muted),
+            const SizedBox(height: 8), Text(proverb.whenToUse!),
+          ],
+          if (proverb.example != null) ...[
+            const SizedBox(height: 16),
+            const Eyebrow('Illustrative example', color: AppColors.muted),
+            const SizedBox(height: 8), Text(proverb.example!),
+          ],
+          if (proverb.community != null) ...[
+            const SizedBox(height: 16), Text('Traditional knowledge: ${proverb.community}'),
+          ],
+          if (proverb.sourceUrl != null) ...[
+            const SizedBox(height: 8), SelectableText(proverb.sourceUrl!),
+          ],
+        ]),
       ])),
+    );
+  }
+
+  Widget _buildWordByWordChips(BuildContext context) {
+    final entries = proverb.wordByWord;
+    if (entries.isEmpty) return const SizedBox.shrink();
+
+    final totalChars = entries.fold<int>(0, (sum, e) => sum + e.word.length + e.translation.length + 3);
+    final fontSize = totalChars > 300 ? 8.0 : totalChars > 200 ? 9.0 : totalChars > 120 ? 10.0 : 11.0;
+
+    return FittedBox(
+      fit: BoxFit.scaleDown,
+      alignment: Alignment.centerLeft,
+      child: Wrap(
+        spacing: 6,
+        runSpacing: 4,
+        children: [
+          for (final entry in entries)
+            Container(
+              padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+              decoration: BoxDecoration(
+                color: AppColors.adapt(context, AppColors.greenTint),
+                borderRadius: BorderRadius.circular(8),
+              ),
+              child: Text(
+                '${entry.word} = ${entry.translation}',
+                style: TextStyle(
+                  fontSize: fontSize,
+                  height: 1.3,
+                  color: AppColors.foreground(context, AppColors.green),
+                ),
+              ),
+            ),
+        ],
+      ),
     );
   }
 }

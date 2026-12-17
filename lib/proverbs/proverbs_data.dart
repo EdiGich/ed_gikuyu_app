@@ -5,22 +5,36 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:path/path.dart' as p;
 import 'package:path_provider/path_provider.dart';
 
+class WordByWordEntry {
+  const WordByWordEntry({required this.word, required this.translation});
+  final String word;
+  final String translation;
+
+  factory WordByWordEntry.fromJson(Map<String, dynamic> j) =>
+      WordByWordEntry(word: j['word'] as String, translation: j['translation'] as String);
+}
+
 class Proverb {
   const Proverb({required this.id, required this.kikuyu, required this.meaning,
-    this.whenToUse, this.example, this.sourceUrl, this.community});
+    this.whenToUse, this.example, this.sourceUrl, this.community, this.wordByWord = const []});
   final int id;
   final String kikuyu, meaning;
   final String? whenToUse, example, sourceUrl, community;
+  final List<WordByWordEntry> wordByWord;
 
   factory Proverb.fromJson(Map<String, dynamic> j) {
-    // Historical entries have no review fields. New entries are promoted only
-    // after linguistic and reuse approval by the maintainer's release tool.
     final approved = j['linguisticReview'] == 'approved' && j['rightsReview'] == 'approved';
+    final wbyw = (j['word_by_word'] as List?)
+        ?.cast<Map<String, dynamic>>()
+        .map(WordByWordEntry.fromJson)
+        .toList() ??
+        <WordByWordEntry>[];
     return Proverb(id: j['id'] as int, kikuyu: j['kikuyu'] as String, meaning: j['meaning'] as String,
       whenToUse: approved ? j['whenToUse'] as String? : null,
       example: approved ? j['example'] as String? : null,
       sourceUrl: approved ? j['sourceUrl'] as String? : null,
-      community: approved ? j['community'] as String? : null);
+      community: approved ? j['community'] as String? : null,
+      wordByWord: wbyw);
   }
 
   String get copyText => [kikuyu, meaning,

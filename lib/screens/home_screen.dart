@@ -36,6 +36,74 @@ class HomeScreen extends ConsumerWidget {
         TextButton(onPressed:()=>onGoTo(1),child:const Text('Open lessons')),
       ])),data:(s)=>_next(context,ref,s)),
       const SizedBox(height:16),
+      ref.watch(proverbsProvider).maybeWhen(
+        data: (proverbs) {
+          if (proverbs.isEmpty) return const SizedBox.shrink();
+          final now = DateTime.now();
+          final day = DateTime.utc(now.year, now.month, now.day).difference(DateTime.utc(2020)).inDays;
+          final todayProverb = proverbs[day % proverbs.length];
+          return Row(
+            children: [
+              Expanded(
+                child: SurfaceCard(
+                  border: AppColors.green,
+                  onTap: () => Navigator.push(
+                    context, 
+                    MaterialPageRoute<void>(builder: (_) => ProverbsScreen(initialProverbId: todayProverb.id))
+                  ),
+                  child: Padding(
+                    padding: const EdgeInsets.all(16),
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Row(
+                          children: [
+                            Icon(Icons.format_quote_rounded, color: AppColors.foreground(context, AppColors.green), size: 20),
+                            const SizedBox(width: 8),
+                            const Eyebrow('Thimo · Proverbs', color: AppColors.green),
+                          ],
+                        ),
+                        const SizedBox(height: 8),
+                        Text(
+                          'Sayings from the elders',
+                          style: TextStyle(color: AppColors.adapt(context, AppColors.muted), fontSize: 13),
+                        ),
+                      ],
+                    ),
+                  ),
+                ),
+              ),
+              const SizedBox(width: 12),
+              Expanded(
+                child: SurfaceCard(
+                  color: AppColors.greenTint,
+                  onTap: () => Navigator.push(
+                    context, 
+                    MaterialPageRoute<void>(builder: (_) => const GamesScreen())
+                  ),
+                  child: Padding(
+                    padding: const EdgeInsets.all(16),
+                    child: Row(
+                      children: [
+                        Icon(Icons.sports_esports_outlined, color: AppColors.foreground(context, AppColors.green)),
+                        const SizedBox(width: 12),
+                        Expanded(
+                          child: Text(
+                            'Mĩthako · Games',
+                            style: const TextStyle(fontWeight: FontWeight.bold),
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                ),
+              ),
+            ],
+          );
+        },
+        orElse: () => const SizedBox.shrink(),
+      ),
+      const SizedBox(height: 12),
       SurfaceCard(onTap:()=>Navigator.push(context,MaterialPageRoute<void>(builder:(_)=>const SongsScreen())),child:const ListTile(contentPadding:EdgeInsets.zero,leading:Icon(Icons.music_note),title:Text('Nyĩmbo · Gospel Songs'),subtitle:Text('Open Gĩkũyũ gospel songs on Spotify'),trailing:Icon(Icons.chevron_right))),
       const SizedBox(height:12),
       SurfaceCard(onTap:()=>Navigator.push(context,MaterialPageRoute<void>(builder:(_)=>PracticeScreen(standalone:true,initialSource:PracticeSource.challenge,sessionId:challenge?.id))),child:ListTile(contentPadding:EdgeInsets.zero,leading:Icon(challenge?.isCompleted==true?Icons.check_circle_outline:Icons.flag_outlined),title:const Text('Daily challenge'),subtitle:Text(challenge==null?'Five offline questions, adapted to your practice.':challenge.isCompleted?'Completed · ${challenge.correctCount}/${challenge.questions.length} correct':'Resume · ${challenge.answeredCount}/${challenge.questions.length} answered'),trailing:const Icon(Icons.chevron_right))),
@@ -61,15 +129,11 @@ class HomeScreen extends ConsumerWidget {
         ],
         for(final warning in s.warnings) Text(warning,style: TextStyle(color:AppColors.foreground(context, AppColors.terracotta))),
       ],
-      SurfaceCard(color: AppColors.greenTint,onTap:()=>Navigator.push(context,MaterialPageRoute<void>(builder:(_)=>const GamesScreen())),child: Row(children:[Icon(Icons.bubble_chart,color:AppColors.foreground(context, AppColors.green)),SizedBox(width:12),Expanded(child:Text('Play offline learning games')),Icon(Icons.chevron_right)])),
-      const SizedBox(height:12),
       SurfaceCard(onTap:()=>Navigator.push(context,MaterialPageRoute<void>(builder:(_)=>const LibraryScreen())),child:Row(children:[ Icon(Icons.library_books_outlined,color:AppColors.foreground(context, AppColors.green)),const SizedBox(width:12),Expanded(child:Column(crossAxisAlignment:CrossAxisAlignment.start,children:[const Text('Offline dictionary & saved words',style:TextStyle(fontWeight:FontWeight.bold)),Text(ref.watch(personalLibraryProvider).maybeWhen(data:(library)=>'${library.dueCount(DateTime.now())} vocabulary reviews due · Search and bookmark lessons',orElse:()=> 'Search, save vocabulary and bookmark lessons'))])),const Icon(Icons.chevron_right)])),
       const SizedBox(height:12),
       ref.watch(personalLibraryProvider).maybeWhen(data:(library)=>SurfaceCard(color:AppColors.greenTint,onTap:()=>Navigator.push(context,MaterialPageRoute<void>(builder:(_)=>const VocabularyReviewScreen())),child:Row(children:[ Icon(Icons.style_outlined,color:AppColors.foreground(context, AppColors.green)),const SizedBox(width:12),Expanded(child:Text('Vocabulary review · ${library.dueCount(DateTime.now())} due\nRecall saved words one at a time.')),const Icon(Icons.chevron_right)])),orElse:()=>const SizedBox.shrink()),
       const SizedBox(height:12),
       ref.watch(knowledgeProvider).maybeWhen(data:(index)=>_dailyExample(context,ref,index),orElse:()=>const SizedBox.shrink()),
-      const SizedBox(height:12),
-      ref.watch(proverbsProvider).maybeWhen(data:(proverbs){if(proverbs.isEmpty)return const SizedBox.shrink(); final now=DateTime.now();final day=DateTime.utc(now.year,now.month,now.day).difference(DateTime.utc(2020)).inDays;final proverb=proverbs[day%proverbs.length];return SurfaceCard(border:AppColors.green,onTap:()=>Navigator.push(context,MaterialPageRoute<void>(builder:(_)=>const ProverbsScreen(showDaily:true))),child:Column(crossAxisAlignment:CrossAxisAlignment.start,children:[const Eyebrow('Proverb of the day',color:AppColors.green),const SizedBox(height:8),Text(proverb.kikuyu,style:Theme.of(context).textTheme.titleLarge),Text(proverb.meaning)]));},orElse:()=>const SizedBox.shrink()),
       const SizedBox(height:12),
       if (showPronunciationEntry(ref.watch(pronunciationProvider))) ...[
         SurfaceCard(onTap:()=>Navigator.push(context,MaterialPageRoute<void>(builder:(_)=>const PronunciationScreen())),child:const ListTile(contentPadding:EdgeInsets.zero,leading:Icon(Icons.record_voice_over_outlined),title:Text('Pronunciation recordings'),subtitle:Text('Offline audio library'),trailing:Icon(Icons.chevron_right))),
@@ -78,10 +142,6 @@ class HomeScreen extends ConsumerWidget {
       SurfaceCard(onTap:()=>Navigator.push(context,MaterialPageRoute<void>(builder:(_)=>const StoriesScreen())),child: Row(children:[Icon(Icons.auto_stories_outlined,color:AppColors.foreground(context, AppColors.green)),SizedBox(width:12),Expanded(child:Text('Stories & cultural readings')),Icon(Icons.chevron_right)])),
       const SizedBox(height:12),
       SurfaceCard(onTap:()=>onGoTo(4),child: Row(children:[Icon(Icons.auto_awesome_outlined,color:AppColors.foreground(context, AppColors.terracotta)),SizedBox(width:12),Expanded(child:Column(crossAxisAlignment:CrossAxisAlignment.start,children:[Text('Mũrutani · AI Tutor',style:TextStyle(fontWeight:FontWeight.bold)),Text('Ask a question or search the offline grammar.') ])),Icon(Icons.chevron_right)])),
-      const SizedBox(height:12),
-      SurfaceCard(onTap:()=>Navigator.push(context,MaterialPageRoute<void>(builder:(_)=>const ProverbsScreen())),child: Row(children:[
-        Icon(Icons.format_quote_rounded,color:AppColors.foreground(context, AppColors.terracotta)),SizedBox(width:12),Expanded(child:Column(crossAxisAlignment:CrossAxisAlignment.start,children:[Text('Thimo · Proverbs',style:TextStyle(fontWeight:FontWeight.bold)),Text('Read, save and share sayings from the elders.')])),Icon(Icons.chevron_right),
-      ])),
     ]);
   }
 
