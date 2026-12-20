@@ -1,0 +1,823 @@
+diff --git a/lib/games/game_content.dart b/lib/games/game_content.dart
+index 9d696a8..115c9e9 100644
+--- a/lib/games/game_content.dart
++++ b/lib/games/game_content.dart
+@@ -1,31 +1,44 @@
++import 'dart:convert';
+ import 'dart:math';
++import '../proverbs/proverbs_data.dart';
+ import '../lessons/study_content.dart';
+ import '../knowledge/knowledge_index.dart';
+ 
+-enum GameMode { bubbles, matching, spelling, sentences, grammar, nounClasses, prefixes, translation, stories }
++enum GameDifficulty { easy, standard, hard }
++
++enum GameMode { bubbles, matching, spelling, sentences, grammar, nounClasses, prefixes, translation, stories, memory, wordSearch, scramble, proverbs }
+ 
+ class GameRound {
+-  const GameRound(this.prompt, this.answer, this.options, {this.hint = '', this.pairs = const {}});
++  const GameRound(this.prompt, this.answer, this.options, {this.hint = '', this.pairs = const {}, this.grid = const []});
+   final String prompt, answer, hint;
+   final List<String> options;
+   final Map<String, String> pairs;
++  final List<String> grid;
++
++  /// Independent of shuffled choices and random grid filler. This is a
++  /// challenge identity, not a claim of linguistic proficiency.
++  String identity(GameMode mode) => jsonEncode([
++    mode.name, prompt, answer,
++    for (final key in (pairs.keys.toList()..sort())) [key, pairs[key]],
++  ]);
+ }
+ 
+ /// Only source-linked cards and existing questions are used. No translations
+ /// or grammatical sentences are invented; ambiguous vocabulary is excluded.
+-List<GameRound> buildGameRounds(StudyContent study, GameMode mode, {Set<String>? topicIds, Random? random, int limit = 5}) {
++List<GameRound> buildGameRounds(StudyContent study, GameMode mode, {Set<String>? topicIds, Random? random, int limit = 5, List<Proverb> proverbs = const [], GameDifficulty difficulty = GameDifficulty.standard}) {
++  if (limit <= 0) return const [];
+   final rng = random ?? Random();
+   final cards = [for (final e in study.slides.entries) if (topicIds == null || topicIds.contains(e.key.split(':').first)) ...e.value];
+   final allPairs = study.slides.values.expand((c) => c).where((c) => c.kind == 'pair').toList();
+   final formMeanings = <String, Set<String>>{}, meaningForms = <String, Set<String>>{};
+   for (final c in allPairs) {
+-    formMeanings.putIfAbsent(c.form.toLowerCase(), () => {}).add(c.meaning.toLowerCase());
+-    meaningForms.putIfAbsent(c.meaning.toLowerCase(), () => {}).add(c.form.toLowerCase());
++    formMeanings.putIfAbsent(exactKey(c.form), () => {}).add(exactKey(c.meaning));
++    meaningForms.putIfAbsent(exactKey(c.meaning), () => {}).add(exactKey(c.form));
+   }
+   final seen = <String>{};
+   final pairs = cards.where((c) => c.kind == 'pair' && c.form.length <= 24 && c.meaning.length <= 55 &&
+-    !c.form.contains(RegExp(r'\s|[,/()]')) && formMeanings[c.form.toLowerCase()]?.length == 1 &&
+-    meaningForms[c.meaning.toLowerCase()]?.length == 1 && seen.add(c.form.toLowerCase())).toList()..shuffle(rng);
++    !c.form.contains(RegExp(r'\s|[,/()]')) && formMeanings[exactKey(c.form)]?.length == 1 &&
++    meaningForms[exactKey(c.meaning)]?.length == 1 && seen.add(exactKey(c.form))).toList()..shuffle(rng);
+   final rounds = <GameRound>[];
+   if (mode == GameMode.bubbles && pairs.length >= 4) {
+     for (final c in pairs.take(limit)) {
+@@ -33,11 +46,59 @@ List<GameRound> buildGameRounds(StudyContent study, GameMode mode, {Set<String>?
+       final choices = [c.form, ...distractors.take(3).map((p) => p.form)]..shuffle(rng);
+       rounds.add(GameRound('Which word means “${c.meaning}”?', c.form, choices, hint: '${c.form} — ${c.meaning}'));
+     }
+-  } else if (mode == GameMode.matching) {
+-    for (var i = 0; i + 2 < pairs.length && rounds.length < limit; i += 3) {
+-      final group = pairs.skip(i).take(3);
++  } else if (mode == GameMode.matching || mode == GameMode.memory) {
++    final pairCount = mode == GameMode.matching ? 3 : switch (difficulty) {
++      GameDifficulty.easy => 2, GameDifficulty.standard => 3, GameDifficulty.hard => 4,
++    };
++    for (var i = 0; i + pairCount <= pairs.length && rounds.length < limit; i += pairCount) {
++      final group = pairs.skip(i).take(pairCount);
+       final map = {for (final c in group) c.form: c.meaning};
+-      rounds.add(GameRound('Match each Gĩkũyũ word with its meaning.', '', map.values.toList()..shuffle(rng), pairs: map));
++      rounds.add(GameRound(mode == GameMode.memory ? 'Find the matching hidden cards.' : 'Match each Gĩkũyũ word with its meaning.', '', map.values.toList()..shuffle(rng), pairs: map));
++    }
++  } else if (mode == GameMode.wordSearch || mode == GameMode.scramble) {
++    for (final c in pairs) {
++      if (!RegExp(r'^[abdeghikmnoprstuwyĩũ]{3,7}$').hasMatch(c.form)) continue;
++      final letters = c.form.split('');
++      if (letters.toSet().length < 2) continue;
++      if ((difficulty == GameDifficulty.easy && letters.length > 4) || (difficulty == GameDifficulty.hard && letters.length < 5)) continue;
++      if (mode == GameMode.wordSearch) {
++        rounds.add(GameRound('Find the word for “${c.meaning}”.', c.form, const [],
++          hint: '${c.form} — ${c.meaning}', grid: buildWordGrid(c.form, rng, difficulty: difficulty)));
++      } else {
++        final shuffled = [...letters]..shuffle(rng);
++        if (shuffled.join() == c.form) {
++          final other = shuffled.indexWhere((letter) => letter != shuffled.first);
++          final first = shuffled.first;
++          shuffled[0] = shuffled[other];
++          shuffled[other] = first;
++        }
++        rounds.add(GameRound('Build the word for “${c.meaning}”.', c.form, shuffled,
++          hint: '${c.form} — ${c.meaning}'));
++      }
++      if (rounds.length >= limit) break;
++    }
++  } else if (mode == GameMode.proverbs) {
++    // Cultural games have no grammar-topic association. Never leak into a
++    // topic-specific challenge, and use only the existing runtime asset feed.
++    if (topicIds != null) return const [];
++    final meaningBySaying = <String, Set<String>>{};
++    for (final proverb in proverbs) {
++      meaningBySaying.putIfAbsent(exactKey(proverb.kikuyu), () => {}).add(exactKey(proverb.meaning));
++    }
++    final seen = <String>{};
++    final eligible = proverbs.where((p) => p.kikuyu.trim().isNotEmpty && p.meaning.trim().isNotEmpty &&
++      meaningBySaying[exactKey(p.kikuyu)]?.length == 1 && seen.add(exactKey(p.kikuyu))).toList()..shuffle(rng);
++    for (final proverb in eligible.take(limit)) {
++      final meanings = <String>{exactKey(proverb.meaning)};
++      final other = eligible.where((p) => p.id != proverb.id).toList()..shuffle(rng);
++      final options = [proverb.meaning];
++      for (final candidate in other) {
++        if (meanings.add(exactKey(candidate.meaning))) options.add(candidate.meaning);
++        if (options.length == 4) break;
++      }
++      if (options.length != 4) continue;
++      rounds.add(GameRound('What does this proverb mean?\n${proverb.kikuyu}', proverb.meaning,
++        options..shuffle(rng), hint: proverb.whenToUse ?? ''));
+     }
+   } else if (mode == GameMode.spelling) {
+     for (final c in pairs) {
+@@ -105,3 +166,45 @@ List<GameRound> buildGameRounds(StudyContent study, GameMode mode, {Set<String>?
+   }
+   return rounds;
+ }
++
++/// A compact square grid containing the target in one straight line. Both
++/// forward and backward selections are accepted, including incidental matches.
++List<String> buildWordGrid(String word, Random random, {GameDifficulty difficulty = GameDifficulty.standard}) {
++  if (word.isEmpty) throw ArgumentError.value(word, 'word', 'Must not be empty');
++  final size = max(difficulty == GameDifficulty.hard ? 8 : 5, word.length);
++  const alphabet = 'aeiouĩũbdghkmnprstwy';
++  final grid = List.generate(size * size, (_) => alphabet[random.nextInt(alphabet.length)]);
++  final directions = [(0, 1), (1, 0),
++    if (difficulty != GameDifficulty.easy) ...[(1, 1), (1, -1), (0, -1), (-1, 0), (-1, -1), (-1, 1)],
++  ];
++  final placements = <(int, int, int, int)>[];
++  for (var row = 0; row < size; row++) {
++    for (var col = 0; col < size; col++) {
++      for (final (dr, dc) in directions) {
++        final endRow = row + dr * (word.length - 1);
++        final endCol = col + dc * (word.length - 1);
++        if (endRow >= 0 && endRow < size && endCol >= 0 && endCol < size) {
++          placements.add((row, col, dr, dc));
++        }
++      }
++    }
++  }
++  final (row, col, dr, dc) = placements[random.nextInt(placements.length)];
++  for (var i = 0; i < word.length; i++) {
++    grid[(row + dr * i) * size + col + dc * i] = word[i];
++  }
++  return grid;
++}
++
++List<int> wordGridLine(int size, int start, int end) {
++  if (size < 1 || start < 0 || end < 0 || start >= size * size || end >= size * size) return const [];
++  final dr = end ~/ size - start ~/ size;
++  final dc = end % size - start % size;
++  if (dr != 0 && dc != 0 && dr.abs() != dc.abs()) return const [];
++  return [for (var i = 0; i <= max(dr.abs(), dc.abs()); i++) start + i * (dr.sign * size + dc.sign)];
++}
++
++bool wordGridMatches(List<String> grid, List<int> line, String answer) {
++  final text = line.map((i) => grid[i]).join();
++  return text == answer || text.split('').reversed.join() == answer;
++}
+diff --git a/lib/games/game_progress.dart b/lib/games/game_progress.dart
+index 29b32ea..92f585b 100644
+--- a/lib/games/game_progress.dart
++++ b/lib/games/game_progress.dart
+@@ -8,13 +8,18 @@ import '../lessons/reading_position.dart';
+ import 'game_content.dart';
+ 
+ class GameAttempt {
+-  const GameAttempt(this.mode, this.correct, this.total, this.combo);
++  const GameAttempt(this.mode, this.correct, this.total, this.combo, {this.outcomes = const {}, this.review = false});
+   final GameMode mode;
+   final int correct, total, combo;
+-  Map<String, dynamic> toJson() => {'mode': mode.name, 'correct': correct, 'total': total, 'combo': combo};
++  final Map<String, bool> outcomes;
++  final bool review;
++  Map<String, dynamic> toJson() => {'mode': mode.name, 'correct': correct, 'total': total, 'combo': combo, if (outcomes.isNotEmpty) 'outcomes': outcomes, if (review) 'review': true};
+   factory GameAttempt.fromJson(Map<String, dynamic> j) {
+-    final attempt = GameAttempt(GameMode.values.byName(j['mode'] as String), j['correct'] as int, j['total'] as int, j['combo'] as int);
+-    if (attempt.total < 1 || attempt.correct < 0 || attempt.correct > attempt.total || attempt.combo < 0 || attempt.combo > attempt.correct) {
++    final attempt = GameAttempt(GameMode.values.byName(j['mode'] as String), j['correct'] as int, j['total'] as int, j['combo'] as int, outcomes: j['outcomes'] == null ? const {} : Map<String, bool>.from(j['outcomes'] as Map), review: j['review'] as bool? ?? false);
++    if (attempt.total < 1 || attempt.correct < 0 || attempt.correct > attempt.total || attempt.combo < 0 || attempt.combo > attempt.correct ||
++      (attempt.outcomes.isNotEmpty && (attempt.outcomes.length != attempt.total ||
++        attempt.outcomes.values.where((correct) => correct).length != attempt.correct ||
++        attempt.outcomes.keys.any((key) => key.isEmpty || key.length > 8192)))) {
+       throw const FormatException('Invalid game attempt');
+     }
+     return attempt;
+@@ -47,6 +52,15 @@ class GameProgress {
+     }
+     return (correct: correct, total: total, bestCombo: bestCombo, sessions: sessions);
+   }
++  /// Latest recorded result per distinct challenge, in saved session order.
++  /// Old attempts without round data are intentionally excluded.
++  Map<String, bool> latestOutcomes(GameMode mode) {
++    final result = <String, bool>{};
++    for (final attempt in attempts.values.where((a) => a.mode == mode)) {
++      result.addAll(attempt.outcomes);
++    }
++    return result;
++  }
+   /// A session-length suggestion, not a linguistic mastery estimate.
+   int recommendedRounds(GameMode mode) {
+     final s = stats(mode);
+@@ -72,16 +86,21 @@ class GameProgressStore {
+     });
+   }
+   Future<GameProgress> snapshot() async { await _pending; return _read(await _file()); }
+-  Future<int> record(String id, int correct, int total, {GameMode? mode, int combo = 0}) {
++  Future<int> record(String id, int correct, int total, {GameMode? mode, int combo = 0, Map<String, bool> outcomes = const {}, bool review = false}) {
+     if (total < 1 || correct < 0 || correct > total || combo < 0 || combo > correct) throw ArgumentError('Invalid game result');
++    final roundResults = Map<String, bool>.of(outcomes);
++    if (((review || roundResults.isNotEmpty) && mode == null) ||
++        (roundResults.isNotEmpty && (roundResults.length != total || roundResults.values.where((v) => v).length != correct || roundResults.keys.any((k) => k.isEmpty || k.length > 8192)))) {
++      throw ArgumentError('Invalid round outcomes');
++    }
+     final task = _pending.then((_) async {
+       final f = await _file(); final previous = await _read(f);
+       final existing = previous.events[id];
+       if (existing != null) return existing.xp;
+       final day = learningDay(_now());
+-      final award = math.min(baseXp(correct, total), math.max(0, dailyXpLimit - previous.xpOn(day)));
++      final award = review ? 0 : math.min(baseXp(correct, total), math.max(0, dailyXpLimit - previous.xpOn(day)));
+       final events = {...previous.events, id: (day: day, xp: award, perfect: correct == total)};
+-      final attempts = {...previous.attempts, if (mode != null) id: GameAttempt(mode, correct, total, combo)};
++      final attempts = {...previous.attempts, if (mode != null) id: GameAttempt(mode, correct, total, combo, outcomes: roundResults, review: review)};
+       await f.parent.create(recursive: true);
+       final tmp = File('${f.path}.tmp');
+       await tmp.writeAsString(jsonEncode(events.map((key,e) => MapEntry(key, {'day': e.day, 'xp': e.xp, 'perfect': e.perfect, if (attempts.containsKey(key)) 'attempt': attempts[key]!.toJson()}))), flush: true);
+diff --git a/lib/games/game_visuals.dart b/lib/games/game_visuals.dart
+index 9a7ab4d..4934e33 100644
+--- a/lib/games/game_visuals.dart
++++ b/lib/games/game_visuals.dart
+@@ -18,6 +18,10 @@ const gameStyles = <GameMode, GameStyle>{
+   GameMode.nounClasses: GameStyle(Color(0xFF16727A), Icons.category_outlined, 'Sort words into noun groups.'),
+   GameMode.translation: GameStyle(Color(0xFF355D80), Icons.translate, 'Translate words and phrases.'),
+   GameMode.stories: GameStyle(Color(0xFF77502C), Icons.auto_stories, 'Recall meanings from the reading collection.'),
++  GameMode.memory: GameStyle(Color(0xFF7B397C), Icons.style, 'Turn over cards and remember matching meanings.'),
++  GameMode.wordSearch: GameStyle(Color(0xFF326D48), Icons.grid_on, 'Find a hidden Gĩkũyũ word in a letter grid.'),
++  GameMode.scramble: GameStyle(Color(0xFF80501B), Icons.shuffle, 'Unscramble a word using its meaning.'),
++  GameMode.proverbs: GameStyle(Color(0xFF884938), Icons.format_quote, 'Connect a Gĩkũyũ saying to its meaning.'),
+   GameMode.prefixes: GameStyle(Color(0xFFAA4E32), Icons.text_fields, 'Find the right word beginning.'),
+ };
+ 
+diff --git a/lib/games/puzzle_boards.dart b/lib/games/puzzle_boards.dart
+new file mode 100644
+index 0000000..ad18a06
+--- /dev/null
++++ b/lib/games/puzzle_boards.dart
+@@ -0,0 +1,144 @@
++import 'dart:math';
++import 'package:flutter/material.dart';
++import 'game_content.dart';
++import 'game_visuals.dart';
++
++/// Cards remain face-down until selected. Mismatches stay visible until the
++/// learner explicitly continues, avoiding timers and accidental selection.
++class MemoryBoard extends StatefulWidget {
++  const MemoryBoard({super.key, required this.round, required this.accent, required this.onResult});
++  final GameRound round;
++  final Color accent;
++  final ValueChanged<bool> onResult;
++
++  @override
++  State<MemoryBoard> createState() => _MemoryBoardState();
++}
++
++class _MemoryBoardState extends State<MemoryBoard> {
++  late final List<({String pair, String text, bool word})> _cards;
++  final _matched = <int>{};
++  int? _first, _second;
++  int _misses = 0;
++  int get _allowedMisses => widget.round.pairs.length;
++
++  @override
++  void initState() {
++    super.initState();
++    _cards = [for (final e in widget.round.pairs.entries) ...[
++      (pair: e.key, text: e.key, word: true),
++      (pair: e.key, text: e.value, word: false),
++    ]]..shuffle(Random());
++  }
++
++  void _flip(int i) {
++    if (_matched.contains(i) || _first == i || _second != null) return;
++    if (_first == null) {
++      setState(() => _first = i);
++      return;
++    }
++    final first = _first!;
++    final match = _cards[first].pair == _cards[i].pair && _cards[first].word != _cards[i].word;
++    setState(() {
++      if (match) {
++        _matched.addAll([first, i]);
++        _first = null;
++      } else {
++        _second = i;
++        _misses++;
++      }
++    });
++    if (_matched.length == _cards.length) widget.onResult(_misses <= _allowedMisses);
++  }
++
++  @override
++  Widget build(BuildContext context) => Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
++    Text('${_matched.length ~/ 2} of ${_cards.length ~/ 2} pairs found', textAlign: TextAlign.center),
++    Text('Mismatches: $_misses · target: $_allowedMisses or fewer', textAlign: TextAlign.center),
++    const SizedBox(height: 12),
++    LayoutBuilder(builder: (context, constraints) {
++      final columns = constraints.maxWidth >= 620 ? 3 : 2;
++      final width = (constraints.maxWidth - (columns - 1) * 10) / columns;
++      return Wrap(spacing: 10, runSpacing: 10, children: [
++        for (var i = 0; i < _cards.length; i++) SizedBox(width: width, child: _tile(i)),
++      ]);
++    }),
++    const SizedBox(height: 12),
++    if (_second != null) ...[
++      const Text('Those cards do not match. Remember them and try again.', textAlign: TextAlign.center),
++      OutlinedButton(onPressed: () => setState(() { _first = null; _second = null; }), child: const Text('Turn cards back')),
++    ] else if (_matched.length < _cards.length)
++      Text(_first == null ? 'Turn over a card.' : 'Find its matching card.', textAlign: TextAlign.center),
++  ]);
++
++  Widget _tile(int i) {
++    final matched = _matched.contains(i);
++    final visible = matched || _first == i || _second == i;
++    return Semantics(label: 'Card ${i + 1}', child: GameTile(
++      label: visible ? '${_cards[i].word ? 'Gĩkũyũ' : 'English'}\n${_cards[i].text}' : 'Card ${i + 1}',
++      accent: widget.accent, large: true, correct: matched,
++      selected: visible && !matched, icon: visible ? null : Icons.help_outline,
++      onTap: matched || _first == i || _second != null ? null : () => _flip(i),
++    ));
++  }
++}
++
++/// Tap two endpoints instead of requiring drag gestures. All eight straight
++/// directions are supported, and accidental non-linear selections are ignored.
++class WordSearchBoard extends StatefulWidget {
++  const WordSearchBoard({super.key, required this.round, required this.accent, required this.onResult});
++  final GameRound round;
++  final Color accent;
++  final ValueChanged<bool> onResult;
++  @override
++  State<WordSearchBoard> createState() => _WordSearchBoardState();
++}
++
++class _WordSearchBoardState extends State<WordSearchBoard> {
++  int? _start;
++  List<int> _line = const [];
++  bool _finished = false;
++  String? _notice;
++
++  void _tap(int i) {
++    if (_finished) return;
++    if (_start == null || _start == i) {
++      setState(() { _start = _start == i ? null : i; _notice = null; });
++      return;
++    }
++    final line = wordGridLine(sqrt(widget.round.grid.length).round(), _start!, i);
++    if (line.length != widget.round.answer.length) {
++      setState(() { _start = i; _notice = 'Select a straight line of ${widget.round.answer.length} letters.'; });
++      return;
++    }
++    setState(() { _line = line; _finished = true; });
++    widget.onResult(wordGridMatches(widget.round.grid, line, widget.round.answer));
++  }
++
++  @override
++  Widget build(BuildContext context) {
++    final size = sqrt(widget.round.grid.length).round();
++    final scheme = Theme.of(context).colorScheme;
++    return Column(children: [
++      Text('Find ${widget.round.answer.length} letters in a straight line. Tap the first and last letters.', textAlign: TextAlign.center),
++      const SizedBox(height: 12),
++      ConstrainedBox(constraints: const BoxConstraints(maxWidth: 480), child: LayoutBuilder(builder: (context, constraints) {
++        final width = max(44.0, (constraints.maxWidth - 4 * (size - 1)) / size);
++        return SingleChildScrollView(scrollDirection: Axis.horizontal, child: Column(children: [
++          for (var row = 0; row < size; row++) Padding(padding: const EdgeInsets.only(bottom: 4), child: Row(mainAxisSize: MainAxisSize.min, children: [
++            for (var col = 0; col < size; col++) Padding(padding: EdgeInsets.only(right: col == size - 1 ? 0 : 4), child: Builder(builder: (context) {
++              final i = row * size + col;
++              final selected = _start == i || _line.contains(i);
++              return Semantics(button: true, selected: selected, label: 'Row ${row + 1}, column ${col + 1}: ${widget.round.grid[i]}', excludeSemantics: true,
++                child: Material(color: selected ? widget.accent : scheme.surfaceContainerHighest, borderRadius: BorderRadius.circular(8), child: InkWell(
++                  onTap: _finished ? null : () => _tap(i), borderRadius: BorderRadius.circular(8), child: SizedBox(width: width, height: 48, child: Center(child: Text(widget.round.grid[i], style: TextStyle(fontSize: 20, fontWeight: FontWeight.w700, color: selected ? Colors.white : scheme.onSurface)))),
++                )));
++            })),
++          ])),
++        ]));
++      })),
++      if (_notice != null) Text(_notice!, textAlign: TextAlign.center),
++      if (_start != null && !_finished) TextButton(onPressed: () => setState(() { _start = null; _notice = null; }), child: const Text('Clear selection')),
++    ]);
++  }
++}
+diff --git a/lib/proverbs/proverbs_data.dart b/lib/proverbs/proverbs_data.dart
+index ee6014a..81e0abf 100644
+--- a/lib/proverbs/proverbs_data.dart
++++ b/lib/proverbs/proverbs_data.dart
+@@ -45,14 +45,14 @@ class Proverb {
+   ].join('\n');
+ }
+ 
+-final proverbsProvider = FutureProvider<List<Proverb>>((ref) async {
+-  final raw = await rootBundle.loadString('assets/proverbs/proverbs.json');
+-  return (jsonDecode(raw) as List)
++List<Proverb> decodeProverbs(String raw) => (jsonDecode(raw) as List)
+       .cast<Map<String, dynamic>>()
+       .where((e) => (e['id'] as int) <= 100 || (e['linguisticReview'] == 'approved' && e['rightsReview'] == 'approved'))
+       .map(Proverb.fromJson)
+       .toList();
+-});
++
++final proverbsProvider = FutureProvider<List<Proverb>>((ref) async =>
++    decodeProverbs(await rootBundle.loadString('assets/proverbs/proverbs.json')));
+ 
+ /// Favourite proverb ids, saved in a small JSON file so no database change is needed.
+ class ProverbFavorites extends StateNotifier<Set<int>> {
+diff --git a/lib/screens/games_screen.dart b/lib/screens/games_screen.dart
+index 848234d..17e9ff3 100644
+--- a/lib/screens/games_screen.dart
++++ b/lib/screens/games_screen.dart
+@@ -1,9 +1,12 @@
++import 'dart:math';
+ import 'package:flutter/material.dart';
+ import 'package:flutter/services.dart';
+ import 'package:flutter_riverpod/flutter_riverpod.dart';
+ import '../games/game_content.dart';
+ import '../games/game_progress.dart';
+ import '../games/game_visuals.dart';
++import '../games/puzzle_boards.dart';
++import '../proverbs/proverbs_data.dart';
+ import '../learning/learning_providers.dart';
+ import '../lessons/reading_position.dart';
+ import '../lessons/learner_content.dart';
+@@ -12,7 +15,7 @@ import '../theme/app_theme.dart';
+ import '../widgets/common.dart';
+ import 'practice_screen.dart';
+ 
+-const gameLabels = {GameMode.bubbles:'Bubble Pop', GameMode.matching:'Match the pairs', GameMode.spelling:'Complete the word', GameMode.sentences:'Sentence builder', GameMode.grammar:'Grammar challenge', GameMode.nounClasses:'Noun class challenge', GameMode.prefixes:'Prefix challenge', GameMode.translation:'Translation challenge', GameMode.stories:'Story challenge'};
++const gameLabels = {GameMode.bubbles:'Bubble Pop', GameMode.matching:'Match the pairs', GameMode.spelling:'Complete the word', GameMode.sentences:'Sentence builder', GameMode.grammar:'Grammar challenge', GameMode.nounClasses:'Noun class challenge', GameMode.prefixes:'Prefix challenge', GameMode.translation:'Translation challenge', GameMode.stories:'Story challenge', GameMode.memory:'Memory cards', GameMode.wordSearch:'Word search', GameMode.scramble:'Word scramble', GameMode.proverbs:'Proverb challenge'};
+ 
+ 
+ class GamesScreen extends ConsumerWidget {
+@@ -20,29 +23,68 @@ class GamesScreen extends ConsumerWidget {
+   final bool embedded;
+   final Set<String>? topicIds;
+   @override
+-  Widget build(BuildContext context, WidgetRef ref) => Scaffold(appBar: embedded ? null : AppBar(title: Text(topicIds == null ? 'Learning games' : 'Stage challenge')),
+-    body: ref.watch(studyContentProvider).when(loading:()=>const Center(child:CircularProgressIndicator()),
+-      error:(_,__)=>Center(child:TextButton(onPressed:()=>ref.invalidate(studyContentProvider),child:const Text('Retry loading offline games'))),
+-      data:(study)=>ListView(padding:const EdgeInsets.all(20),children:[
+-        const ScreenHeader(eyebrow:'Play offline',title:'Choose your challenge.',subtitle:'Build your skills one round at a time. No internet needed.'),
+-        const GameRewardsCard(), const SizedBox(height:16),
+-        if (embedded) ...[FilledButton.icon(onPressed: () => Navigator.push(context, MaterialPageRoute<void>(builder: (_) => const PracticeScreen(standalone: true))), icon: const Icon(Icons.bolt), label: const Text("Practice & revision")), const SizedBox(height: 16)],
+-        for(final mode in GameMode.values) ...[
+-          GameBanner(mode: mode, title: gameLabels[mode]!, onTap: () async {
+-            final recommended = ref.read(gameProgressProvider).valueOrNull?.recommendedRounds(mode) ?? 5;
+-            final count = await showModalBottomSheet<int>(context: context, builder: (sheet) => SafeArea(child: ListView(shrinkWrap: true, padding: const EdgeInsets.all(20), children: [
+-              Text(gameLabels[mode]!, style: Theme.of(sheet).textTheme.headlineSmall),
+-              const Text('Choose a session length.'),
+-              for (final entry in const [(3, 'Quick'), (5, 'Standard'), (10, 'Extended')])
+-                ListTile(title: Text(entry.$2), subtitle: Text('Up to ${entry.$1} rounds${entry.$1 == recommended ? ' · suggested' : ''}'), trailing: const Icon(Icons.chevron_right), onTap: () => Navigator.pop(sheet, entry.$1)),
+-            ])));
+-            if (count == null || !context.mounted) return;
+-            final rounds = buildGameRounds(study, mode, topicIds: topicIds, limit: count);
+-            if (rounds.isEmpty) { ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text('Not enough examples for this game in this selection. Try another game.'))); return; }
+-            Navigator.push(context, MaterialPageRoute<void>(builder: (_) => _GamePlay(mode: mode, rounds: rounds)));
+-          }), const SizedBox(height: 12),
+-        ],
++  Widget build(BuildContext context, WidgetRef ref) {
++    final proverbState = topicIds == null ? ref.watch(proverbsProvider) : null;
++    final proverbs = proverbState?.valueOrNull ?? const <Proverb>[];
++    return Scaffold(appBar: embedded ? null : AppBar(title: Text(topicIds == null ? 'Learning games' : 'Stage challenge')),
++      body: ref.watch(studyContentProvider).when(loading:()=>const Center(child:CircularProgressIndicator()),
++        error:(_,__)=>Center(child:TextButton(onPressed:()=>ref.invalidate(studyContentProvider),child:const Text('Retry loading offline games'))),
++        data:(study) {
++          final available = {for (final mode in GameMode.values) if (buildGameRounds(study, mode, topicIds: topicIds, proverbs: proverbs, limit: 1, random: Random(42)).isNotEmpty) mode};
++          const groups = <String, List<GameMode>>{
++            'Vocabulary arcade': [GameMode.bubbles, GameMode.matching, GameMode.memory, GameMode.translation],
++            'Word workshop': [GameMode.spelling, GameMode.wordSearch, GameMode.scramble],
++            'Build your language': [GameMode.sentences, GameMode.grammar, GameMode.nounClasses, GameMode.prefixes],
++            'Stories & culture': [GameMode.stories, GameMode.proverbs],
++          };
++          return ListView(padding:const EdgeInsets.all(20),children:[
++            const ScreenHeader(eyebrow:'Play offline',title:'Choose your challenge.',subtitle:'Build your skills one round at a time. No internet needed.'),
++            const GameRewardsCard(), const SizedBox(height:16),
++            if (embedded) ...[FilledButton.icon(onPressed: () => Navigator.push(context, MaterialPageRoute<void>(builder: (_) => const PracticeScreen(standalone: true))), icon: const Icon(Icons.bolt), label: const Text('Practice & revision')), const SizedBox(height: 16)],
++            if (available.isEmpty) const Text('No suitable games for this topic yet. Try practice or the full Play section.'),
++            for (final group in groups.entries) if (group.value.any(available.contains)) ...[
++              Text(group.key, style: Theme.of(context).textTheme.titleLarge), const SizedBox(height: 10),
++              for (final mode in group.value.where(available.contains)) ...[
++                GameBanner(mode: mode, title: gameLabels[mode]!, onTap: () => _launch(context, ref, study, mode, proverbs)),
++                const SizedBox(height: 10),
++              ],
++              const SizedBox(height: 8),
++            ],
++            if (proverbState?.isLoading ?? false) const LinearProgressIndicator(),
++            if (proverbState?.hasError ?? false) TextButton(onPressed: () => ref.invalidate(proverbsProvider), child: const Text('Retry loading proverb challenges')),
++          ]);
++        }));
++  }
++
++  Future<void> _launch(BuildContext context, WidgetRef ref, StudyContent study, GameMode mode, List<Proverb> proverbs) async {
++    final recommended = ref.read(gameProgressProvider).valueOrNull?.recommendedRounds(mode) ?? 5;
++    final count = await showModalBottomSheet<int>(context: context, builder: (sheet) => SafeArea(child: ListView(shrinkWrap: true, padding: const EdgeInsets.all(20), children: [
++      Text(gameLabels[mode]!, style: Theme.of(sheet).textTheme.headlineSmall),
++      Text(gameStyles[mode]!.description), const SizedBox(height: 10),
++      const Text('Choose a session length.'),
++      for (final entry in const [(3, 'Quick'), (5, 'Standard'), (10, 'Extended')])
++        ListTile(title: Text(entry.$2), subtitle: Text('Up to ${entry.$1} rounds${entry.$1 == recommended ? ' · suggested' : ''}'), trailing: const Icon(Icons.chevron_right), onTap: () => Navigator.pop(sheet, entry.$1)),
++    ])));
++    if (count == null || !context.mounted) return;
++    var difficulty = GameDifficulty.standard;
++    if (const {GameMode.memory, GameMode.wordSearch, GameMode.scramble}.contains(mode)) {
++      final selected = await showModalBottomSheet<GameDifficulty>(context: context, builder: (sheet) => SafeArea(child: ListView(shrinkWrap: true, padding: const EdgeInsets.all(20), children: [
++        Text('Choose difficulty', style: Theme.of(sheet).textTheme.headlineSmall),
++        for (final level in GameDifficulty.values) ListTile(
++          title: Text(switch (level) { GameDifficulty.easy => 'Easy', GameDifficulty.standard => 'Standard', GameDifficulty.hard => 'Hard' }),
++          subtitle: Text(mode == GameMode.memory ? '${2 + level.index} pairs per board' : level == GameDifficulty.easy ? 'Shorter words' : level == GameDifficulty.hard ? 'Longer words${mode == GameMode.wordSearch ? ' · larger grid' : ''}' : 'Mixed word lengths'),
++          enabled: buildGameRounds(study, mode, topicIds: topicIds, proverbs: proverbs, limit: 1, random: Random(42), difficulty: level).isNotEmpty,
++          trailing: const Icon(Icons.chevron_right), onTap: () => Navigator.pop(sheet, level),
++        ),
+       ])));
++      if (selected == null || !context.mounted) return;
++      difficulty = selected;
++    }
++    final rounds = buildGameRounds(study, mode, topicIds: topicIds, limit: count, proverbs: proverbs, difficulty: difficulty);
++    if (rounds.isEmpty) { ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text('Not enough examples for this game in this selection. Try another game.'))); return; }
++    Navigator.push(context, MaterialPageRoute<void>(builder: (_) => _GamePlay(mode: mode, rounds: rounds)));
++  }
++
+ }
+ 
+ class GameRewardsCard extends ConsumerWidget {
+@@ -63,13 +105,14 @@ class GameRewardsCard extends ConsumerWidget {
+       Wrap(spacing:18,runSpacing:8,children:[Text('Level ${p.level} · $xp XP',style:Theme.of(context).textTheme.titleLarge),Text('$streak day streak'),Text('${p.events.length} games')]),
+       const SizedBox(height:12),Text('Daily game goal · $todayXp/50 XP'),const SizedBox(height:6),AppProgressBar((todayXp/50).clamp(0.0,1.0).toDouble(),color:AppColors.green),
+       const SizedBox(height:12),Wrap(spacing:8,runSpacing:6,children:[Chip(avatar:Icon(p.events.isNotEmpty?Icons.emoji_events:Icons.lock_outline,size:18),label:const Text('First game')),Chip(avatar:Icon(p.perfect>0?Icons.star:Icons.lock_outline,size:18),label:const Text('Perfect round')),Chip(avatar:Icon(streak>=7?Icons.local_fire_department:Icons.lock_outline,size:18),label:const Text('7-day streak'))]),
+-      const Text('XP reflects correct game rounds, with a daily cap. Reading and practice are tracked separately.'),
+-      if (showDetails && p.attempts.isNotEmpty) ...[const SizedBox(height: 12), const Text('Game performance · recorded rounds'), for (final mode in GameMode.values) if (p.stats(mode).total > 0) Padding(padding: const EdgeInsets.only(top: 8), child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [Text('${gameLabels[mode]} · ${p.stats(mode).correct}/${p.stats(mode).total} correct · best combo ${p.stats(mode).bestCombo}'), AppProgressBar(p.stats(mode).correct / p.stats(mode).total, color: AppColors.green)]))],
++      const Text('XP reflects correct game rounds, with a daily cap. Mistake revision earns no XP. Reading and practice are tracked separately.'),
++      if (showDetails && p.attempts.isNotEmpty) ...[const SizedBox(height: 12), const Text('Game performance · recorded rounds'), for (final mode in GameMode.values) if (p.stats(mode).total > 0) Padding(padding: const EdgeInsets.only(top: 8), child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [Text('${gameLabels[mode]} · ${p.stats(mode).correct}/${p.stats(mode).total} correct · best combo ${p.stats(mode).bestCombo}'), if (p.latestOutcomes(mode).isNotEmpty) Text('Latest distinct challenges: ${p.latestOutcomes(mode).values.where((v) => v).length} correct · ${p.latestOutcomes(mode).values.where((v) => !v).length} to revisit'), AppProgressBar(p.stats(mode).correct / p.stats(mode).total, color: AppColors.green)]))],
+     ])); });
+ }
+ 
+ class _GamePlay extends ConsumerStatefulWidget {
+-  const _GamePlay({required this.mode,required this.rounds});
++  const _GamePlay({required this.mode,required this.rounds, this.review = false});
++  final bool review;
+   final GameMode mode; final List<GameRound> rounds;
+   @override ConsumerState<_GamePlay> createState()=>_GamePlayState();
+ }
+@@ -79,10 +122,14 @@ class _GamePlayState extends ConsumerState<_GamePlay> {
+   String? _selected, _left, _message;
+   bool _answered=false, _right=false, _finished=false, _saving=false, _saved=false, _matchMistake=false;
+   final _matched=<String>{}; final _words=<int>[];
++  final _outcomes = <String, bool>{};
++  final _missed = <GameRound>[];
+   Color get accent => gameStyles[widget.mode]!.color;
+   GameRound get r=>widget.rounds[_index];
+   void _judge(bool correct) {
+     if (_answered) return;
++    _outcomes[r.identity(widget.mode)] = correct;
++    if (!correct) _missed.add(r);
+     setState((){_answered=true;_right=correct;if(correct){_correct++; _combo++; if (_combo > _bestCombo) _bestCombo = _combo;} else {_combo = 0;}});
+     if (!MediaQuery.disableAnimationsOf(context)) { if(correct) { HapticFeedback.lightImpact(); } else { HapticFeedback.selectionClick(); } }
+   }
+@@ -95,7 +142,7 @@ class _GamePlayState extends ConsumerState<_GamePlay> {
+   }
+   Future<void> _save() async {
+     if(_saving||_saved)return;setState(()=>_saving=true);
+-    try {final awarded = await ref.read(gameProgressStoreProvider).record(_id,_correct,widget.rounds.length, mode: widget.mode, combo: _bestCombo); if(mounted){ref.invalidate(gameProgressProvider);setState(() { _saved=true; _awardedXp=awarded; });}}
++    try {final awarded = await ref.read(gameProgressStoreProvider).record(_id,_correct,widget.rounds.length, mode: widget.mode, combo: _bestCombo, outcomes: _outcomes, review: widget.review); if(mounted){ref.invalidate(gameProgressProvider);setState(() { _saved=true; _awardedXp=awarded; });}}
+     catch(_){if(mounted)ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content:Text('Could not save rewards. Retry before leaving.')));}
+     finally{if(mounted)setState(()=>_saving=false);}
+   }
+@@ -144,6 +191,29 @@ class _GamePlayState extends ConsumerState<_GamePlay> {
+           Text(_message ?? 'Select a word, then its matching meaning.'),
+           const SizedBox(height: 8), Text('${_matched.length} / ${r.pairs.length} pairs connected'),
+         ]);
++      case GameMode.memory:
++        return MemoryBoard(key: ValueKey('memory-$_index'), round: r, accent: accent, onResult: _judge);
++      case GameMode.wordSearch:
++        return WordSearchBoard(key: ValueKey('search-$_index'), round: r, accent: accent, onResult: _judge);
++      case GameMode.scramble:
++        return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
++          Text('Your word · ${_words.length}/${r.options.length} letters', textAlign: TextAlign.center),
++          const SizedBox(height: 12),
++          SurfaceCard(border: accent, child: Wrap(alignment: WrapAlignment.center, spacing: 8, runSpacing: 8, children: [
++            if (_words.isEmpty) const Text('Tap letters below to build the word.'),
++            for (final i in _words) InputChip(label: Text(r.options[i]), onDeleted: _answered ? null : () => setState(() => _words.remove(i))),
++          ])),
++          const SizedBox(height: 20),
++          Wrap(alignment: WrapAlignment.center, spacing: 8, runSpacing: 8, children: [
++            for (var i = 0; i < r.options.length; i++) SizedBox(width: 58, child: GameTile(label: r.options[i], accent: accent, selected: _words.contains(i), onTap: _answered || _words.contains(i) ? null : () => setState(() => _words.add(i)))),
++          ]),
++          const SizedBox(height: 16),
++          FilledButton(onPressed: _answered || _words.length != r.options.length ? null : () => _judge(_words.map((i) => r.options[i]).join() == r.answer), child: const Text('Check word')),
++        ]);
++      case GameMode.proverbs:
++        return Column(children: [Icon(Icons.format_quote, size: 56, color: accent), const SizedBox(height: 12),
++          for (final value in r.options) Padding(padding: const EdgeInsets.only(bottom: 10), child: _choice(value)),
++        ]);
+       case GameMode.sentences:
+         return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+           const Text('Your sentence'), const SizedBox(height: 8),
+@@ -189,8 +259,8 @@ class _GamePlayState extends ConsumerState<_GamePlay> {
+       if (_finished) ...[
+         Icon(_correct == widget.rounds.length ? Icons.emoji_events : Icons.flag_circle, color: accent, size: 76), const SizedBox(height: 12),
+         Text('Challenge complete!', style: Theme.of(context).textTheme.headlineMedium, textAlign: TextAlign.center), const SizedBox(height: 16),
+-        SurfaceCard(child: Column(children: [Text('$_correct of ${widget.rounds.length} rounds correct', textAlign: TextAlign.center), const SizedBox(height: 8), AppProgressBar(_correct/widget.rounds.length, color: accent), const SizedBox(height: 12), Text('Best combo: $_bestCombo'), Text(_saved ? '$_awardedXp XP earned' : 'Up to ${GameProgressStore.baseXp(_correct, widget.rounds.length)} XP', style: Theme.of(context).textTheme.headlineSmall)])),
+-        const SizedBox(height: 16), if (_saving) const LinearProgressIndicator() else if (!_saved) FilledButton(onPressed: _save, child: const Text('Retry saving XP')) else ...[const Text('Rewards saved on this device.', textAlign: TextAlign.center), FilledButton(onPressed: () => Navigator.pop(context), child: const Text('Back to games'))],
++        SurfaceCard(child: Column(children: [Text('$_correct of ${widget.rounds.length} rounds correct', textAlign: TextAlign.center), const SizedBox(height: 8), AppProgressBar(_correct/widget.rounds.length, color: accent), const SizedBox(height: 12), Text('Best combo: $_bestCombo'), Text(widget.review ? 'Revision · no XP awarded' : _saved ? '$_awardedXp XP earned' : 'Up to ${GameProgressStore.baseXp(_correct, widget.rounds.length)} XP', style: Theme.of(context).textTheme.headlineSmall)])),
++        const SizedBox(height: 16), if (_saving) const LinearProgressIndicator() else if (!_saved) FilledButton(onPressed: _save, child: const Text('Retry saving XP')) else ...[const Text('Results saved on this device.', textAlign: TextAlign.center), if (_missed.isNotEmpty) OutlinedButton.icon(onPressed: () => Navigator.pushReplacement(context, MaterialPageRoute<void>(builder: (_) => _GamePlay(mode: widget.mode, rounds: List.of(_missed), review: true))), icon: const Icon(Icons.refresh), label: const Text('Retry missed rounds · no XP')), FilledButton(onPressed: () => Navigator.pop(context), child: const Text('Back to games'))],
+       ] else ...[
+         GameBanner(mode: widget.mode, title: 'Round ${_index+1} of ${widget.rounds.length}'), const SizedBox(height: 16),
+         Row(children: [Expanded(child: Text('$_correct correct')), if (_combo > 1) Chip(avatar: const Icon(Icons.local_fire_department_outlined), label: Text('$_combo combo'))]),
+@@ -198,7 +268,7 @@ class _GamePlayState extends ConsumerState<_GamePlay> {
+         if (widget.mode != GameMode.spelling) Text(learnerQuestionPrompt(r.prompt), style: Theme.of(context).textTheme.headlineSmall, textAlign: TextAlign.center),
+         if (widget.mode == GameMode.spelling) Text('Complete the word', style: Theme.of(context).textTheme.headlineSmall, textAlign: TextAlign.center),
+         const SizedBox(height: 20), _board(context),
+-        if (_answered) ...[const SizedBox(height: 18), SurfaceCard(color: _right?AppColors.greenTint:AppColors.roseTint, child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [Text(_right?'Correct!' :'Keep practising', style: Theme.of(context).textTheme.titleMedium), if (!_right && r.answer.isNotEmpty) Text('Correct answer: ${r.answer}'), if (r.hint != r.answer && learnerFeedback(r.hint).isNotEmpty) Text(learnerFeedback(r.hint))])), const SizedBox(height: 12), FilledButton(onPressed: _next, child: Text(_index == widget.rounds.length-1 ? 'Finish' : 'Next round'))],
++        if (_answered) ...[const SizedBox(height: 18), SurfaceCard(color: _right?AppColors.greenTint:AppColors.roseTint, child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [Text(_right?'Correct!' :'Keep practising', style: Theme.of(context).textTheme.titleMedium), if (!_right && r.answer.isNotEmpty) Text('Correct answer: ${r.answer}'), if (!_right && r.pairs.isNotEmpty) for (final pair in r.pairs.entries) Text('${pair.key} — ${pair.value}'), if (r.hint != r.answer && learnerFeedback(r.hint).isNotEmpty) Text(learnerFeedback(r.hint))])), const SizedBox(height: 12), FilledButton(onPressed: _next, child: Text(_index == widget.rounds.length-1 ? 'Finish' : 'Next round'))],
+       ],
+     ])),
+   );
+diff --git a/lib/services/learning_backup.dart b/lib/services/learning_backup.dart
+index b2e28f3..0b2f802 100644
+--- a/lib/services/learning_backup.dart
++++ b/lib/services/learning_backup.dart
+@@ -61,7 +61,7 @@ class LearningBackup {
+             if(!_day(event['day']) || event['xp'] is! int || (event['xp'] as int)<0 || event['perfect'] is! bool) throw const FormatException('Invalid game record');
+             if (event['attempt'] != null) {
+               final attempt = GameAttempt.fromJson(_map(event['attempt']));
+-              if (event['perfect'] != (attempt.correct == attempt.total)) throw const FormatException('Inconsistent game result');
++              if (event['perfect'] != (attempt.correct == attempt.total) || (attempt.review && event['xp'] != 0)) throw const FormatException('Inconsistent game result');
+             }
+           }
+           break;
+diff --git a/test/game_refinements_test.dart b/test/game_refinements_test.dart
+new file mode 100644
+index 0000000..1fbc75b
+--- /dev/null
++++ b/test/game_refinements_test.dart
+@@ -0,0 +1,112 @@
++import 'dart:convert';
++import 'dart:io';
++import 'dart:math';
++import 'package:flutter/material.dart';
++import 'package:flutter_test/flutter_test.dart';
++import 'package:gikuyu_app/games/game_content.dart';
++import 'package:gikuyu_app/games/game_progress.dart';
++import 'package:gikuyu_app/games/puzzle_boards.dart';
++import 'package:gikuyu_app/lessons/study_content.dart';
++import 'package:gikuyu_app/proverbs/proverbs_data.dart';
++
++void main() {
++  final study = StudyContent.fromJson(jsonDecode(File('assets/lessons/study_content.json').readAsStringSync()) as Map<String,dynamic>);
++  final proverbs = decodeProverbs(File('assets/proverbs/proverbs.json').readAsStringSync());
++
++  test('word search contains the exact target in every difficulty and seed', () {
++    for (final level in GameDifficulty.values) {
++      final rounds = buildGameRounds(study, GameMode.wordSearch, random: Random(18), difficulty: level, limit: 50);
++      expect(rounds, isNotEmpty);
++      for (final round in rounds) {
++        for (var seed = 0; seed < 10; seed++) {
++          final grid = buildWordGrid(round.answer, Random(seed), difficulty: level);
++          final size = sqrt(grid.length).round();
++          expect(size * size, grid.length);
++          expect(List.generate(grid.length, (i) => i).any((start) => List.generate(grid.length, (i) => i).any((end) => wordGridMatches(grid, wordGridLine(size, start, end), round.answer))), isTrue, reason: round.answer);
++        }
++      }
++    }
++    expect(wordGridLine(5, 0, 6), [0, 6]);
++    expect(wordGridLine(5, 6, 0), [6, 0]);
++    expect(wordGridLine(5, 4, 20), [4, 8, 12, 16, 20]);
++    expect(wordGridLine(5, 0, 7), isEmpty);
++  });
++
++  test('new games use only existing content and preserve round identities', () {
++    for (final level in GameDifficulty.values) {
++      final memory = buildGameRounds(study, GameMode.memory, difficulty: level, random: Random(9));
++      expect(memory, isNotEmpty);
++      for (final round in memory) {
++        expect(round.pairs.length, level.index + 2);
++        expect(round.pairs.values.toSet(), round.options.toSet());
++        final reordered = GameRound(round.prompt, round.answer, round.options.reversed.toList(), pairs: Map.fromEntries(round.pairs.entries.toList().reversed));
++        expect(round.identity(GameMode.memory), reordered.identity(GameMode.memory));
++      }
++      final words = buildGameRounds(study, GameMode.scramble, difficulty: level, random: Random(7), limit: 100);
++      expect(words, isNotEmpty);
++      for (final round in words) {
++        expect(round.options.join(), isNot(round.answer));
++        expect(round.options.toList()..sort(), round.answer.split('')..sort());
++        expect(study.slides.values.expand((cards) => cards).any((c) => c.kind == 'pair' && c.form == round.answer), isTrue);
++      }
++    }
++    final sayings = buildGameRounds(study, GameMode.proverbs, proverbs: proverbs, random: Random(7));
++    expect(sayings, isNotEmpty);
++    for (final round in sayings) {
++      expect(proverbs.any((p) => round.prompt.endsWith(p.kikuyu) && round.answer == p.meaning), isTrue);
++      expect(round.options.toSet().length, 4);
++    }
++    expect(buildGameRounds(study, GameMode.proverbs, topicIds: {'1.1'}, proverbs: proverbs), isEmpty);
++    expect(buildGameRounds(study, GameMode.memory, limit: 0), isEmpty);
++    for (final mode in GameMode.values) {
++      final rounds = buildGameRounds(study, mode, proverbs: proverbs, random: Random(22), limit: 100);
++      expect(rounds.map((r) => r.identity(mode)).toSet().length, rounds.length, reason: mode.name);
++    }
++  });
++
++  test('latest round outcomes persist and revision does not increase XP', () async {
++    final dir = await Directory.systemTemp.createTemp('gikuyu_round_results');
++    addTearDown(() => dir.delete(recursive: true));
++    final file = File('${dir.path}/games.json');
++    await file.writeAsString(jsonEncode({'old': {'day': '2026-12-17', 'xp': 30, 'perfect': false}}));
++    GameProgressStore open() => GameProgressStore(file: () async => file, now: () => DateTime(2026, 12, 18));
++    final store = open();
++    expect(await store.record('first', 1, 2, mode: GameMode.scramble, combo: 1, outcomes: {'a': true, 'b': false}), 10);
++    expect(await store.record('review', 1, 1, mode: GameMode.scramble, combo: 1, outcomes: {'b': true}, review: true), 0);
++    expect(await store.record('review', 1, 1, mode: GameMode.scramble, combo: 1, outcomes: {'b': true}, review: true), 0);
++    final reopened = await open().snapshot();
++    expect(reopened.xp, 40);
++    expect(reopened.latestOutcomes(GameMode.scramble), {'a': true, 'b': true});
++    expect(reopened.attempts['review']!.review, isTrue);
++    expect(reopened.events.length, 3);
++    expect(() => store.record('bad', 1, 2, mode: GameMode.scramble, outcomes: {'a': true}), throwsArgumentError);
++    expect(() => GameAttempt.fromJson({'mode': 'scramble', 'correct': 1, 'total': 2, 'combo': 1, 'outcomes': {'a': true}}), throwsFormatException);
++  });
++
++  testWidgets('word search is playable by tapping endpoints in both themes', (tester) async {
++    final round = GameRound('Find goat', 'mbũri', const [], grid: ['m', 'b', 'ũ', 'r', 'i', ...List.filled(20, 'a')]);
++    expect(round.grid.length, 25);
++    for (final brightness in Brightness.values) {
++      bool? result;
++      await tester.pumpWidget(MaterialApp(key: ValueKey(brightness), theme: ThemeData(brightness: brightness), home: Scaffold(body: WordSearchBoard(round: round, accent: Colors.green, onResult: (correct) => result = correct))));
++      await tester.tap(find.text('m'));
++      await tester.pump();
++      await tester.tap(find.text('i'));
++      await tester.pump();
++      expect(result, isTrue);
++      expect(tester.takeException(), isNull);
++    }
++  });
++
++  testWidgets('memory card starts hidden and reveals only selected card', (tester) async {
++    const round = GameRound('Match', '', ['goat', 'rabbit'], pairs: {'mbũri': 'goat', 'mbũkũ': 'rabbit'});
++    await tester.pumpWidget(MaterialApp(home: Scaffold(body: MemoryBoard(round: round, accent: Colors.purple, onResult: (_) {}))));
++    expect(find.text('Card 1'), findsOneWidget);
++    expect(find.textContaining('mbũri'), findsNothing);
++    await tester.tap(find.text('Card 1'));
++    await tester.pump();
++    expect(find.text('Card 1'), findsNothing);
++    expect(find.text('Find its matching card.'), findsOneWidget);
++    expect(tester.takeException(), isNull);
++  });
++}
+diff --git a/test/phase234_test.dart b/test/phase234_test.dart
+index 5958444..c919806 100644
+--- a/test/phase234_test.dart
++++ b/test/phase234_test.dart
+@@ -8,6 +8,7 @@ import 'package:gikuyu_app/games/game_visuals.dart';
+ import 'package:gikuyu_app/grammar_path/grammar_path_data.dart';
+ import 'package:gikuyu_app/lessons/lesson_data.dart';
+ import 'package:gikuyu_app/lessons/study_content.dart';
++import 'package:gikuyu_app/proverbs/proverbs_data.dart';
+ 
+ void main() {
+   TestWidgetsFlutterBinding.ensureInitialized();
+@@ -28,12 +29,13 @@ void main() {
+   });
+   test('all game styles and playable rounds exist; scoped rounds remain scoped', () async {
+     final study = StudyContent.fromJson(await repo.study());
++    final proverbs = decodeProverbs(await rootBundle.loadString('assets/proverbs/proverbs.json'));
+     expect(gameStyles.keys.toSet(), GameMode.values.toSet());
+     for (final mode in GameMode.values) {
+-      final rounds = buildGameRounds(study, mode, random: Random(11), limit: 3);
++      final rounds = buildGameRounds(study, mode, random: Random(11), limit: 3, proverbs: proverbs);
+       expect(rounds, isNotEmpty, reason: mode.name);
+       expect(rounds.length, lessThanOrEqualTo(3));
+-      expect(buildGameRounds(study, mode, topicIds: {}, random: Random(11)), isEmpty);
++      expect(buildGameRounds(study, mode, topicIds: {}, random: Random(11), proverbs: proverbs), isEmpty);
+     }
+     for (final r in buildGameRounds(study, GameMode.sentences, random: Random(2), limit: 30)) {
+       expect([...r.options]..sort(), r.answer.split(' ')..sort());
+diff --git a/test/v120_learning_test.dart b/test/v120_learning_test.dart
+index 7a82261..c1a7b1b 100644
+--- a/test/v120_learning_test.dart
++++ b/test/v120_learning_test.dart
+@@ -7,6 +7,7 @@ import 'package:gikuyu_app/games/game_progress.dart';
+ import 'package:gikuyu_app/lessons/learner_content.dart';
+ import 'package:gikuyu_app/lessons/lesson_data.dart';
+ import 'package:gikuyu_app/lessons/study_content.dart';
++import 'package:gikuyu_app/proverbs/proverbs_data.dart';
+ 
+ void main() {
+   final bundle = LessonBundle.fromJson(jsonDecode(File('assets/lessons/lessons.json').readAsStringSync()) as Map<String,dynamic>);
+@@ -30,14 +31,17 @@ void main() {
+       expect(lesson.slides[q.slideIndex].body,contains(q.evidence));
+     }
+   });
++  final proverbs = decodeProverbs(File('assets/proverbs/proverbs.json').readAsStringSync());
+   for(final mode in GameMode.values) {
+     test('$mode generates finite source-linked rounds', () {
+-      final rounds=buildGameRounds(study,mode,random:Random(4));
++      final rounds=buildGameRounds(study,mode,random:Random(4),proverbs:proverbs);
+       expect(rounds,isNotEmpty);expect(rounds.length,lessThanOrEqualTo(5));
+       for(final round in rounds) {
+-        if (mode != GameMode.sentences) expect(round.options.toSet().length,round.options.length);
+-        if(mode==GameMode.matching) {expect(round.pairs.values.toSet(),round.options.toSet());}
++        if (mode != GameMode.sentences && mode != GameMode.scramble) expect(round.options.toSet().length,round.options.length);
++        if(mode==GameMode.matching || mode==GameMode.memory) {expect(round.pairs.values.toSet(),round.options.toSet());}
+         else if(mode==GameMode.sentences) {expect(round.answer.split(' ')..sort(), [...round.options]..sort());}
++        else if(mode==GameMode.scramble) {expect(round.answer.split('')..sort(), [...round.options]..sort());}
++        else if(mode==GameMode.wordSearch) {expect(round.grid, isNotEmpty);}
+         else {expect(round.options,contains(round.answer));}
+       }
+     });

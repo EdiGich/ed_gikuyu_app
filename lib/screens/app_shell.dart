@@ -9,7 +9,7 @@ import '../games/game_progress.dart';
 import '../theme/app_theme.dart';
 import 'home_screen.dart';
 import 'lessons_screen.dart';
-import 'practice_screen.dart';
+import 'games_screen.dart';
 import 'progress_screen.dart';
 import 'tutor_screen.dart';
 
@@ -36,14 +36,14 @@ class _AppShellState extends ConsumerState<AppShell> with WidgetsBindingObserver
     final pages = [
       HomeScreen(onGoTo: go),
       const LessonsScreen(),
-      const PracticeScreen(),
+      GamesScreen(),
       const ProgressScreen(),
       const TutorScreen(),
     ];
     const items = [
       (Icons.home_outlined, 'Home'),
       (Icons.menu_book_outlined, 'Lessons'),
-      (Icons.bolt_outlined, 'Practice'),
+      (Icons.sports_esports_outlined, 'Play'),
       (Icons.bar_chart_rounded, 'Progress'),
       (Icons.auto_awesome_outlined, 'AI Tutor'),
     ];

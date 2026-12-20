@@ -5,6 +5,7 @@ import 'package:path/path.dart' as p;
 import 'package:path_provider/path_provider.dart';
 import '../data/app_database.dart';
 import '../domain/tutor_content.dart';
+import '../games/game_progress.dart';
 import '../knowledge/personal_library.dart';
 
 /// Explicit allowlist. Never traverses secure storage, arbitrary files or models.
@@ -58,6 +59,10 @@ class LearningBackup {
           for(final e in _map(value).values) {
             final event=_map(e);
             if(!_day(event['day']) || event['xp'] is! int || (event['xp'] as int)<0 || event['perfect'] is! bool) throw const FormatException('Invalid game record');
+            if (event['attempt'] != null) {
+              final attempt = GameAttempt.fromJson(_map(event['attempt']));
+              if (event['perfect'] != (attempt.correct == attempt.total) || (attempt.review && event['xp'] != 0)) throw const FormatException('Inconsistent game result');
+            }
           }
           break;
         case 'personal_library_v1.json':

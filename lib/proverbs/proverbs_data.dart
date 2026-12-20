@@ -45,14 +45,14 @@ class Proverb {
   ].join('\n');
 }
 
-final proverbsProvider = FutureProvider<List<Proverb>>((ref) async {
-  final raw = await rootBundle.loadString('assets/proverbs/proverbs.json');
-  return (jsonDecode(raw) as List)
-      .cast<Map<String, dynamic>>()
-      .where((e) => (e['id'] as int) <= 100 || (e['linguisticReview'] == 'approved' && e['rightsReview'] == 'approved'))
-      .map(Proverb.fromJson)
-      .toList();
-});
+List<Proverb> decodeProverbs(String raw) => (jsonDecode(raw) as List)
+    .cast<Map<String, dynamic>>()
+    .where((e) => (e['id'] as int) <= 100 || (e['linguisticReview'] == 'approved' && e['rightsReview'] == 'approved'))
+    .map(Proverb.fromJson)
+    .toList();
+
+final proverbsProvider = FutureProvider<List<Proverb>>((ref) async =>
+    decodeProverbs(await rootBundle.loadString('assets/proverbs/proverbs.json')));
 
 /// Favourite proverb ids, saved in a small JSON file so no database change is needed.
 class ProverbFavorites extends StateNotifier<Set<int>> {
