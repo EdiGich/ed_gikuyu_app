@@ -5,6 +5,7 @@ import 'package:google_generative_ai/google_generative_ai.dart';
 import '../data/app_database.dart';
 import '../lessons/lesson_data.dart';
 import '../lessons/study_content.dart';
+import '../learning/learner_path.dart';
 import '../models/practice.dart';
 import '../providers.dart';
 import '../knowledge/knowledge_index.dart';
@@ -47,7 +48,13 @@ class PracticeBuild {
 }
 
 class PracticeService {
-  PracticeService(this.db, this.study, this.bundle, this.getKey, {Random? random}) : _random = random ?? Random();
+  PracticeService(this.db, this.study, this.bundle, this.getKey, {Random? random, this.path}) : _random = random ?? Random();
+
+  /// Lets a curriculum lesson id be used as a topic: it expands to the
+  /// grammar sections that lesson draws on.
+  final LearnerPath? path;
+  List<String> _sections(String topic) => path?.lesson(topic)?.sources ?? [topic];
+  bool _inTopic(String id, String? topic) => topic == null || _sections(topic).any((s) => id == s || id.startsWith('$s.'));
   final AppDatabase db;
   final StudyContent study;
   final LessonBundle bundle;
@@ -56,7 +63,7 @@ class PracticeService {
   late final KnowledgeIndex _index = KnowledgeIndex(study);
   static const modelName = String.fromEnvironment('GEMINI_PRACTICE_MODEL', defaultValue: 'gemini-3.8-flash');
 
-  List<StudyQuestion> localPool(String? topic) => topic == null ? study.questions : study.questionsFor(topic);
+  List<StudyQuestion> localPool(String? topic) => topic == null ? study.questions : study.questions.where((q) => _inTopic(q.lessonId, topic)).toList();
   String _dedup(PracticeQuestion q) => q.prompt.trim().toLowerCase();
   bool _valid(PracticeQuestion q) => q.type == QuestionType.multipleChoice && q.options.length >= 2 &&
       q.correctIndex >= 0 && q.correctIndex < q.options.length && q.prompt.trim().isNotEmpty &&
@@ -103,7 +110,7 @@ class PracticeService {
   Future<List<PracticeQuestion>> _generate(String? topic, int count) async {
     final key = (await getKey())?.trim() ?? '';
     if (key.isEmpty) throw StateError('Configure your Gemini API key in Settings');
-    final lessons = bundle.lessons.values.where((l) => !l.referenceOnly && (topic == null || l.id == topic || l.id.startsWith('$topic.'))).toList()..shuffle(_random);
+    final lessons = bundle.lessons.values.where((l) => !l.referenceOnly && _inTopic(l.id, topic)).toList()..shuffle(_random);
     final sources = <String, SourceSlide>{};
     var chars = 0;
     for (final lesson in lessons) {
@@ -212,7 +219,8 @@ class PracticeService {
 final practiceServiceProvider = FutureProvider<PracticeService>((ref) async {
   final db = ref.watch(dbProvider);
   final storage = ref.watch(secureStorageProvider);
+  final pathFuture = ref.watch(learnerPathProvider.future);
   final bundleFuture = ref.watch(lessonBundleProvider.future);
   final studyFuture = ref.watch(studyContentProvider.future);
-  return PracticeService(db, await studyFuture, await bundleFuture, storage.getGeminiApiKey);
+  return PracticeService(db, await studyFuture, await bundleFuture, storage.getGeminiApiKey, path: await pathFuture);
 });

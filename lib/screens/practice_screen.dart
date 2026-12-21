@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import '../lessons/lesson_data.dart';
 import '../lessons/learner_content.dart';
+import '../learning/learner_path.dart';
 import '../learning/learning_links.dart';
 import '../learning/learning_navigation.dart';
 import '../learning/learning_providers.dart';
@@ -172,15 +172,16 @@ class _PracticeScreenState extends ConsumerState<PracticeScreen> {
       child: Text(_notice!, style:  TextStyle(color: AppColors.adapt(context, AppColors.ink)))));
 
   Widget _setup() {
-    final bundle = ref.watch(lessonBundleProvider);
+    final path = ref.watch(learnerPathProvider).valueOrNull;
     final service = ref.watch(practiceServiceProvider);
     final available = service.valueOrNull?.localPool(_topic).length;
     final topicSupported = _source != PracticeSource.cached && _source != PracticeSource.review && _source != PracticeSource.challenge;
-    final options = bundle.valueOrNull?.lessons.values.where((l) => !l.referenceOnly).toList() ?? <Lesson>[];
+    final pool = service.valueOrNull;
+    final options = path?.lessons.where((l) => l.id == _topic || (pool != null && pool.localPool(l.id).isNotEmpty)).toList() ?? <LearnerLesson>[];
     final topicValue = options.any((l) => l.id == _topic) ? _topic : null;
     return ListView(padding: const EdgeInsets.fromLTRB(24, 16, 24, 24), children: [
       const ScreenHeader(eyebrow: 'Learn by doing', title: 'Practise Gĩkũyũ.', subtitle: 'Choose a source and complete a finite session.'),
-      SurfaceCard(color: AppColors.greenTint, onTap: _busy ? null : () => Navigator.push(context, MaterialPageRoute<void>(builder: (_) => GamesScreen(topicIds: widget.topicId == null ? null : {widget.topicId!}))), child:  Row(children: [Icon(Icons.sports_esports_outlined, color: AppColors.foreground(context, AppColors.green)), SizedBox(width: 12), Expanded(child: Text('Learning games · Bubble Pop and more')), Icon(Icons.chevron_right)])),
+      SurfaceCard(color: AppColors.greenTint, onTap: _busy ? null : () => Navigator.push(context, MaterialPageRoute<void>(builder: (_) => GamesScreen(topicIds: widget.topicId == null ? null : (path?.lesson(widget.topicId!)?.sources.toSet() ?? {widget.topicId!})))), child:  Row(children: [Icon(Icons.sports_esports_outlined, color: AppColors.foreground(context, AppColors.green)), SizedBox(width: 12), Expanded(child: Text('Learning games · Bubble Pop and more')), Icon(Icons.chevron_right)])),
       const SizedBox(height: 12),
       _noticeView(),
       if (_busy) const LinearProgressIndicator(),
@@ -208,11 +209,11 @@ class _PracticeScreenState extends ConsumerState<PracticeScreen> {
         const Eyebrow('Topic'),
         DropdownButtonFormField<String>(
           value: topicValue ?? 'all', isExpanded: true,
-          decoration: const InputDecoration(labelText: 'Curriculum topic'),
-          items: [const DropdownMenuItem<String>(value: 'all', child: Text('All topics')),
+          decoration: const InputDecoration(labelText: 'Lesson'),
+          items: [const DropdownMenuItem<String>(value: 'all', child: Text('All lessons')),
             for (final l in options) DropdownMenuItem<String>(value: l.id, child: Text(l.title, maxLines: 1, overflow: TextOverflow.ellipsis))],
           onChanged: _busy ? null : (value) => setState(() => _topic = value == 'all' ? null : value)),
-        if (available != null) Padding(padding: const EdgeInsets.only(top: 8), child: Text('$available bundled questions for this selection (includes subtopics).', style:  TextStyle(color: AppColors.adapt(context, AppColors.muted)))),
+        if (available != null) Padding(padding: const EdgeInsets.only(top: 8), child: Text('$available bundled questions for this selection.', style:  TextStyle(color: AppColors.adapt(context, AppColors.muted)))),
         const SizedBox(height: 16),
       ],
       if (_source != PracticeSource.challenge) ...[

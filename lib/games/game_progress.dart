@@ -31,6 +31,7 @@ class GameProgress {
   final Map<String, ({String day, int xp, bool perfect})> events;
   final Map<String, GameAttempt> attempts;
   int get xp => events.values.fold(0, (sum, e) => sum + e.xp);
+  int xpOn(String day) => events.values.where((e) => e.day == day).fold(0, (sum, e) => sum + e.xp);
   int get todayXp => events.values.where((e) => e.day == learningDay(DateTime.now())).fold(0, (sum,e) => sum+e.xp);
   int get level => (xp / 500).floor() + 1;
   int get perfect => events.values.where((e) => e.perfect).length;
@@ -86,11 +87,11 @@ class GameProgressStore {
     final data = jsonDecode(await file.readAsString()) as Map<String,dynamic>;
     return GameProgress(
       data.map((id, v) => MapEntry(id, (day: v['day'] as String, xp: v['xp'] as int, perfect: v['perfect'] as bool))),
-      attempts: (v) {
-        if (v['attempt'] == null) return const {};
-        final a = GameAttempt.fromJson(v['attempt'] as Map<String, dynamic>);
-        return {id: a};
-      }(data),
+      attempts: {
+        for (final entry in data.entries)
+          if ((entry.value as Map<String, dynamic>)['attempt'] != null)
+            entry.key: GameAttempt.fromJson((entry.value as Map<String, dynamic>)['attempt'] as Map<String, dynamic>),
+      },
     );
   }
   Future<GameProgress> snapshot() async { await _pending; return _read(await _file()); }
@@ -118,10 +119,11 @@ class GameProgressStore {
       await tmp.rename(f.path);
       return award;
     });
-    _pending = task.catchError((Object _) {});
+    _pending = task.then<void>((_) {}, onError: (Object _) {});
     return task;
   }
-  static int baseXp(int correct, int total) => correct * 10 + 30 + (correct == total ? 50 : 0);
+  /// 10 XP per correct round; the daily cap limits the total.
+  static int baseXp(int correct, int total) => correct * 10;
   static const dailyXpLimit = 50;
 }
 final gameProgressStoreProvider = Provider((_) => GameProgressStore());

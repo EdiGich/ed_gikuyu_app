@@ -236,7 +236,9 @@ class GrammarRetriever {
         final lineEnd=body.lastIndexOf('\n',end);
         if(lineEnd>start+100) end=lineEnd;
       }
-      if(end-start<20) break;
+      // Stop when the context budget is spent; short slides (e.g. an
+      // appendix heading) are still valid excerpts.
+      if(maxContextChars-used<20) break;
       // Avoid bisecting a UTF-16 surrogate pair.
       final safeEnd=end<body.length && body.codeUnitAt(end)>=0xDC00 && body.codeUnitAt(end)<=0xDFFF?end-1:end;
       final text=body.substring(start,safeEnd).trim();

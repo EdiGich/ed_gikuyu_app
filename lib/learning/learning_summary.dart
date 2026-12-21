@@ -5,6 +5,7 @@ import '../lessons/reading_position.dart';
 import '../lessons/study_content.dart';
 import '../models/practice.dart';
 import 'adaptive_practice.dart';
+import 'learner_path.dart';
 
 class LearningSource {
   const LearningSource(this.lessonId, this.slideIndex);
@@ -82,13 +83,23 @@ class LearningSummary {
   static LearningSummary build({required List<PathChapter> chapters, required Set<String> learned,
     required LessonBundle bundle, required StudyContent study, required ReadingSnapshot reading,
     required List<PracticeSession> sessions, required List<TutorTurn> turns,
-    required int due, required int savedNotes, required DateTime now, List<String> warnings = const []}) {
+    required int due, required int savedNotes, required DateTime now, List<String> warnings = const [], LearnerPath? path}) {
     final topics = [for (final c in chapters) for (final n in flattenNodes(c.topics)) LearningTopic(c,n)];
-    final leaves = topics.where((t) => t.node.isLeaf && bundle.has(t.node.id)).toList();
+    // Curriculum lessons when a learner path is given; grammar sections otherwise.
+    bool exists(String id) => path?.lesson(id) != null || bundle.has(id);
+    int pages(String id) => path?.lesson(id)?.pageCount ?? bundle.lesson(id)?.slides.length ?? 0;
+    final leaves = topics.where((t) => t.node.isLeaf && exists(t.node.id)).toList();
     final byId = {for(final t in topics) t.node.id:t};
+    // Practice questions are attributed to grammar sections: map them to the lesson teaching them.
+    String topicFor(LearningSource source) => path?.lessonForSource(source.lessonId, source.slideIndex) ?? source.lessonId;
+    int questionCount(String id) {
+      final sections = path?.lesson(id)?.sources;
+      if (sections == null) return study.questionsFor(id).length;
+      return study.questions.where((q) => sections.any((s) => q.lessonId == s || q.lessonId.startsWith('$s.'))).length;
+    }
     int? validPage(LearningTopic t) {
       final page = reading.positions[t.node.id];
-      return page != null && page > 0 && page <= (bundle.lesson(t.node.id)?.slides.length ?? 0) ? page : null;
+      return page != null && page > 0 && page <= pages(t.node.id) ? page : null;
     }
     LearningTopic? next;
     final recent = byId[reading.latestId];
@@ -119,8 +130,8 @@ class LearningSummary {
         final date = q.answeredAt;
         if (date != null) { final day = learningDay(date); active.add(day); if (day == todayKey) { today++; if (q.userAnswer == q.correctIndex) todayCorrect++; } }
         final source = index.resolve(q);
-        if (source == null || !byId.containsKey(source.lessonId)) { unattributed++; continue; }
-        final key = '${source.lessonId}\u0000${q.prompt}\u0000${q.options[q.correctIndex]}';
+        if (source == null || !byId.containsKey(topicFor(source))) { unattributed++; continue; }
+        final key = '${topicFor(source)}\u0000${q.prompt}\u0000${q.options[q.correctIndex]}';
         final prior = latest[key];
         final when = date ?? s.createdAt;
         if (prior == null || when.isAfter(prior.when)) latest[key] = (q:q,source:source,when:when);
@@ -129,16 +140,17 @@ class LearningSummary {
     final counts = <String, List<int>>{};
     final examples = <String, ({PracticeQuestion q, LearningSource source, DateTime when})>{};
     for (final item in latest.values) {
-      final count = counts.putIfAbsent(item.source.lessonId, () => [0,0]);
+      final topic = topicFor(item.source);
+      final count = counts.putIfAbsent(topic, () => [0,0]);
       count[0]++;
       if (item.q.userAnswer != item.q.correctIndex) {
         count[1]++;
-        final prior = examples[item.source.lessonId];
-        if (prior == null || item.when.isAfter(prior.when)) examples[item.source.lessonId] = item;
+        final prior = examples[topic];
+        if (prior == null || item.when.isAfter(prior.when)) examples[topic] = item;
       }
     }
     final reviews = [for(final e in counts.entries) if(e.value[1]>0)
-      TopicReview(byId[e.key]!,e.value[0],e.value[1],study.questionsFor(e.key).length, examples[e.key]!.q, examples[e.key]!.source)]
+      TopicReview(byId[e.key]!,e.value[0],e.value[1],questionCount(e.key), examples[e.key]!.q, examples[e.key]!.source)]
       ..sort((a,b) { final c=b.missed.compareTo(a.missed); return c!=0?c:(b.missed/b.attempted).compareTo(a.missed/a.attempted); });
     final local = now.toLocal();
     final week = [for(var i=6;i>=0;i--) learningDay(DateTime(local.year,local.month,local.day-i))];

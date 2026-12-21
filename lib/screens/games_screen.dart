@@ -71,7 +71,7 @@ class GamesScreen extends ConsumerWidget {
                 Text(group.key, style: Theme.of(context).textTheme.titleLarge),
                 const SizedBox(height: 10),
                 for (final mode in group.value.where(available.contains)) ...[
-                  GameBanner(mode: mode, title: gameLabels[mode]!, onTap: () => _launch(context, ref, study, mode, proverbs)),
+                  GameBanner(mode: mode, title: gameLabels[mode]!, onTap: () => launchGame(context, ref, study, mode, proverbs, topicIds: topicIds)),
                   const SizedBox(height: 10),
                 ],
                 const SizedBox(height: 8),
@@ -85,7 +85,7 @@ class GamesScreen extends ConsumerWidget {
     );
   }
 
-  Future<void> _launch(BuildContext context, WidgetRef ref, StudyContent study, GameMode mode, List<Proverb> proverbs) async {
+  static Future<void> launchGame(BuildContext context, WidgetRef ref, StudyContent study, GameMode mode, List<Proverb> proverbs, {Set<String>? topicIds}) async {
     final recommended = ref.read(gameProgressProvider).valueOrNull?.recommendedRounds(mode) ?? 5;
     final count = await showModalBottomSheet<int>(
       context: context,
@@ -137,33 +137,6 @@ class GamesScreen extends ConsumerWidget {
     Navigator.push(context, MaterialPageRoute<void>(builder: (_) => _GamePlay(mode: mode, rounds: rounds)));
   }
 
-  static Future<void> launchGame(BuildContext context, WidgetRef ref, StudyContent study, GameMode mode, List<Proverb> proverbs, {Set<String>? topicIds}) async {
-    final recommended = ref.read(gameProgressProvider).valueOrNull?.recommendedRounds(mode) ?? 5;
-    final count = await showModalBottomSheet<int>(
-      context: context,
-      builder: (sheet) => SafeArea(
-        child: ListView(
-          shrinkWrap: true,
-          padding: const EdgeInsets.all(20),
-          children: [
-            Text(gameLabels[mode]!, style: Theme.of(sheet).textTheme.headlineSmall),
-            const Text('Choose a session length.'),
-            for (final entry in const [(3, 'Quick'), (5, 'Standard'), (10, 'Extended')])
-              ListTile(
-                title: Text(entry.$2),
-                subtitle: Text('Up to ${entry.$1} rounds${entry.$1 == recommended ? ' \u00b7 suggested' : ''}'),
-                trailing: const Icon(Icons.chevron_right),
-                onTap: () => Navigator.pop(sheet, entry.$1),
-              ),
-          ],
-        ),
-      ),
-    );
-    if (count == null || !context.mounted) return;
-    final rounds = buildGameRounds(study, mode, topicIds: topicIds, limit: count, proverbs: proverbs);
-    if (rounds.isEmpty) { ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text('Not enough examples for this game in this selection. Try another game.'))); return; }
-    Navigator.push(context, MaterialPageRoute<void>(builder: (_) => _GamePlay(mode: mode, rounds: rounds)));
-  }
 }
 
 class GameRewardsCard extends ConsumerWidget {
@@ -233,7 +206,7 @@ class _GamePlay extends ConsumerStatefulWidget {
 
 class _GamePlayState extends ConsumerState<_GamePlay> {
   final _id = 'game_${DateTime.now().microsecondsSinceEpoch}';
-  int _index = 0, _correct = 0;
+  int _index = 0, _correct = 0, _combo = 0, _bestCombo = 0, _awardedXp = 0;
   String? _selected, _left, _message;
   bool _answered = false, _right = false, _finished = false, _saving = false, _saved = false, _matchMistake = false;
   final _matched = <String>{};
@@ -252,6 +225,10 @@ class _GamePlayState extends ConsumerState<_GamePlay> {
       _right = correct;
       if (correct) {
         _correct++;
+        _combo++;
+        if (_combo > _bestCombo) _bestCombo = _combo;
+      } else {
+        _combo = 0;
       }
     });
     if (!MediaQuery.disableAnimationsOf(context)) {
@@ -289,11 +266,12 @@ class _GamePlayState extends ConsumerState<_GamePlay> {
     if (_saving || _saved) return;
     setState(() => _saving = true);
     try {
-      final awarded = await ref.read(gameProgressStoreProvider).record(_id, _correct, widget.rounds.length, mode: widget.mode, combo: 0, outcomes: _outcomes, review: widget.review);
+      final awarded = await ref.read(gameProgressStoreProvider).record(_id, _correct, widget.rounds.length, mode: widget.mode, combo: _bestCombo, outcomes: _outcomes, review: widget.review);
       if (mounted) {
         ref.invalidate(gameProgressProvider);
         setState(() {
           _saved = true;
+          _awardedXp = awarded;
         });
       }
     } catch (_) {
@@ -342,8 +320,8 @@ class _GamePlayState extends ConsumerState<_GamePlay> {
                   const SizedBox(height: 8),
                   AppProgressBar(_correct / widget.rounds.length, color: accent),
                   const SizedBox(height: 12),
-                  Text('Best combo: 0'),
-                  Text(widget.review ? 'Revision \u00b7 no XP awarded' : _saved ? 'Rewards saved on this device.' : 'Up to ${GameProgressStore.baseXp(_correct, widget.rounds.length)} XP', style: Theme.of(context).textTheme.headlineSmall),
+                  Text('Best combo: $_bestCombo'),
+                  Text(widget.review ? 'Revision \u00b7 no XP awarded' : _saved ? '$_awardedXp XP earned' : 'Up to ${GameProgressStore.baseXp(_correct, widget.rounds.length)} XP', style: Theme.of(context).textTheme.headlineSmall),
                 ],
               ),
             ),
@@ -368,7 +346,7 @@ class _GamePlayState extends ConsumerState<_GamePlay> {
           ] else ...[
             GameBanner(mode: widget.mode, title: 'Round ${_index + 1} of ${widget.rounds.length}'),
             const SizedBox(height: 16),
-            Row(children: [Expanded(child: Text('$_correct correct')), if (_correct > 1) Chip(avatar: const Icon(Icons.local_fire_department_outlined), label: Text('$_correct combo'))]),
+            Row(children: [Expanded(child: Text('$_correct correct')), if (_combo > 1) Chip(avatar: const Icon(Icons.local_fire_department_outlined), label: Text('$_combo combo'))]),
             const SizedBox(height: 20),
             _board(context),
             if (_answered) ...[

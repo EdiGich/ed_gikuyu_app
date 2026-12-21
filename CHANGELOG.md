@@ -1,5 +1,17 @@
 # Changelog
 
+## Unreleased — Learner curriculum replaces textbook lessons
+
+- New learning path ordered by everyday usefulness: 14 units and 58 lessons, from Greetings, Sounds, People, Numbers & time, Body & animals and Food & home through Questions, Actions, Past & future and Describing to real Stories. Built by `tools/build_learner_path.py` into `assets/curriculum/learner_path.json`.
+- Each lesson has a goal, a plain-English tip, one card per word or sentence and a five-question quick check from its own items; finishing it marks the lesson learned. Related practice, games and Mũrutani are offered at the end.
+- 464 items: 275 copied from the grammar, 88 from the grammar with spelling or English cleaned up (e.g. long vowels written double: ndaa, thaa), 77 drafted (greetings, some family words, counting forms two and six, tomorrow, evening, the Wambũi stories), 24 from African Storybook. Every item records its status and grammar source; drafted items and all tips await native-speaker confirmation.
+- Grammar chapters, the slide reader and the Grammar reference screen are removed from the learner side. The grammar stays bundled for practice questions and tutor citations; links that pointed at grammar slides (daily word, bookmarks, practice review, readings, tutor) now open the lesson that teaches that material.
+- Stories unit rebuilt: three Gĩkũyũ books from African Storybook (CC BY 4.0, text only, each lesson showing title, author, translators, licence, link and changes; also listed under About & sources), then four drafted stories about Wambũi and her older sister Wairimũ that reuse earlier units (market, lost goat, school day, visiting grandma). The grammar's own readings stay in Explore → Readings.
+- Footnote numbers that had stuck to words in three grammar examples ("morning10", "gĩtheri8") are removed.
+- Home: progress reads "N of 58 lessons learned", the card names the unit and lesson ("Unit 3 · Lesson 2: Family"), new learners see "Start here", and finishing the path shows a completion message. The word of the day now comes from words the path teaches (no sound drills or commands). New "Read today" section with today's story (next unread story) and a proverb of the day.
+- Lessons tab: new "Explore more" links to the Dictionary & saved words, Proverbs, Recorded readings and Gospel songs. The last three screens, and the library in practice, had no way in before.
+- Practice topics are now curriculum lessons. Old lesson progress and reading positions keyed by grammar sections no longer count towards the new path.
+
 ## 1.6.2+10 — Optional OpenAI tutor
 
 - Based on the delivered 1.6.1 Gospel Songs ZIP. Add explicit OpenAI tutor mode, separate secure key storage, connection test, and provider-labelled history.

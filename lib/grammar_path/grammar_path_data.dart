@@ -1,10 +1,10 @@
 import 'dart:convert';
 import 'dart:io';
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart' show rootBundle;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:path/path.dart' as p;
 import 'package:path_provider/path_provider.dart';
+import '../learning/learner_path.dart';
 
 /// One entry of the grammar's table of contents (topic, subtopic, sub-subtopic...).
 class PathNode {
@@ -36,6 +36,12 @@ class PathChapter {
 
   List<PathNode> get leaves => topics.expand((t) => t.leaves).toList();
 
+  factory PathChapter.fromUnit(LearnerUnit unit) => PathChapter(
+        id: unit.id, number: unit.number, title: unit.titleKikuyu, friendlyTitle: unit.title,
+        blurb: unit.blurb, level: unit.level, icon: unit.icon,
+        topics: [for (final l in unit.lessons) PathNode(id: l.id, title: l.title, children: const [])],
+      );
+
   factory PathChapter.fromJson(Map<String, dynamic> j) => PathChapter(
         id: j['id'] as String,
         number: j['number'] as int,
@@ -58,13 +64,21 @@ IconData chapterIcon(String name) => switch (name) {
       'account_tree' => Icons.account_tree_rounded,
       'palette' => Icons.palette_rounded,
       'menu_book' => Icons.auto_stories_rounded,
+      'waving_hand' => Icons.waving_hand_rounded,
+      'groups' => Icons.groups_rounded,
+      'tag' => Icons.tag_rounded,
+      'pets' => Icons.pets_rounded,
+      'restaurant' => Icons.restaurant_rounded,
+      'schedule' => Icons.schedule_rounded,
+      'block' => Icons.block_rounded,
       _ => Icons.circle_outlined,
     };
 
+/// The learning path: one chapter per learner unit, one leaf node per lesson.
+/// Built from the learner curriculum, not from the grammar's chapters.
 final grammarPathProvider = FutureProvider<List<PathChapter>>((ref) async {
-  final raw = await rootBundle.loadString('assets/curriculum/grammar_path.json');
-  final chapters = (jsonDecode(raw) as Map<String, dynamic>)['chapters'] as List;
-  return chapters.map((e) => PathChapter.fromJson(e as Map<String, dynamic>)).toList();
+  final path = await ref.watch(learnerPathProvider.future);
+  return [for (final unit in path.units) PathChapter.fromUnit(unit)];
 });
 
 /// Ids of the items the learner has ticked as learned. Saved in a small JSON file.

@@ -5,11 +5,11 @@ import '../domain/tutor_engine.dart';
 import '../learning/learning_navigation.dart';
 import '../lessons/study_content.dart';
 import 'practice_screen.dart';
-import '../grammar_path/grammar_path_data.dart';
+import '../learning/learning_links.dart';
+import '../learning/learning_summary.dart';
 import '../providers.dart';
 import '../theme/app_theme.dart';
 import '../widgets/common.dart';
-import 'lesson_screen.dart';
 import 'settings_screen.dart';
 
 class TutorScreen extends ConsumerStatefulWidget {
@@ -132,15 +132,11 @@ class _TutorScreenState extends ConsumerState<TutorScreen> {
       final retriever = await ref.read(grammarRetrieverProvider.future);
       if (!mounted) return;
       if (!citation.matches(retriever.bundle)) {
-        _snack('The grammar has changed since this answer. Search the current grammar in Lessons.');
+        _snack('The source has changed since this answer.');
         return;
       }
-      final lesson = retriever.bundle.lesson(citation.lessonId)!;
-      final node = PathNode(id: lesson.id, title: lesson.title, children: const []);
-      final chapter = PathChapter(id: 'reference', number: 0, title: 'Grammar reference', friendlyTitle: 'Grammar reference', blurb: '', level: '', icon: 'menu_book', topics: [node]);
-      await Navigator.push(context, MaterialPageRoute<void>(builder: (_) => LessonScreen(
-        chapter: chapter, nodes: [node], index: 0, initialSlide: citation.slideIndex, referenceMode: true)));
-    } catch (_) { if (mounted) _snack('Could not open the grammar source.'); }
+      await openLearningSource(context, ref, LearningSource(citation.lessonId, citation.slideIndex));
+    } catch (_) { if (mounted) _snack('Could not open the related lesson.'); }
   }
   void _snack(String message) => ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(message)));
   Future<void> _saveNote(TutorTurn turn) async {

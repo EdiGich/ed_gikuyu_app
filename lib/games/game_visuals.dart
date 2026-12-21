@@ -23,3 +23,86 @@ const gameStyles = <GameMode, GameStyle>{
   GameMode.scramble: GameStyle(Color(0xFF80501B), Icons.shuffle, 'Unscramble a word using its meaning.'),
   GameMode.proverbs: GameStyle(Color(0xFF884938), Icons.format_quote, 'Connect a Gĩkũyũ saying to its meaning.'),
 };
+
+/// Coloured header for a game: used on game lists (tappable) and as the
+/// round banner inside a session (not tappable).
+class GameBanner extends StatelessWidget {
+  const GameBanner({super.key, required this.mode, required this.title, this.onTap});
+  final GameMode mode;
+  final String title;
+  final VoidCallback? onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final style = gameStyles[mode]!;
+    final content = Padding(
+      padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
+      child: Row(children: [
+        Container(
+          width: 44, height: 44,
+          decoration: BoxDecoration(color: Colors.white.withValues(alpha: 0.18), borderRadius: BorderRadius.circular(12)),
+          child: Icon(style.icon, color: Colors.white),
+        ),
+        const SizedBox(width: 14),
+        Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          Text(title, style: Theme.of(context).textTheme.titleMedium?.copyWith(color: Colors.white, fontWeight: FontWeight.bold)),
+          const SizedBox(height: 2),
+          Text(style.description, style: const TextStyle(color: Colors.white)),
+        ])),
+        if (onTap != null) const Icon(Icons.chevron_right, color: Colors.white),
+      ]),
+    );
+    return Semantics(
+      button: onTap != null,
+      label: title,
+      child: Material(
+        color: style.color,
+        borderRadius: BorderRadius.circular(16),
+        clipBehavior: Clip.antiAlias,
+        child: onTap == null ? content : InkWell(onTap: onTap, child: content),
+      ),
+    );
+  }
+}
+
+/// A tappable letter or card tile. [selected] highlights a chosen tile,
+/// [correct] marks a solved one; a null [onTap] disables it.
+class GameTile extends StatelessWidget {
+  const GameTile({super.key, required this.label, required this.accent, this.selected = false, this.correct = false, this.large = false, this.icon, this.onTap});
+  final String label;
+  final Color accent;
+  final bool selected, correct, large;
+  final IconData? icon;
+  final VoidCallback? onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    final background = correct
+        ? accent.withValues(alpha: 0.22)
+        : selected ? accent.withValues(alpha: 0.12) : scheme.surfaceContainerHighest;
+    return Material(
+      color: background,
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(12),
+        side: BorderSide(color: selected || correct ? accent : scheme.outlineVariant, width: selected || correct ? 2 : 1),
+      ),
+      clipBehavior: Clip.antiAlias,
+      child: InkWell(
+        onTap: onTap,
+        child: ConstrainedBox(
+          constraints: BoxConstraints(minHeight: large ? 96 : 48),
+          child: Padding(
+            padding: EdgeInsets.all(large ? 12 : 6),
+            child: Center(child: Column(mainAxisSize: MainAxisSize.min, children: [
+              if (icon != null) ...[Icon(icon, color: accent), const SizedBox(height: 4)],
+              Text(label, textAlign: TextAlign.center,
+                style: (large ? Theme.of(context).textTheme.bodyLarge : Theme.of(context).textTheme.titleMedium)
+                    ?.copyWith(fontWeight: correct || selected ? FontWeight.bold : null)),
+            ])),
+          ),
+        ),
+      ),
+    );
+  }
+}

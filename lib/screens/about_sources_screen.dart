@@ -7,6 +7,7 @@ class AboutSourcesScreen extends StatelessWidget {
 
   static const repository = 'https://github.com/EdiGich/ed_gikuyu_app';
   static const grammar = 'https://www.ruf.rice.edu/~reng/kik/sketch.pdf';
+  static const africanStorybook = 'https://www.africanstorybook.org/';
   static const proverbResearch = 'https://afriprov.tangaza.ac.ke/tag/gikuyu/';
   static const proverbCollection = 'https://africanmanners.wordpress.com/2012/07/07/gikuyu-proverbs-1000-in-total/';
 
@@ -23,6 +24,12 @@ class AboutSourcesScreen extends StatelessWidget {
       const SizedBox(height: 10),
       _Credit(title: 'A Basic Sketch Grammar of Gĩkũyũ (2015)',
         description: 'Robert Englebretson (editor), with Wambũi Mũringo Wa-Ngatho (language consultant). Rice Working Papers in Linguistics, Vol. VI. Source of the offline grammar and learning material. The publication states CC BY-NC 3.0 Unported; attribution and noncommercial conditions apply.', url: grammar),
+      const SizedBox(height: 12),
+      _Credit(title: 'African Storybook',
+        description: 'Three Gĩkũyũ stories in the Stories unit, text only, under CC BY 4.0 (© African Storybook Initiative 2019): “Nĩ nyendete” by Patience M, translated by Elizabeth Mboche and George Maina; “Ngui ya Dennis” by Merdi K, translated by Anne Kamau and Mary Kimaru; “Ngui ciakwa igĩrĩ nyendete” by Priscilla K, translated by Elizabeth Nyambura and Rufus Githinji. Look-alike letters were restored to ĩ and ũ; each story shows its full credit and changes.', url: africanStorybook),
+      const SizedBox(height: 12),
+      _Credit(title: 'Wambũi and Wairimũ stories',
+        description: 'Four Stories-unit stories, the greetings and some everyday words were written for this app and are marked as drafted in the curriculum until a native speaker confirms them.', url: repository),
       const SizedBox(height: 12),
       _Credit(title: 'African Proverbs, Sayings and Stories',
         description: 'Tangaza University-hosted resource for Gĩkũyũ proverb research and documented cultural context. Research reference, not a claim of permission or endorsement.', url: proverbResearch),

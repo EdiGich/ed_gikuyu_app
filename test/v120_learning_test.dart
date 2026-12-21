@@ -53,7 +53,7 @@ void main() {
       final store=GameProgressStore(file:() async=>file);
       await store.record('one',3,3);await store.record('one',3,3);await store.record('two',1,3);
       final saved=await GameProgressStore(file:() async=>file).snapshot();
-      expect(saved.events.length,2);expect(saved.xp,150);expect(saved.perfect,1);
+      expect(saved.events.length,2);expect(saved.xp,40);expect(saved.perfect,1);
       expect(()=>store.record('invalid',4,3),throwsArgumentError);
     } finally {await dir.delete(recursive:true);}
   });

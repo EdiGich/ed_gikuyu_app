@@ -23,6 +23,10 @@ class GameRound {
   ]);
 }
 
+/// Appendices A–G hold the seven recorded readings; their existing
+/// translation questions are the Stories game's source.
+final _readingAppendix = RegExp(r'^[A-G](\.|$)');
+
 /// Only source-linked cards and existing questions are used. No translations
 /// or grammatical sentences are invented; ambiguous vocabulary is excluded.
 List<GameRound> buildGameRounds(StudyContent study, GameMode mode, {Set<String>? topicIds, Random? random, int limit = 5, List<Proverb> proverbs = const [], GameDifficulty difficulty = GameDifficulty.standard}) {
@@ -153,14 +157,7 @@ List<GameRound> buildGameRounds(StudyContent study, GameMode mode, {Set<String>?
       rounds.add(GameRound(item.prompt, item.options[item.correctIndex], [...item.options]..shuffle(rng)));
     }
   } else if (mode == GameMode.stories) {
-    final storyQs = study.questions.where((q) => (topicIds == null || topicIds.contains(q.lessonId)) && q.kind == 'story').toList()..shuffle(rng);
-    for (final q in storyQs.take(limit)) {
-      final item = KnowledgeIndex(study).practice(q, rng);
-      if (item == null) continue;
-      rounds.add(GameRound(item.prompt, item.options[item.correctIndex], [...item.options]..shuffle(rng)));
-    }
-  } else if (mode == GameMode.stories) {
-    final storyQs = study.questions.where((q) => (topicIds == null || topicIds.contains(q.lessonId)) && q.kind == 'story').toList()...shuffle(rng);
+    final storyQs = study.questions.where((q) => (topicIds == null || topicIds.contains(q.lessonId)) && q.kind == 'translation' && _readingAppendix.hasMatch(q.lessonId)).toList()..shuffle(rng);
     for (final q in storyQs.take(limit)) {
       final item = KnowledgeIndex(study).practice(q, rng);
       if (item == null) continue;

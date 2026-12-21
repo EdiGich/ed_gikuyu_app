@@ -8,6 +8,8 @@ import '../games/game_progress.dart';
 import '../games/game_visuals.dart';
 import '../knowledge/knowledge_index.dart';
 import '../knowledge/personal_library.dart';
+import '../grammar_path/grammar_path_data.dart';
+import '../learning/learner_path.dart';
 import '../learning/learning_links.dart';
 import '../learning/learning_providers.dart';
 import '../learning/learning_summary.dart';
@@ -21,6 +23,7 @@ import 'proverbs_screen.dart';
 import 'vocabulary_review_screen.dart';
 import '../theme/app_theme.dart';
 import '../widgets/common.dart';
+import 'lesson_screen.dart';
 
 class HomeScreen extends ConsumerWidget {
   const HomeScreen({super.key, required this.onGoTo});
@@ -37,7 +40,10 @@ class HomeScreen extends ConsumerWidget {
     final now = DateTime.now();
     final day = DateTime.utc(now.year, now.month, now.day).difference(DateTime.utc(2020)).inDays;
     final wordsDue = library.valueOrNull?.dueCount(now) ?? 0;
-    final example = knowledge.valueOrNull?.daily(now);
+    final path = ref.watch(learnerPathProvider).valueOrNull;
+    final learned = ref.watch(grammarProgressProvider);
+    final example = knowledge.valueOrNull?.daily(now, only: path == null ? null : taughtWords(path));
+    final story = path == null ? null : storyOfTheDay(path, learned, day);
     final sayings = proverbs.valueOrNull ?? const <Proverb>[];
     final proverb = sayings.isEmpty ? null : sayings[day % sayings.length];
     final challenge = s?.todayChallenge;
@@ -124,6 +130,16 @@ class HomeScreen extends ConsumerWidget {
           _SectionHeading('Take a playful break', action: 'All games', onTap: () => onGoTo(2)),
           const SizedBox(height: 10),
           _featured(context, ref, day, sayings),
+          if (story != null || proverb != null) ...[
+            const SizedBox(height: 24),
+            const _SectionHeading('Read today'),
+            const SizedBox(height: 10),
+            if (story != null) _StoryTile(lesson: story.$1, learned: story.$2,
+              onTap: () => openLesson(context, story.$1.id)),
+            if (story != null && proverb != null) const SizedBox(height: 12),
+            if (proverb != null) _ProverbOfTheDay(proverb: proverb,
+              onTap: () => _open(context, ProverbsScreen(initialProverbId: proverb.id))),
+          ],
           if (s != null) for (final warning in s.warnings)
             Padding(padding: const EdgeInsets.only(top: 12), child: Text(warning, style: TextStyle(color: AppColors.foreground(context, AppColors.terracotta)))),
         ],
@@ -148,17 +164,20 @@ class HomeScreen extends ConsumerWidget {
 
   Widget _next(BuildContext context, WidgetRef ref, LearningSummary s) {
     final topic = s.resumeTopic;
+    final finished = topic == null && s.totalTopics > 0 && s.learnedTopics >= s.totalTopics;
+    final lessonNumber = topic == null ? 0 : topic.chapter.topics.indexWhere((t) => t.id == topic.node.id) + 1;
     return Container(
       padding: const EdgeInsets.all(20),
       decoration: BoxDecoration(color: AppColors.green, borderRadius: BorderRadius.circular(24)),
       child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-        const Text('CONTINUE LEARNING', style: TextStyle(color: Colors.white70, fontWeight: FontWeight.w600, fontSize: 12)),
+        Text(s.learnedTopics == 0 ? 'START HERE' : finished ? 'PATH COMPLETE' : 'CONTINUE LEARNING', style: TextStyle(color: Colors.white70, fontWeight: FontWeight.w600, fontSize: 12)),
         const SizedBox(height: 12),
         LayoutBuilder(builder: (context, constraints) => Row(children: [
           Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Text(topic?.chapter.friendlyTitle ?? 'Keep growing your Gĩkũyũ', style: Theme.of(context).textTheme.headlineSmall?.copyWith(color: Colors.white)),
+            Text(topic?.chapter.friendlyTitle ?? (finished ? 'Wega mũno! You finished every lesson' : 'Keep growing your Gĩkũyũ'), style: Theme.of(context).textTheme.headlineSmall?.copyWith(color: Colors.white)),
             const SizedBox(height: 6),
-            Text(topic == null ? 'Revisit lessons and practise your skills.' : 'Unit ${topic.chapter.number} \u00b7 ${topic.node.title}', style: const TextStyle(color: Colors.white)),
+            Text(topic == null ? 'Revisit any lesson, read the stories again, or keep practising.'
+                : 'Unit ${topic.chapter.number} \u00b7 Lesson ${lessonNumber > 0 ? lessonNumber : 1}: ${topic.node.title}', style: const TextStyle(color: Colors.white)),
           ])),
           if (constraints.maxWidth >= 280 && MediaQuery.textScalerOf(context).scale(14) <= 18) ...[
             const SizedBox(width: 12),
@@ -168,7 +187,7 @@ class HomeScreen extends ConsumerWidget {
         const SizedBox(height: 16),
         AppProgressBar(s.completion, color: AppColors.gold, track: Colors.white24),
         const SizedBox(height: 8),
-        Text('${s.learnedTopics}/${s.totalTopics} course topics marked learned', style: const TextStyle(color: Colors.white70)),
+        Text('${s.learnedTopics} of ${s.totalTopics} lessons learned', style: const TextStyle(color: Colors.white70)),
         const SizedBox(height: 14),
         Material(
           color: const Color(0xFFFAF6F0),
@@ -363,6 +382,75 @@ class _ProverbTile extends StatelessWidget {
           style: Theme.of(context).textTheme.titleMedium?.copyWith(color: accent)),
         const SizedBox(height: 5),
         Text('Wisdom from the elders', style: TextStyle(color: AppColors.adapt(context, AppColors.muted), fontSize: 12)),
+      ]));
+  }
+}
+/// Single words the learning path teaches, for the word of the day.
+/// Skips the sound drills and commands ("get old!"), which make odd daily words.
+Set<String> taughtWords(LearnerPath path) => {
+  for (final unit in path.units) if (unit.id != 'sounds')
+  for (final lesson in unit.lessons)
+    for (final item in lesson.items) if (!item.english.contains('!'))
+      for (final form in item.kikuyu.split(','))
+        if (!form.trim().contains(RegExp(r'[\s!?.]')) && form.trim().isNotEmpty) exactKey(form),
+};
+
+/// The first story not yet learned, or a rotating one once all are read.
+/// Returns the lesson and whether it is already learned.
+(LearnerLesson, bool)? storyOfTheDay(LearnerPath path, Set<String> learned, int day) {
+  final stories = path.units.where((u) => u.id == 'stories').expand((u) => u.lessons).toList();
+  if (stories.isEmpty) return null;
+  for (final story in stories) {
+    if (!learned.contains(story.id)) return (story, false);
+  }
+  return (stories[day % stories.length], true);
+}
+
+class _StoryTile extends StatelessWidget {
+  const _StoryTile({required this.lesson, required this.learned, required this.onTap});
+  final LearnerLesson lesson;
+  final bool learned;
+  final VoidCallback onTap;
+  @override
+  Widget build(BuildContext context) {
+    final accent = AppColors.foreground(context, AppColors.terracotta);
+    final muted = AppColors.adapt(context, AppColors.muted);
+    return SurfaceCard(key: const Key('home_story'), color: AppColors.surface, padding: const EdgeInsets.all(16), onTap: onTap,
+      child: Row(children: [
+        Icon(Icons.auto_stories_outlined, color: accent, size: 30),
+        const SizedBox(width: 14),
+        Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          Text(learned ? 'Read again' : 'Today\u2019s story', style: TextStyle(color: accent, fontSize: 12)),
+          const SizedBox(height: 3),
+          Text(lesson.title, style: Theme.of(context).textTheme.titleMedium),
+          const SizedBox(height: 3),
+          Text('${lesson.items.length} lines \u00b7 ${lesson.credit != null ? 'from ${lesson.credit!.publisher}' : 'Wamb\u0169i & Wairim\u0169'}',
+            style: TextStyle(color: muted, fontSize: 12)),
+        ])),
+        Icon(Icons.chevron_right, color: accent),
+      ]));
+  }
+}
+
+class _ProverbOfTheDay extends StatelessWidget {
+  const _ProverbOfTheDay({required this.proverb, required this.onTap});
+  final Proverb proverb;
+  final VoidCallback onTap;
+  @override
+  Widget build(BuildContext context) {
+    final accent = AppColors.foreground(context, AppColors.green);
+    return SurfaceCard(key: const Key('home_proverb_of_day'), color: AppColors.greenTint, padding: const EdgeInsets.all(16), onTap: onTap,
+      child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+        Row(children: [
+          Icon(Icons.format_quote_rounded, color: accent, size: 24),
+          const SizedBox(width: 8),
+          Expanded(child: Text('Thimo wa \u0169m\u0169th\u0129 \u00b7 Proverb of the day', style: TextStyle(color: accent, fontSize: 12, fontWeight: FontWeight.w600))),
+          Icon(Icons.chevron_right, color: accent, size: 20),
+        ]),
+        const SizedBox(height: 10),
+        Text(proverb.kikuyu, style: Theme.of(context).textTheme.titleMedium?.copyWith(fontStyle: FontStyle.italic, height: 1.4)),
+        const SizedBox(height: 6),
+        Text(proverb.meaning, style: TextStyle(color: AppColors.adapt(context, AppColors.muted), height: 1.4)),
       ]));
   }
 }

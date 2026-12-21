@@ -60,8 +60,14 @@ class KnowledgeIndex {
     if(q.isEmpty) return [];
     return entries.where((e)=>e.lexical && (exactKey(e.card.form)==q || exactKey(e.card.meaning)==q)).toList();
   }
-  KnowledgeEntry? daily(DateTime now) {
-    final pool = entries.where((e)=>e.card.kind=='pair' && !e.card.form.contains(RegExp(r'[:\s]')) && _forms[exactKey(e.card.form)]?.length==1).toList();
+  /// One word a day. [only] limits the pool to these forms (by [exactKey]),
+  /// e.g. the words the learning path teaches; ignored if nothing matches.
+  KnowledgeEntry? daily(DateTime now, {Set<String>? only}) {
+    var pool = entries.where((e)=>e.card.kind=='pair' && !e.card.form.contains(RegExp(r'[:\s!?]')) && !e.card.meaning.contains('!') && _forms[exactKey(e.card.form)]?.length==1).toList();
+    if (only != null) {
+      final taught = pool.where((e) => only.contains(exactKey(e.card.form))).toList();
+      if (taught.isNotEmpty) pool = taught;
+    }
     if(pool.isEmpty) return null;
     return pool[DateTime.utc(now.year,now.month,now.day).difference(DateTime.utc(2020)).inDays % pool.length];
   }

@@ -6,10 +6,13 @@ import '../grammar_path/grammar_path_data.dart';
 import '../theme/app_theme.dart';
 import '../widgets/common.dart';
 import 'chapter_screen.dart';
+import 'library_screen.dart';
 import 'offline_packs_screen.dart';
-import 'grammar_reference_screen.dart';
+import 'proverbs_screen.dart';
+import 'songs_screen.dart';
+import 'stories_screen.dart';
 
-/// Learning Path: every chapter of the grammar is a node. Tap a node to see its topics.
+/// Learning path: one node per curriculum unit. Tap a node to see its lessons.
 class LessonsScreen extends ConsumerWidget {
   const LessonsScreen({super.key});
 
@@ -28,24 +31,43 @@ class LessonsScreen extends ConsumerWidget {
           const ScreenHeader(
             eyebrow: 'Learn Gĩkũyũ',
             title: 'Your learning path.',
-            subtitle: 'Nine stages, from sounds to full stories.',
+            subtitle: 'Start with greetings and everyday words, then build up to real stories.',
           ),
           SurfaceCard(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              Row(mainAxisAlignment: MainAxisAlignment.spaceBetween, children: [
+              Wrap(alignment: WrapAlignment.spaceBetween, spacing: 12, runSpacing: 4, children: [
                 const Eyebrow('Overall progress'),
-                Text('$learned of $total topics', style:  TextStyle(color: AppColors.adapt(context, AppColors.muted), fontSize: 13)),
+                Text('$learned of $total lessons', style:  TextStyle(color: AppColors.adapt(context, AppColors.muted), fontSize: 13)),
               ]),
               const SizedBox(height: 12),
               AppProgressBar(total == 0 ? 0 : learned / total),
             ]),
           ),
-          const SizedBox(height: 12),
-          SurfaceCard(onTap: () => Navigator.push(context, MaterialPageRoute<void>(builder: (_) => const GrammarReferenceScreen())), child:  Row(children: [
-            Icon(Icons.menu_book, color: AppColors.foreground(context, AppColors.green)), SizedBox(width: 12), Expanded(child: Text('Search the offline learning reference')), Icon(Icons.chevron_right),
-          ])),
           const SizedBox(height: 24),
           _PathView(chapters: list, done: done, currentIndex: current),
+          const SizedBox(height: 8),
+          Text('Explore more', style: Theme.of(context).textTheme.titleLarge),
+          const SizedBox(height: 10),
+          for (final (key, icon, title, subtitle, screen) in [
+            ('explore_library', Icons.search, 'Dictionary & saved words', 'Look up words and review the ones you saved.', const LibraryScreen()),
+            ('explore_proverbs', Icons.format_quote_rounded, 'Thimo · Proverbs', 'Wisdom from the elders, with meanings.', const ProverbsScreen()),
+            ('explore_readings', Icons.auto_stories_outlined, 'Recorded readings', 'Longer passages told by Gĩkũyũ speakers, with English.', const StoriesScreen()),
+            ('explore_songs', Icons.music_note_outlined, 'Nyĩmbo · Gospel songs', 'Find Gĩkũyũ gospel songs to listen to.', const SongsScreen()),
+          ]) ...[
+            SurfaceCard(key: Key(key), padding: const EdgeInsets.all(16),
+              onTap: () => Navigator.push(context, MaterialPageRoute<void>(builder: (_) => screen)),
+              child: Row(children: [
+                Icon(icon, color: AppColors.foreground(context, AppColors.terracotta)),
+                const SizedBox(width: 14),
+                Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  Text(title, style: Theme.of(context).textTheme.titleMedium),
+                  const SizedBox(height: 2),
+                  Text(subtitle, style: TextStyle(color: AppColors.adapt(context, AppColors.muted), fontSize: 13)),
+                ])),
+                Icon(Icons.chevron_right, color: AppColors.adapt(context, AppColors.muted)),
+              ])),
+            const SizedBox(height: 10),
+          ],
           const SizedBox(height: 8),
           Material(
             color: AppColors.adapt(context, AppColors.greenTint),
@@ -61,7 +83,7 @@ class LessonsScreen extends ConsumerWidget {
                   Expanded(
                     child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                       Text('Take lessons with you.', style: TextStyle(fontWeight: FontWeight.w700, color: AppColors.adapt(context, AppColors.ink))),
-                      Text('Optional flashcard packs; grammar lessons are already offline.', style: TextStyle(color: AppColors.adapt(context, AppColors.muted), fontSize: 13)),
+                      Text('Optional flashcard packs; all lessons already work offline.', style: TextStyle(color: AppColors.adapt(context, AppColors.muted), fontSize: 13)),
                     ]),
                   ),
                 ]),
@@ -136,8 +158,8 @@ class _PathView extends StatelessWidget {
       ),
       if (isCurrent)
         Positioned(
-          left: c.dx - 32, top: c.dy - _ring / 2 - 22, width: 64,
-          child: const Center(child: PillTag('START', bg: AppColors.roseTint, fg: AppColors.terracotta)),
+          left: c.dx - 48, top: c.dy - _ring / 2 - 22, width: 96,
+          child: const Center(child: FittedBox(child: PillTag('START', bg: AppColors.roseTint, fg: AppColors.terracotta))),
         ),
       Positioned(
         left: (c.dx - _labelW / 2).clamp(0.0, w - _labelW),
@@ -151,7 +173,7 @@ class _PathView extends StatelessWidget {
               Text(ch.friendlyTitle,
                   textAlign: TextAlign.center, maxLines: 2, overflow: TextOverflow.ellipsis,
                   style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 14.5, height: 1.3)),
-              Text('${ch.topics.length} topics · ${ch.level}',
+              Text('${ch.topics.length} ${ch.topics.length == 1 ? 'lesson' : 'lessons'} · ${ch.level}',
                   textAlign: TextAlign.center, style:  TextStyle(color: AppColors.adapt(context, AppColors.muted), fontSize: 12)),
             ]),
           ),
