@@ -40,7 +40,7 @@ class WelcomePage {
 
 const welcomePages = <WelcomePage>[
   WelcomePage(eyebrow: 'Lessons', icon: LucideIcons.bookOpenText, colors: AppPalettes.forest,
-    title: 'Wĩ mwega, Wanjikũ!',
+    title: 'Wĩ mwega!',
     body: 'Let\u2019s learn Gĩkũyũ one step at a time. Short lessons take you from greetings to stories, and you can pick up where you left off. Under Lessons you\u2019ll also find the roots and dialects of the language.'),
   WelcomePage(eyebrow: 'Play', icon: LucideIcons.gamepad2, colors: AppPalettes.terracotta,
     title: 'Play to remember.',

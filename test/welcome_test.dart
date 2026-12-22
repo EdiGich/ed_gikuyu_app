@@ -30,7 +30,7 @@ void main() {
       await _pump(tester, () => done++, width: width, scale: scale, dark: dark);
       for (var i = 0; i < welcomePages.length - 1; i++) {
         expect(find.text(welcomePages[i].title), findsOneWidget);
-        if (i == 0) expect(welcomePages[i].title, contains('Wanjikũ'));
+        expect('${welcomePages[i].title} ${welcomePages[i].body}', isNot(contains('Wanjik')));
         expect(find.byKey(const Key('welcome_skip')), findsOneWidget);
         await tester.tap(find.byKey(const Key('welcome_next')));
         await tester.pumpAndSettle();
