@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../widgets/cultural_icons.dart';
 
 class AppColors {
   static const bg = Color(0xFFFAF6F0);
@@ -64,6 +65,8 @@ class AppTheme {
     );
     return ThemeData(
       useMaterial3: true,
+      // Every back button in the app is the spear head.
+      actionIconTheme: ActionIconThemeData(backButtonIconBuilder: (_) => const SpearBackIcon()),
       scaffoldBackgroundColor: dark ? const Color(0xFF171D19) : AppColors.bg,
       colorScheme: ColorScheme.fromSeed(
         seedColor: AppColors.terracotta,

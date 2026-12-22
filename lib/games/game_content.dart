@@ -1,12 +1,14 @@
 import 'dart:convert';
 import 'dart:math';
+import '../idioms/idioms_data.dart';
 import '../proverbs/proverbs_data.dart';
+import '../roots/roots_content.dart';
 import '../lessons/study_content.dart';
 import '../knowledge/knowledge_index.dart';
 
 enum GameDifficulty { easy, standard, hard }
 
-enum GameMode { bubbles, matching, spelling, sentences, grammar, nounClasses, prefixes, translation, stories, memory, wordSearch, scramble, proverbs }
+enum GameMode { bubbles, matching, spelling, sentences, grammar, nounClasses, prefixes, translation, stories, memory, wordSearch, scramble, proverbs, idioms, roots }
 
 class GameRound {
   const GameRound(this.prompt, this.answer, this.options, {this.hint = '', this.pairs = const {}, this.grid = const []});
@@ -29,7 +31,7 @@ final _readingAppendix = RegExp(r'^[A-G](\.|$)');
 
 /// Only source-linked cards and existing questions are used. No translations
 /// or grammatical sentences are invented; ambiguous vocabulary is excluded.
-List<GameRound> buildGameRounds(StudyContent study, GameMode mode, {Set<String>? topicIds, Random? random, int limit = 5, List<Proverb> proverbs = const [], GameDifficulty difficulty = GameDifficulty.standard}) {
+List<GameRound> buildGameRounds(StudyContent study, GameMode mode, {Set<String>? topicIds, Random? random, int limit = 5, List<Proverb> proverbs = const [], List<Idiom> idioms = const [], GameDifficulty difficulty = GameDifficulty.standard}) {
   if (limit <= 0) return const [];
   final rng = random ?? Random();
   final cards = [for (final e in study.slides.entries) if (topicIds == null || topicIds.contains(e.key.split(':').first)) ...e.value];
@@ -103,6 +105,27 @@ List<GameRound> buildGameRounds(StudyContent study, GameMode mode, {Set<String>?
       if (options.length != 4) continue;
       rounds.add(GameRound('What does this proverb mean?\n${proverb.kikuyu}', proverb.meaning,
         options..shuffle(rng), hint: proverb.whenToUse ?? ''));
+    }
+  } else if (mode == GameMode.idioms) {
+    // Cultural, like proverbs: never part of a topic-specific challenge.
+    if (topicIds != null) return const [];
+    final seen = <String>{};
+    final eligible = idioms.where((i) => seen.add(exactKey(i.kikuyu))).toList()..shuffle(rng);
+    for (final idiom in eligible.take(limit)) {
+      final meanings = <String>{exactKey(idiom.meaning)};
+      final options = [idiom.meaning];
+      for (final other in [...eligible]..shuffle(rng)) {
+        if (meanings.add(exactKey(other.meaning))) options.add(other.meaning);
+        if (options.length == 4) break;
+      }
+      if (options.length != 4) continue;
+      rounds.add(GameRound('What does this idiom mean?\n${idiom.kikuyu}', idiom.meaning, options..shuffle(rng),
+        hint: 'Literally: \u201c${idiom.literal}\u201d'));
+    }
+  } else if (mode == GameMode.roots) {
+    if (topicIds != null) return const [];
+    for (final q in ([...allRootsQuestions]..shuffle(rng)).take(limit)) {
+      rounds.add(GameRound('Roots of Gĩkũyũ\n${q.question}', q.answer, [q.answer, ...q.wrong]..shuffle(rng), hint: q.why));
     }
   } else if (mode == GameMode.spelling) {
     for (final c in pairs.where((c) => c.form.contains(RegExp('[ĩũ]'))).take(limit)) {

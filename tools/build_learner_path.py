@@ -103,14 +103,16 @@ UNITS = [
       'Say hello, ask how someone is, introduce yourself and say goodbye.', [
         L('greetings-hello', 'Hello, how are you?', 'Greet someone and answer when you are greeted.',
           'Gĩkũyũ greetings ask about wellbeing. "Wĩ mwega?" is said to one person and "Mũrĩ ega?" to a group. '
-          'In the morning people ask how you woke up: "Ũrokĩra atĩa?"', [
+          'In the morning people ask how you woke up: "Wokĩra atĩa?"', [
             D('Wĩ mwega?', 'Are you well? (to one person)'),
             D('Ĩĩ, ndĩ mwega.', 'Yes, I am well.'),
             D('Mũrĩ ega?', 'Are you well? (to several people)'),
             D('Ĩĩ, twĩ ega.', 'Yes, we are well.'),
             D('Ũhoro waku?', 'How are you? (lit. your news?)'),
             D('Nĩ mwega.', 'It is good. (I am fine.)'),
-            D('Ũrokĩra atĩa?', 'Good morning. (lit. how did you wake up?)'),
+            D('Ũrokĩra atĩa?', 'Good morning. (lit. how did you wake up?)',
+              'Some speakers, like Gĩchĩra from Kĩrĩnyaga, say "Wokĩra atĩa?" instead. To them "Ũrokĩra atĩa?" '
+              'sounds like "how are you waking up?" (Present continuous tense): what you ask someone who has just startled you awake 😂.'),
             D('Ndokĩra wega.', 'I woke up well.'),
           ]),
         L('greetings-names', 'Names and introductions', 'Ask someone’s name and say who you are.',
@@ -490,7 +492,7 @@ UNITS = [
               'I love school, because the teachers teach me what I need to know.'),
             A('Nĩ nyendete gũthaka na magui, tondũ nĩ mwago.', 'I love to play with dogs, because it is fun.'),
             A('Nĩ nyendete mĩthenya ya gũciarwo, tondũ nĩngũngũagĩra.', 'I love birthdays, because I like to celebrate.'),
-            A('Na ndĩ nyendete tondũ…', 'And I love myself because…'),
+            A('Na nĩ ndĩ endete tondũ…', 'And I love myself because…'),
             A('…tondũ… nĩ njĩkaga!', '…because… I do!'),
           ], credit=ASB('33859', 'Nĩ nyendete', 'Patience M', ['Elizabeth Mboche', 'George Maina'], 2019,
                         'I love', '33738', ASB_CHANGES)),

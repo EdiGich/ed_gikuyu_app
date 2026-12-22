@@ -1,7 +1,10 @@
+import 'dart:io';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:gikuyu_app/games/game_progress.dart';
+import 'package:gikuyu_app/idioms/idioms_data.dart';
 import 'package:gikuyu_app/knowledge/knowledge_index.dart';
 import 'package:gikuyu_app/knowledge/personal_library.dart';
 import 'package:gikuyu_app/learning/learning_providers.dart';
@@ -9,6 +12,7 @@ import 'package:gikuyu_app/learning/learning_summary.dart';
 import 'package:gikuyu_app/lessons/study_content.dart';
 import 'package:gikuyu_app/proverbs/proverbs_data.dart';
 import 'package:gikuyu_app/screens/home_screen.dart';
+import 'package:gikuyu_app/screens/songs_screen.dart';
 import 'package:gikuyu_app/theme/app_theme.dart';
 
 const _longWord = 'mũthĩnjĩrĩrĩa';
@@ -40,10 +44,12 @@ void main() {
         studyContentProvider.overrideWith((_) async => _study),
         knowledgeProvider.overrideWith((_) async => KnowledgeIndex(_study)),
         proverbsProvider.overrideWith((_) async => const [Proverb(id: 1, kikuyu: 'Fixture', meaning: 'Fixture')]),
+        idiomsProvider.overrideWith((_) async => decodeIdioms(File('assets/idioms/idioms.json').readAsStringSync())),
       ], child: MaterialApp(theme: dark ? AppTheme.dark() : AppTheme.light(),
         builder: (context, child) => MediaQuery(data: MediaQuery.of(context).copyWith(textScaler: TextScaler.linear(scale)), child: child!),
         home: Scaffold(body: HomeScreen(onGoTo: (_) {})))));
       await tester.pumpAndSettle();
+      expect(find.byTooltip('Settings'), findsOneWidget);
       final word = find.byKey(const Key('home_daily_word'));
       final thimo = find.byKey(const Key('home_thimo'));
       final scroll = find.byType(Scrollable).first;
@@ -76,6 +82,32 @@ void main() {
         expect(tester.getRect(word).top, closeTo(tester.getRect(thimo).top, 1));
         expect(tester.getSize(word).height, closeTo(tester.getSize(thimo).height, 1));
       }
+      final songs = find.byKey(const Key('home_nyimbo'));
+      await tester.scrollUntilVisible(songs, 150, scrollable: scroll);
+      await tester.pumpAndSettle();
+      expect(find.text('Nyĩmbo \u00b7 Gospel songs', findRichText: true), findsOneWidget);
+      checkPadding(songs);
+      final songsHeight = tester.getSize(songs).height;
+      final ciugo = find.byKey(const Key('home_ciugo'));
+      await tester.scrollUntilVisible(ciugo, 150, scrollable: scroll);
+      await tester.pumpAndSettle();
+      expect(find.text('Ciugo \u00b7 Idioms', findRichText: true), findsOneWidget);
+      expect(find.textContaining('Today: '), findsOneWidget);
+      checkPadding(ciugo);
+      // The idioms tile never grows taller than the songs tile (the test font wraps the songs subtitle).
+      expect(tester.getSize(ciugo).height, lessThanOrEqualTo(songsHeight + 1));
+      // Below the sideways games, above "Read today".
+      final readToday = find.text('Read today');
+      await tester.scrollUntilVisible(readToday, 150, scrollable: scroll);
+      await tester.pumpAndSettle();
+      expect(tester.getRect(ciugo).bottom, lessThan(tester.getRect(readToday).top));
+      final games = find.text('Take a playful break');
+      if (games.evaluate().isNotEmpty) expect(tester.getRect(games).bottom, lessThan(tester.getRect(ciugo).top));
+      await tester.scrollUntilVisible(songs, -150, scrollable: scroll);
+      await tester.pumpAndSettle();
+      await tester.tap(songs);
+      await tester.pumpAndSettle();
+      expect(find.byType(SongsScreen), findsOneWidget);
       expect(tester.takeException(), isNull);
     });
   }

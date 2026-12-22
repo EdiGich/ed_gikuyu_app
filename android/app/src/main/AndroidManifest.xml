@@ -1,8 +1,11 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- The AI tutor and practice generation call Gemini or OpenAI; everything else works offline. -->
+    <uses-permission android:name="android.permission.INTERNET"/>
     <application
-        android:label="gikuyu_app"
+        android:label="Learn Gĩkũyũ"
         android:name="${applicationName}"
-        android:icon="@mipmap/ic_launcher">
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round">
         <activity
             android:name=".MainActivity"
             android:exported="true"

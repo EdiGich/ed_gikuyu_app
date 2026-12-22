@@ -2,13 +2,17 @@ import 'dart:math' as math;
 import 'dart:ui' show PathMetric;
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:lucide_icons_flutter/lucide_icons.dart';
 import '../grammar_path/grammar_path_data.dart';
 import '../theme/app_theme.dart';
 import '../widgets/common.dart';
+import '../widgets/ui_kit.dart';
 import 'chapter_screen.dart';
 import 'library_screen.dart';
 import 'offline_packs_screen.dart';
+import 'idioms_screen.dart';
 import 'proverbs_screen.dart';
+import 'roots_screen.dart';
 import 'songs_screen.dart';
 import 'stories_screen.dart';
 
@@ -27,68 +31,77 @@ class LessonsScreen extends ConsumerWidget {
         final total = list.fold<int>(0, (a, c) => a + c.leaves.length);
         final learned = list.fold<int>(0, (a, c) => a + c.doneCount(done));
         final current = list.indexWhere((c) => !c.isComplete(done));
-        return ListView(padding: const EdgeInsets.fromLTRB(24, 16, 24, 24), children: [
+        return ListView(padding: EdgeInsets.fromLTRB(24, 16, 24, 24 + MediaQuery.paddingOf(context).bottom), children: [
           const ScreenHeader(
             eyebrow: 'Learn Gĩkũyũ',
             title: 'Your learning path.',
             subtitle: 'Start with greetings and everyday words, then build up to real stories.',
           ),
-          SurfaceCard(
+          TexturedCard(
+            key: const Key('lessons_progress'),
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              Wrap(alignment: WrapAlignment.spaceBetween, spacing: 12, runSpacing: 4, children: [
-                const Eyebrow('Overall progress'),
-                Text('$learned of $total lessons', style:  TextStyle(color: AppColors.adapt(context, AppColors.muted), fontSize: 13)),
+              Row(children: [
+                const IconBubble(LucideIcons.route, onDark: true, size: 44),
+                const SizedBox(width: 12),
+                Expanded(child: Text('OVERALL PROGRESS', style: TextStyle(color: Colors.white.withValues(alpha: .8),
+                  fontSize: 12, fontWeight: FontWeight.w600, letterSpacing: .6))),
               ]),
+              const SizedBox(height: 14),
+              Text('$learned of $total lessons', style: Theme.of(context).textTheme.headlineSmall?.copyWith(color: Colors.white)),
               const SizedBox(height: 12),
-              AppProgressBar(total == 0 ? 0 : learned / total),
+              AppProgressBar(total == 0 ? 0 : learned / total, color: AppColors.gold, track: Colors.white24),
             ]),
           ),
           const SizedBox(height: 24),
           _PathView(chapters: list, done: done, currentIndex: current),
           const SizedBox(height: 8),
-          Text('Explore more', style: Theme.of(context).textTheme.titleLarge),
-          const SizedBox(height: 10),
-          for (final (key, icon, title, subtitle, screen) in [
-            ('explore_library', Icons.search, 'Dictionary & saved words', 'Look up words and review the ones you saved.', const LibraryScreen()),
-            ('explore_proverbs', Icons.format_quote_rounded, 'Thimo · Proverbs', 'Wisdom from the elders, with meanings.', const ProverbsScreen()),
-            ('explore_readings', Icons.auto_stories_outlined, 'Recorded readings', 'Longer passages told by Gĩkũyũ speakers, with English.', const StoriesScreen()),
-            ('explore_songs', Icons.music_note_outlined, 'Nyĩmbo · Gospel songs', 'Find Gĩkũyũ gospel songs to listen to.', const SongsScreen()),
-          ]) ...[
-            SurfaceCard(key: Key(key), padding: const EdgeInsets.all(16),
-              onTap: () => Navigator.push(context, MaterialPageRoute<void>(builder: (_) => screen)),
-              child: Row(children: [
-                Icon(icon, color: AppColors.foreground(context, AppColors.terracotta)),
-                const SizedBox(width: 14),
-                Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                  Text(title, style: Theme.of(context).textTheme.titleMedium),
-                  const SizedBox(height: 2),
-                  Text(subtitle, style: TextStyle(color: AppColors.adapt(context, AppColors.muted), fontSize: 13)),
-                ])),
-                Icon(Icons.chevron_right, color: AppColors.adapt(context, AppColors.muted)),
+          const KenteHeading('History & roots'),
+          const SizedBox(height: 12),
+          TexturedCard(
+            key: const Key('lessons_roots'), colors: AppPalettes.earth, radius: 24,
+            onTap: () => Navigator.push(context, MaterialPageRoute<void>(builder: (_) => const RootsScreen())),
+            child: Row(children: [
+              const IconBubble(LucideIcons.sprout, onDark: true, size: 46),
+              const SizedBox(width: 14),
+              Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Text('Mĩri ya Gĩkũyũ', style: Theme.of(context).textTheme.titleLarge?.copyWith(color: Colors.white)),
+                const SizedBox(height: 2),
+                Text('The family, home and dialects of your language, with a quiz.',
+                  style: TextStyle(color: Colors.white.withValues(alpha: .85), fontSize: 13)),
               ])),
-            const SizedBox(height: 10),
-          ],
-          const SizedBox(height: 8),
-          Material(
-            color: AppColors.adapt(context, AppColors.greenTint),
-            borderRadius: BorderRadius.circular(20),
-            child: InkWell(
-              borderRadius: BorderRadius.circular(20),
-              onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const OfflinePacksScreen())),
-              child:  Padding(
-                padding: EdgeInsets.all(18),
-                child: Row(children: [
-                  Icon(Icons.download_outlined, color: AppColors.foreground(context, AppColors.green)),
-                  SizedBox(width: 14),
-                  Expanded(
-                    child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                      Text('Take lessons with you.', style: TextStyle(fontWeight: FontWeight.w700, color: AppColors.adapt(context, AppColors.ink))),
-                      Text('Optional flashcard packs; all lessons already work offline.', style: TextStyle(color: AppColors.adapt(context, AppColors.muted), fontSize: 13)),
-                    ]),
-                  ),
-                ]),
-              ),
-            ),
+              const SizedBox(width: 8),
+              const ArrowCircle(onDark: true, size: 30),
+            ]),
+          ),
+          const SizedBox(height: 24),
+          const KenteHeading('Explore more'),
+          const SizedBox(height: 12),
+          GroupedCard(children: [
+            for (final (key, icon, accent, title, subtitle, screen) in [
+              ('explore_library', LucideIcons.search, AppColors.green, 'Dictionary & saved words', 'Look up words and review the ones you saved.', const LibraryScreen()),
+              ('explore_proverbs', LucideIcons.quote, AppColors.terracotta, 'Thimo · Proverbs', 'Wisdom from the elders, with meanings.', const ProverbsScreen()),
+              ('explore_idioms', LucideIcons.messageSquareQuote, AppColors.green, 'Ciugo · Idioms', 'Words that mean more than they say.', const IdiomsScreen()),
+              ('explore_readings', LucideIcons.bookOpenText, AppColors.gold, 'Recorded readings', 'Longer passages told by Gĩkũyũ speakers, with English.', const StoriesScreen()),
+              ('explore_songs', LucideIcons.music, AppColors.terracotta, 'Nyĩmbo · Gospel songs', 'Find Gĩkũyũ gospel songs to listen to.', const SongsScreen()),
+            ])
+              GroupedRow(key: Key(key), icon: icon, accent: accent, title: title, subtitle: subtitle,
+                onTap: () => Navigator.push(context, MaterialPageRoute<void>(builder: (_) => screen))),
+          ]),
+          const SizedBox(height: 16),
+          RaisedTile(
+            key: const Key('lessons_offline_packs'),
+            color: AppColors.greenTint, accent: AppColors.green,
+            onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const OfflinePacksScreen())),
+            child: Row(children: [
+              const IconBubble(LucideIcons.download, color: AppColors.green, size: 44),
+              const SizedBox(width: 14),
+              Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Text('Take lessons with you.', style: Theme.of(context).textTheme.titleMedium),
+                Text('Optional flashcard packs; all lessons already work offline.', style: TextStyle(color: AppColors.adapt(context, AppColors.muted), fontSize: 13)),
+              ])),
+              const SizedBox(width: 8),
+              const ArrowCircle(color: AppColors.green, size: 30),
+            ]),
           ),
         ]);
       },

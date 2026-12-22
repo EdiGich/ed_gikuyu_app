@@ -3,6 +3,7 @@ import 'dart:io';
 import 'dart:math';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:gikuyu_app/games/game_content.dart';
+import 'package:gikuyu_app/idioms/idioms_data.dart';
 import 'package:gikuyu_app/games/game_progress.dart';
 import 'package:gikuyu_app/lessons/learner_content.dart';
 import 'package:gikuyu_app/lessons/lesson_data.dart';
@@ -34,7 +35,7 @@ void main() {
   });
   for(final mode in GameMode.values) {
     test('$mode generates finite source-linked rounds', () {
-      final rounds=buildGameRounds(study,mode,random:Random(4),proverbs:proverbs);
+      final rounds=buildGameRounds(study,mode,random:Random(4),proverbs:proverbs,idioms:decodeIdioms(File('assets/idioms/idioms.json').readAsStringSync()).idioms);
       expect(rounds,isNotEmpty);expect(rounds.length,lessThanOrEqualTo(5));
       for(final round in rounds) {
         if (mode != GameMode.sentences && mode != GameMode.scramble) expect(round.options.toSet().length,round.options.length);

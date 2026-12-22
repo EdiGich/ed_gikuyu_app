@@ -6,27 +6,31 @@ import '../theme/app_theme.dart';
 class KenteStripe extends StatelessWidget {
   const KenteStripe({super.key});
   @override
-  Widget build(BuildContext context) => const SizedBox(
-        height: 5, width: double.infinity, child: CustomPaint(painter: _KentePainter()));
+  Widget build(BuildContext context) => SizedBox(
+        height: 5, width: double.infinity,
+        // The dark segments turn cream in dark mode, so the stripe stays visible.
+        child: CustomPaint(painter: _KentePainter(dark: Theme.of(context).brightness == Brightness.dark)));
 }
 
 class _KentePainter extends CustomPainter {
-  const _KentePainter();
-  static const _colors = [AppColors.terracotta, AppColors.ink, AppColors.gold, AppColors.terracotta, AppColors.ink];
+  const _KentePainter({required this.dark});
+  final bool dark;
   @override
   void paint(Canvas canvas, Size size) {
+    final ink = dark ? const Color(0xFFF1E9DF) : AppColors.ink;
+    final colors = [AppColors.terracotta, ink, AppColors.gold, AppColors.terracotta, ink];
     const w = 10.0, gap = 5.0;
     var x = 0.0, i = 0;
     while (x < size.width) {
       canvas.drawRect(Rect.fromLTWH(x, 0, math.min(w, size.width - x), size.height),
-          Paint()..color = _colors[i % _colors.length]);
+          Paint()..color = colors[i % colors.length]);
       x += w + gap;
       i++;
     }
   }
 
   @override
-  bool shouldRepaint(covariant CustomPainter old) => false;
+  bool shouldRepaint(_KentePainter old) => old.dark != dark;
 }
 
 class Eyebrow extends StatelessWidget {
@@ -75,7 +79,7 @@ class PillTag extends StatelessWidget {
         decoration: BoxDecoration(color: AppColors.adapt(context, bg), borderRadius: BorderRadius.circular(10)),
         child: Row(mainAxisSize: MainAxisSize.min, children: [
           if (dot) ...[Container(width: 7, height: 7, decoration: BoxDecoration(color: AppColors.foreground(context, fg), shape: BoxShape.circle)), const SizedBox(width: 6)],
-          Text(text, style: TextStyle(fontSize: 12, fontWeight: FontWeight.w600, color: AppColors.foreground(context, fg))),
+          Flexible(child: Text(text, style: TextStyle(fontSize: 12, fontWeight: FontWeight.w600, color: AppColors.foreground(context, fg)))),
         ]),
       );
 }

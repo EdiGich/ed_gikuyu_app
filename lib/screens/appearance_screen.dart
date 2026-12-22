@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../theme/appearance.dart';
+import '../theme/app_theme.dart';
+import '../widgets/ui_kit.dart';
+import 'package:lucide_icons_flutter/lucide_icons.dart';
 
 class AppearanceScreen extends ConsumerStatefulWidget {
   const AppearanceScreen({super.key});
@@ -20,11 +23,41 @@ class _AppearanceScreenState extends ConsumerState<AppearanceScreen> {
   }
   @override Widget build(BuildContext context) {
     final mode = ref.watch(appearanceProvider);
-    return Scaffold(appBar:AppBar(title:const Text('Appearance')),body:ListView(padding:const EdgeInsets.all(20),children:[
-      const Text('Choose a light, dark or system appearance. Your device’s text-size and accessibility settings still apply.'),
-      const SizedBox(height:16),
-      for(final choice in ThemeMode.values) RadioListTile<ThemeMode>(value:choice,groupValue:mode,onChanged:_busy?null:(value){if(value!=null)_change(value);},title:Text(switch(choice){ThemeMode.system=>'Follow device',ThemeMode.light=>'Light',ThemeMode.dark=>'Dark'})),
-      if(_busy)const LinearProgressIndicator(),
-    ]));
+    return Scaffold(appBar: flatAppBar(context, title: const Text('Appearance')), body: ListView(
+      padding: EdgeInsets.fromLTRB(20, 4, 20, 32 + MediaQuery.paddingOf(context).bottom), children: [
+        const PageHero(
+          key: ValueKey('appearance_hero'),
+          colors: AppPalettes.ochre,
+          icon: LucideIcons.palette,
+          eyebrow: 'Appearance',
+          title: 'Light, dark or follow your device',
+          subtitle: 'Your device\u2019s text-size and accessibility settings still apply.',
+        ),
+        const SizedBox(height: 24),
+        const KenteHeading('Theme'),
+        const SizedBox(height: 12),
+        GroupedCard(key: const ValueKey('appearance_choices'), children: [
+          for (final choice in ThemeMode.values) SelectRow(
+            icon: switch (choice) { ThemeMode.system => LucideIcons.smartphone, ThemeMode.light => LucideIcons.sun, ThemeMode.dark => LucideIcons.moon },
+            accent: switch (choice) { ThemeMode.system => AppColors.green, ThemeMode.light => AppColors.gold, ThemeMode.dark => AppColors.terracotta },
+            title: switch (choice) { ThemeMode.system => 'Follow device', ThemeMode.light => 'Light', ThemeMode.dark => 'Dark' },
+            subtitle: switch (choice) { ThemeMode.system => 'Matches your phone\u2019s setting', ThemeMode.light => 'Cream pages, dark text', ThemeMode.dark => 'Dark pages, easy on the eyes at night' },
+            selected: mode == choice,
+            onTap: _busy ? null : () => _change(choice),
+          ),
+        ]),
+        if (_busy) const Padding(padding: EdgeInsets.only(top: 12), child: LinearProgressIndicator()),
+        const SizedBox(height: 24),
+        const KenteHeading('Preview'),
+        const SizedBox(height: 12),
+        RaisedTile(key: const ValueKey('appearance_preview'), child: Row(children: [
+          const IconBubble(LucideIcons.messageCircle, color: AppColors.green),
+          const SizedBox(width: 12),
+          Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Text('W\u0129 mwega?', style: Theme.of(context).textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w700)),
+            Text('How are you?', style: TextStyle(color: AppColors.adapt(context, AppColors.muted))),
+          ])),
+        ])),
+      ]));
   }
 }

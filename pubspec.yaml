@@ -24,6 +24,7 @@ dependencies:
   share_plus: ^10.1.4
   url_launcher: ^6.3.3
   flutter_secure_storage: ^9.2.2
+  lucide_icons_flutter: ^4.0.5
   # Native offline generative inference is not implemented.
 
 dev_dependencies:
@@ -41,4 +42,6 @@ flutter:
     - assets/curriculum/v1/
     - assets/grammar/excerpts/
     - assets/proverbs/
+    - assets/idioms/
     - assets/lessons/
+    - assets/branding/

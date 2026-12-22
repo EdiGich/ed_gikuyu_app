@@ -2,6 +2,7 @@ import 'dart:convert';
 import 'package:flutter/services.dart' show rootBundle;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../grammar_path/grammar_path_data.dart';
+import '../learning/learner_path.dart';
 
 /// Canonical, source-linked slide. Layout is preserved rather than guessed.
 class SourceSlide {
@@ -68,13 +69,17 @@ class LessonBundle {
 }
 
 final lessonBundleProvider = FutureProvider<LessonBundle>((ref) async {
-  final chaptersFuture = ref.watch(grammarPathProvider.future);
+  final pathFuture = ref.watch(learnerPathProvider.future);
   final raw = await rootBundle.loadString('assets/lessons/lessons.json');
   final bundle = LessonBundle.fromJson(jsonDecode(raw) as Map<String, dynamic>);
-  final chapters = await chaptersFuture;
-  for (final chapter in chapters) {
-    for (final node in flattenNodes(chapter.topics)) {
-      if (!bundle.has(node.id)) throw FormatException('Missing grammar lesson: ${node.id}');
+  // The learning path is built from curriculum lessons (e.g. greetings-hello),
+  // which are not grammar sections. Check the grammar sections they cite instead.
+  final path = await pathFuture;
+  for (final unit in path.units) {
+    for (final lesson in unit.lessons) {
+      for (final source in lesson.sources) {
+        if (!bundle.lessons.containsKey(source)) throw FormatException('Missing grammar lesson: $source (cited by ${lesson.id})');
+      }
     }
   }
   return bundle;

@@ -15,7 +15,7 @@
      "id": "greetings-hello",
      "title": "Hello, how are you?",
      "objective": "Greet someone and answer when you are greeted.",
-     "tip": "Gĩkũyũ greetings ask about wellbeing. \"Wĩ mwega?\" is said to one person and \"Mũrĩ ega?\" to a group. In the morning people ask how you woke up: \"Ũrokĩra atĩa?\"",
+     "tip": "Gĩkũyũ greetings ask about wellbeing. \"Wĩ mwega?\" is said to one person and \"Mũrĩ ega?\" to a group. In the morning people ask how you woke up: \"Wokĩra atĩa?\"",
      "items": [
       {
        "k": "Wĩ mwega?",
@@ -50,7 +50,8 @@
       {
        "k": "Ũrokĩra atĩa?",
        "e": "Good morning. (lit. how did you wake up?)",
-       "status": "drafted"
+       "status": "drafted",
+       "note": "Some speakers, like Gĩchĩra from Kĩrĩnyaga, say \"Wokĩra atĩa?\" instead. To them \"Ũrokĩra atĩa?\" sounds like \"how are you waking up?\": what you ask someone who has just startled you awake."
       },
       {
        "k": "Ndokĩra wega.",
@@ -3286,7 +3287,7 @@
        "status": "asb"
       },
       {
-       "k": "Na ndĩ nyendete tondũ…",
+       "k": "Na nĩ ndĩ endete tondũ…",
        "e": "And I love myself because…",
        "status": "asb"
       },

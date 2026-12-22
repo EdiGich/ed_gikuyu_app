@@ -2,17 +2,23 @@ import 'dart:math';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:lucide_icons_flutter/lucide_icons.dart';
 import '../games/game_content.dart';
 import '../games/game_progress.dart';
 import '../games/game_visuals.dart';
 import '../games/puzzle_boards.dart';
+import '../idioms/idioms_data.dart';
 import '../proverbs/proverbs_data.dart';
 import '../learning/learning_providers.dart';
 import '../lessons/learner_content.dart';
 import '../lessons/study_content.dart';
 import '../theme/app_theme.dart';
 import '../widgets/common.dart';
+import '../widgets/ui_kit.dart';
 import 'practice_screen.dart';
+
+/// Modes whose question is shown on a coloured card instead of as a heading.
+const _cardModes = {GameMode.proverbs, GameMode.idioms, GameMode.roots};
 
 const gameLabels = {
   GameMode.bubbles: 'Bubble Pop',
@@ -28,6 +34,8 @@ const gameLabels = {
   GameMode.wordSearch: 'Word search',
   GameMode.scramble: 'Word scramble',
   GameMode.proverbs: 'Proverb challenge',
+  GameMode.idioms: 'Idiom challenge',
+  GameMode.roots: 'Roots quiz',
 };
 
 class GamesScreen extends ConsumerWidget {
@@ -39,39 +47,44 @@ class GamesScreen extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final proverbState = topicIds == null ? ref.watch(proverbsProvider) : null;
     final proverbs = proverbState?.valueOrNull ?? const <Proverb>[];
+    final idioms = topicIds == null ? ref.watch(idiomsProvider).valueOrNull?.idioms ?? const <Idiom>[] : const <Idiom>[];
     return Scaffold(
-      appBar: embedded ? null : AppBar(title: Text(topicIds == null ? 'Learning games' : 'Stage challenge')),
+      // The Play tab is a root page and its header names it; pushed copies get a back button.
+      appBar: embedded || !(ModalRoute.of(context)?.canPop ?? false) ? null : AppBar(
+        title: topicIds == null ? null : const Text('Stage challenge'),
+        backgroundColor: AppColors.adapt(context, AppColors.bg), elevation: 0, scrolledUnderElevation: 0,
+        foregroundColor: AppColors.adapt(context, AppColors.ink),
+      ),
       body: ref.watch(studyContentProvider).when(
         loading: () => const Center(child: CircularProgressIndicator()),
         error: (_, __) => Center(child: TextButton(onPressed: () => ref.invalidate(studyContentProvider), child: const Text('Retry loading offline games'))),
         data: (study) {
-          final available = {for (final mode in GameMode.values) if (buildGameRounds(study, mode, topicIds: topicIds, proverbs: proverbs, limit: 1, random: Random(42)).isNotEmpty) mode};
+          final available = {for (final mode in GameMode.values) if (buildGameRounds(study, mode, topicIds: topicIds, proverbs: proverbs, idioms: idioms, limit: 1, random: Random(42)).isNotEmpty) mode};
           const groups = <String, List<GameMode>>{
             'Vocabulary arcade': [GameMode.bubbles, GameMode.matching, GameMode.memory, GameMode.translation],
             'Word workshop': [GameMode.spelling, GameMode.wordSearch, GameMode.scramble],
             'Build your language': [GameMode.sentences, GameMode.grammar, GameMode.nounClasses, GameMode.prefixes],
-            'Stories & culture': [GameMode.stories, GameMode.proverbs],
+            'Stories & culture': [GameMode.stories, GameMode.proverbs, GameMode.idioms, GameMode.roots],
           };
           return ListView(
-            padding: const EdgeInsets.all(20),
+            padding: EdgeInsets.fromLTRB(20, 20, 20, 20 + MediaQuery.paddingOf(context).bottom),
             children: [
               const ScreenHeader(eyebrow: 'Play offline', title: 'Choose your challenge.', subtitle: 'Build your skills one round at a time. No internet needed.'),
               const GameRewardsCard(),
-              const SizedBox(height: 16),
+              const SizedBox(height: 20),
               if (embedded) ...[
-                FilledButton.icon(
+                ArrowPillButton(
+                  label: 'Practice & revision',
                   onPressed: () => Navigator.push(context, MaterialPageRoute<void>(builder: (_) => const PracticeScreen(standalone: true))),
-                  icon: const Icon(Icons.bolt),
-                  label: const Text('Practice & revision'),
                 ),
-                const SizedBox(height: 16),
+                const SizedBox(height: 20),
               ],
               if (available.isEmpty) const Text('No suitable games for this topic yet. Try practice or the full Play section.'),
               for (final group in groups.entries) if (group.value.any(available.contains)) ...[
-                Text(group.key, style: Theme.of(context).textTheme.titleLarge),
-                const SizedBox(height: 10),
+                KenteHeading(group.key),
+                const SizedBox(height: 12),
                 for (final mode in group.value.where(available.contains)) ...[
-                  GameBanner(mode: mode, title: gameLabels[mode]!, onTap: () => launchGame(context, ref, study, mode, proverbs, topicIds: topicIds)),
+                  GameBanner(mode: mode, title: gameLabels[mode]!, onTap: () => launchGame(context, ref, study, mode, proverbs, idioms: idioms, topicIds: topicIds)),
                   const SizedBox(height: 10),
                 ],
                 const SizedBox(height: 8),
@@ -85,57 +98,44 @@ class GamesScreen extends ConsumerWidget {
     );
   }
 
-  static Future<void> launchGame(BuildContext context, WidgetRef ref, StudyContent study, GameMode mode, List<Proverb> proverbs, {Set<String>? topicIds}) async {
+  static Future<void> launchGame(BuildContext context, WidgetRef ref, StudyContent study, GameMode mode, List<Proverb> proverbs, {List<Idiom> idioms = const [], Set<String>? topicIds}) async {
     final recommended = ref.read(gameProgressProvider).valueOrNull?.recommendedRounds(mode) ?? 5;
-    final count = await showModalBottomSheet<int>(
-      context: context,
-      builder: (sheet) => SafeArea(
-        child: ListView(
-          shrinkWrap: true,
-          padding: const EdgeInsets.all(20),
-          children: [
-            Text(gameLabels[mode]!, style: Theme.of(sheet).textTheme.headlineSmall),
-            Text(gameStyles[mode]!.description), const SizedBox(height: 10),
-            const Text('Choose a session length.'),
-            for (final entry in const [(3, 'Quick'), (5, 'Standard'), (10, 'Extended')])
-              ListTile(
-                title: Text(entry.$2),
-                subtitle: Text('Up to ${entry.$1} rounds${entry.$1 == recommended ? ' \u00b7 suggested' : ''}'),
-                trailing: const Icon(Icons.chevron_right),
-                onTap: () => Navigator.pop(sheet, entry.$1),
-              ),
-          ],
-        ),
-      ),
+    final style = gameStyles[mode]!;
+    final count = await showChoiceSheet<int>(context,
+      title: gameLabels[mode]!, description: style.description, prompt: 'Choose a session length',
+      icon: style.icon, accent: style.color,
+      options: [
+        for (final (rounds, label, icon) in const [(3, 'Quick', LucideIcons.zap), (5, 'Standard', LucideIcons.target), (10, 'Extended', LucideIcons.flame)])
+          ChoiceOption(value: rounds, title: label, subtitle: 'Up to $rounds rounds', icon: icon, suggested: rounds == recommended),
+      ],
     );
     if (count == null || !context.mounted) return;
     var difficulty = GameDifficulty.standard;
     if (const {GameMode.memory, GameMode.wordSearch, GameMode.scramble}.contains(mode)) {
-      final selected = await showModalBottomSheet<GameDifficulty>(
-        context: context,
-        builder: (sheet) => SafeArea(
-          child: ListView(
-            shrinkWrap: true,
-            padding: const EdgeInsets.all(20),
-            children: [
-              Text('Choose difficulty', style: Theme.of(sheet).textTheme.headlineSmall),
-              for (final level in GameDifficulty.values) ListTile(
-                title: Text(switch (level) { GameDifficulty.easy => 'Easy', GameDifficulty.standard => 'Standard', GameDifficulty.hard => 'Hard' }),
-                subtitle: Text(mode == GameMode.memory ? '${2 + level.index} pairs per board' : level == GameDifficulty.easy ? 'Shorter words' : level == GameDifficulty.hard ? 'Longer words${mode == GameMode.wordSearch ? ' \u00b7 larger grid' : ''}' : 'Mixed word lengths'),
-                enabled: buildGameRounds(study, mode, topicIds: topicIds, proverbs: proverbs, limit: 1, random: Random(42), difficulty: level).isNotEmpty,
-                trailing: const Icon(Icons.chevron_right), onTap: () => Navigator.pop(sheet, level),
-              ),
-            ],
+      final selected = await showChoiceSheet<GameDifficulty>(context,
+        title: gameLabels[mode]!, description: style.description, prompt: 'Choose difficulty',
+        icon: style.icon, accent: style.color,
+        options: [
+          for (final level in GameDifficulty.values) ChoiceOption(
+            value: level,
+            title: switch (level) { GameDifficulty.easy => 'Easy', GameDifficulty.standard => 'Standard', GameDifficulty.hard => 'Hard' },
+            subtitle: mode == GameMode.memory ? '${2 + level.index} pairs per board' : level == GameDifficulty.easy ? 'Shorter words' : level == GameDifficulty.hard ? 'Longer words${mode == GameMode.wordSearch ? ' \u00b7 larger grid' : ''}' : 'Mixed word lengths',
+            icon: switch (level) { GameDifficulty.easy => LucideIcons.feather, GameDifficulty.standard => LucideIcons.gauge, GameDifficulty.hard => LucideIcons.mountain },
+            enabled: buildGameRounds(study, mode, topicIds: topicIds, proverbs: proverbs, idioms: idioms, limit: 1, random: Random(42), difficulty: level).isNotEmpty,
           ),
-        ),
+        ],
       );
       if (selected == null || !context.mounted) return;
       difficulty = selected;
     }
-    final rounds = buildGameRounds(study, mode, topicIds: topicIds, limit: count, proverbs: proverbs, difficulty: difficulty);
+    final rounds = buildGameRounds(study, mode, topicIds: topicIds, limit: count, proverbs: proverbs, idioms: idioms, difficulty: difficulty);
     if (rounds.isEmpty) { ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text('Not enough examples for this game in this selection. Try another game.'))); return; }
     Navigator.push(context, MaterialPageRoute<void>(builder: (_) => _GamePlay(mode: mode, rounds: rounds)));
   }
+
+  /// Plays ready-made rounds, e.g. the Roots quiz from the history page.
+  static void playRounds(BuildContext context, GameMode mode, List<GameRound> rounds) =>
+      Navigator.push(context, MaterialPageRoute<void>(builder: (_) => _GamePlay(mode: mode, rounds: rounds)));
 
 }
 
@@ -150,40 +150,51 @@ class GameRewardsCard extends ConsumerWidget {
       final xp = p.xp + (learning?.correct ?? 0) * 10 + (learning?.learnedTopics ?? 0) * 20;
       final todayXp = p.todayXp + (learning?.todayCorrect ?? 0) * 10;
       final streak = p.learningStreak(additionalDays: learning?.activeDays ?? const {});
-      return SurfaceCard(
-        color: AppColors.greenTint,
+      final white70 = Colors.white.withValues(alpha: .8);
+      return TexturedCard(
+        key: const Key('game_rewards'),
+        colors: AppPalettes.earth,
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            const Eyebrow('Learning rewards', color: AppColors.green),
+            Row(children: [
+              const IconBubble(LucideIcons.trophy, onDark: true, size: 44),
+              const SizedBox(width: 12),
+              Expanded(child: Text('LEARNING REWARDS', style: TextStyle(color: white70, fontSize: 12, fontWeight: FontWeight.w600, letterSpacing: .6))),
+            ]),
+            const SizedBox(height: 14),
+            Text('Level ${p.level} \u00b7 $xp XP', style: Theme.of(context).textTheme.headlineSmall?.copyWith(color: Colors.white)),
             const SizedBox(height: 8),
-            Wrap(spacing: 18, runSpacing: 8, children: [
-              Text('Level ${p.level} \u00b7 $xp XP', style: Theme.of(context).textTheme.titleLarge),
-              Text('$streak day streak'),
-              Text('${p.events.length} games'),
-            ]),
-            const SizedBox(height: 12),
-            Text('Daily game goal \u00b7 $todayXp/50 XP'),
-            const SizedBox(height: 6),
-            AppProgressBar((todayXp / 50).clamp(0.0, 1.0).toDouble(), color: AppColors.green),
-            const SizedBox(height: 12),
             Wrap(spacing: 8, runSpacing: 6, children: [
-              Chip(avatar: Icon(p.events.isNotEmpty ? Icons.emoji_events : Icons.lock_outline, size: 18), label: const Text('First game')),
-              Chip(avatar: Icon(p.perfect > 0 ? Icons.star : Icons.lock_outline, size: 18), label: const Text('Perfect round')),
-              Chip(avatar: Icon(streak >= 7 ? Icons.local_fire_department : Icons.lock_outline, size: 18), label: const Text('7-day streak')),
+              GlassChip(icon: LucideIcons.flame, label: '$streak day streak'),
+              GlassChip(icon: LucideIcons.gamepad2, label: '${p.events.length} games'),
             ]),
-            const Text('XP reflects correct game rounds, with a daily cap. Mistake revision earns no XP. Reading and practice are tracked separately.'),
+            const SizedBox(height: 16),
+            Text('Daily game goal \u00b7 $todayXp/50 XP', style: TextStyle(color: white70)),
+            const SizedBox(height: 6),
+            AppProgressBar((todayXp / 50).clamp(0.0, 1.0).toDouble(), color: AppColors.gold, track: Colors.white24),
+            const SizedBox(height: 14),
+            Wrap(spacing: 8, runSpacing: 6, children: [
+              GlassChip(icon: p.events.isNotEmpty ? LucideIcons.trophy : LucideIcons.lock, label: 'First game', dim: p.events.isEmpty),
+              GlassChip(icon: p.perfect > 0 ? LucideIcons.star : LucideIcons.lock, label: 'Perfect round', dim: p.perfect == 0),
+              GlassChip(icon: streak >= 7 ? LucideIcons.flame : LucideIcons.lock, label: '7-day streak', dim: streak < 7),
+            ]),
+            const SizedBox(height: 12),
+            Text('XP reflects correct game rounds, with a daily cap. Mistake revision earns no XP. Reading and practice are tracked separately.',
+              style: TextStyle(color: white70, fontSize: 12.5, height: 1.4)),
             if (p.attempts.isNotEmpty) ...[
-              const SizedBox(height: 12),
-              const Text('Game performance \u00b7 recorded rounds'),
+              const SizedBox(height: 14),
+              Text('Game performance \u00b7 recorded rounds', style: const TextStyle(fontWeight: FontWeight.w600)),
               for (final mode in GameMode.values) if (p.stats(mode).total > 0) Padding(
-                padding: const EdgeInsets.only(top: 8),
+                padding: const EdgeInsets.only(top: 10),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text('${gameLabels[mode]} \u00b7 ${p.stats(mode).correct}/${p.stats(mode).total} correct \u00b7 best combo ${p.stats(mode).bestCombo}'),
-                    if (p.latestOutcomes(mode).isNotEmpty) Text('Latest distinct challenges: ${p.latestOutcomes(mode).values.where((v) => v).length} correct \u00b7 ${p.latestOutcomes(mode).values.where((v) => !v).length} to revisit'),
-                    AppProgressBar(p.stats(mode).correct / p.stats(mode).total, color: AppColors.green),
+                    if (p.latestOutcomes(mode).isNotEmpty) Text('Latest distinct challenges: ${p.latestOutcomes(mode).values.where((v) => v).length} correct \u00b7 ${p.latestOutcomes(mode).values.where((v) => !v).length} to revisit',
+                      style: TextStyle(color: white70, fontSize: 12.5)),
+                    const SizedBox(height: 4),
+                    AppProgressBar(p.stats(mode).correct / p.stats(mode).total, color: AppColors.gold, track: Colors.white24),
                   ],
                 ),
               ),
@@ -194,6 +205,10 @@ class GameRewardsCard extends ConsumerWidget {
     },
   );
 }
+
+/// The play screen for prepared [rounds], for widget tests.
+@visibleForTesting
+Widget gamePlayForTest(GameMode mode, List<GameRound> rounds) => _GamePlay(mode: mode, rounds: rounds);
 
 class _GamePlay extends ConsumerStatefulWidget {
   const _GamePlay({required this.mode, required this.rounds, this.review = false});
@@ -303,74 +318,96 @@ class _GamePlayState extends ConsumerState<_GamePlay> {
 
   @override
   Widget build(BuildContext context) => Scaffold(
-    appBar: AppBar(title: Text(gameLabels[widget.mode]!)),
+    appBar: flatAppBar(context, title: Text(gameLabels[widget.mode]!)),
     body: SafeArea(
       child: ListView(
-        padding: const EdgeInsets.all(20),
-        children: [
-          if (_finished) ...[
-            Icon(_correct == widget.rounds.length ? Icons.emoji_events : Icons.flag_circle, color: accent, size: 76),
-            const SizedBox(height: 12),
-            Text('Challenge complete!', style: Theme.of(context).textTheme.headlineMedium, textAlign: TextAlign.center),
-            const SizedBox(height: 16),
-            SurfaceCard(
-              child: Column(
-                children: [
-                  Text('$_correct of ${widget.rounds.length} rounds correct', textAlign: TextAlign.center),
-                  const SizedBox(height: 8),
-                  AppProgressBar(_correct / widget.rounds.length, color: accent),
-                  const SizedBox(height: 12),
-                  Text('Best combo: $_bestCombo'),
-                  Text(widget.review ? 'Revision \u00b7 no XP awarded' : _saved ? '$_awardedXp XP earned' : 'Up to ${GameProgressStore.baseXp(_correct, widget.rounds.length)} XP', style: Theme.of(context).textTheme.headlineSmall),
-                ],
-              ),
-            ),
-            const SizedBox(height: 16),
-            if (_saving)
-              const LinearProgressIndicator()
-            else if (!_saved)
-              FilledButton(onPressed: _save, child: const Text('Retry saving XP'))
-            else ...[
-              const Text('Results saved on this device.', textAlign: TextAlign.center),
-              if (_missed.isNotEmpty)
-                OutlinedButton.icon(
-                  onPressed: () => Navigator.pushReplacement(
-                    context,
-                    MaterialPageRoute<void>(builder: (_) => _GamePlay(mode: widget.mode, rounds: List.of(_missed), review: true)),
-                  ),
-                  icon: const Icon(Icons.refresh),
-                  label: const Text('Retry missed rounds \u00b7 no XP'),
-                ),
-              FilledButton(onPressed: () => Navigator.pop(context), child: const Text('Back to games')),
-            ],
-          ] else ...[
-            GameBanner(mode: widget.mode, title: 'Round ${_index + 1} of ${widget.rounds.length}'),
-            const SizedBox(height: 16),
-            Row(children: [Expanded(child: Text('$_correct correct')), if (_combo > 1) Chip(avatar: const Icon(Icons.local_fire_department_outlined), label: Text('$_combo combo'))]),
-            const SizedBox(height: 20),
-            _board(context),
-            if (_answered) ...[
-              const SizedBox(height: 18),
-              SurfaceCard(
-                color: _right ? AppColors.greenTint : AppColors.roseTint,
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(_right ? 'Correct!' : 'Keep practising', style: Theme.of(context).textTheme.titleMedium),
-                    if (!_right && r.answer.isNotEmpty) Text('Correct answer: ${r.answer}'),
-                    if (!_right && r.pairs.isNotEmpty) for (final pair in r.pairs.entries) Text('${pair.key} \u2014 ${pair.value}'),
-                    if (r.hint != r.answer && learnerFeedback(r.hint).isNotEmpty) Text(learnerFeedback(r.hint)),
-                  ],
-                ),
-              ),
-              const SizedBox(height: 12),
-              FilledButton(onPressed: _next, child: Text(_index == widget.rounds.length - 1 ? 'Finish' : 'Next round')),
-            ],
-          ],
-        ],
+        padding: const EdgeInsets.fromLTRB(20, 4, 20, 24),
+        children: _finished ? _finishView(context) : _roundView(context),
       ),
     ),
   );
+
+  List<Widget> _roundView(BuildContext context) => [
+    GameBanner(mode: widget.mode, title: 'Round ${_index + 1} of ${widget.rounds.length}'),
+    const SizedBox(height: 14),
+    Row(children: [
+      Icon(LucideIcons.circleCheck, size: 18, color: AppColors.foreground(context, AppColors.green)),
+      const SizedBox(width: 6),
+      Expanded(child: Text('$_correct correct', style: const TextStyle(fontWeight: FontWeight.w600))),
+      if (_combo > 1) PillTag('$_combo combo', bg: AppColors.roseTint, fg: AppColors.terracotta, dot: true),
+    ]),
+    const SizedBox(height: 10),
+    AppProgressBar((_index + (_answered ? 1 : 0)) / widget.rounds.length, color: AppColors.green),
+    const SizedBox(height: 22),
+    if (!_cardModes.contains(widget.mode) && r.prompt.trim().isNotEmpty) ...[
+      Text(learnerQuestionPrompt(r.prompt), key: const ValueKey('game_prompt'),
+        style: Theme.of(context).textTheme.headlineSmall, textAlign: TextAlign.center),
+      const SizedBox(height: 20),
+    ],
+    _board(context),
+    if (_answered) ...[
+      const SizedBox(height: 18),
+      ResultTile(
+        right: _right,
+        title: _right ? 'Correct!' : 'Keep practising',
+        children: [
+          if (!_right && r.answer.isNotEmpty) Text('Correct answer: ${r.answer}'),
+          if (!_right && r.pairs.isNotEmpty) for (final pair in r.pairs.entries) Text('${pair.key} \u2014 ${pair.value}'),
+          if (r.hint != r.answer && learnerFeedback(r.hint).isNotEmpty) Text(learnerFeedback(r.hint)),
+        ],
+      ),
+      const SizedBox(height: 14),
+      ArrowPillButton(label: _index == widget.rounds.length - 1 ? 'Finish' : 'Next round', onPressed: _next),
+    ],
+  ];
+
+  List<Widget> _finishView(BuildContext context) {
+    final perfect = _correct == widget.rounds.length;
+    final xp = widget.review ? 'Revision \u00b7 no XP' : _saved ? '$_awardedXp XP earned' : 'Up to ${GameProgressStore.baseXp(_correct, widget.rounds.length)} XP';
+    return [
+      PageHero(
+        key: const ValueKey('game_finish'),
+        colors: AppPalettes.fromAccent(accent),
+        icon: perfect ? LucideIcons.trophy : LucideIcons.flag,
+        eyebrow: gameLabels[widget.mode],
+        title: perfect ? 'Perfect round!' : 'Challenge complete!',
+        subtitle: '$_correct of ${widget.rounds.length} rounds correct',
+        children: [
+          const SizedBox(height: 14),
+          GoldBar(_correct / widget.rounds.length),
+          const SizedBox(height: 14),
+          Wrap(spacing: 8, runSpacing: 8, children: [
+            GlassChip(label: xp, icon: LucideIcons.zap),
+            GlassChip(label: 'Best combo $_bestCombo', icon: LucideIcons.flame),
+          ]),
+        ],
+      ),
+      const SizedBox(height: 18),
+      if (_saving)
+        const LinearProgressIndicator()
+      else if (!_saved)
+        ArrowPillButton(label: 'Retry saving XP', onPressed: _save)
+      else ...[
+        Text('Results saved on this device.', textAlign: TextAlign.center,
+          style: TextStyle(color: AppColors.adapt(context, AppColors.muted))),
+        const SizedBox(height: 12),
+        if (_missed.isNotEmpty) ...[
+          GroupedCard(children: [
+            GroupedRow(
+              icon: LucideIcons.rotateCcw, accent: accent,
+              title: 'Retry missed rounds', subtitle: '${_missed.length} to retry \u00b7 no XP',
+              onTap: () => Navigator.pushReplacement(
+                context,
+                MaterialPageRoute<void>(builder: (_) => _GamePlay(mode: widget.mode, rounds: List.of(_missed), review: true)),
+              ),
+            ),
+          ]),
+          const SizedBox(height: 12),
+        ],
+        ArrowPillButton(label: 'Back to games', onPressed: () => Navigator.pop(context)),
+      ],
+    ];
+  }
 
   Widget _board(BuildContext context) {
     switch (widget.mode) {
@@ -452,10 +489,30 @@ class _GamePlayState extends ConsumerState<_GamePlay> {
           ],
         );
       case GameMode.proverbs:
-        return Column(children: [
-          Icon(Icons.format_quote, size: 56, color: accent),
-          const SizedBox(height: 12),
-          for (final value in r.options) Padding(padding: const EdgeInsets.only(bottom: 10), child: _choice(value)),
+      case GameMode.idioms:
+      case GameMode.roots:
+        final lines = r.prompt.split('\n');
+        final question = lines.length > 1 ? lines.first : 'What does this proverb mean?';
+        final saying = lines.length > 1 ? lines.skip(1).join('\n') : r.prompt;
+        return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+          TexturedCard(
+            key: const ValueKey('game_proverb'),
+            colors: AppPalettes.fromAccent(accent), radius: 24,
+            semanticLabel: '$question $saying',
+            child: ExcludeSemantics(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Row(children: [
+                Icon(gameStyles[widget.mode]!.icon, size: 22, color: Colors.white.withValues(alpha: .9)),
+                const SizedBox(width: 8),
+                Expanded(child: Text(question.toUpperCase(), style: TextStyle(
+                  color: Colors.white.withValues(alpha: .85), fontSize: 12, fontWeight: FontWeight.w700, letterSpacing: 1.1))),
+              ]),
+              const SizedBox(height: 12),
+              Text(saying, style: (widget.mode == GameMode.roots ? Theme.of(context).textTheme.titleLarge : Theme.of(context).textTheme.headlineSmall)?.copyWith(
+                color: Colors.white, fontWeight: FontWeight.w700, height: 1.25)),
+            ])),
+          ),
+          const SizedBox(height: 16),
+          for (var i = 0; i < r.options.length; i++) Padding(padding: const EdgeInsets.only(bottom: 10), child: _choice(r.options[i], i)),
         ]);
       case GameMode.sentences:
         return Column(
@@ -540,9 +597,9 @@ class _GamePlayState extends ConsumerState<_GamePlay> {
     }
   }
 
-  Widget _choice(String value) => OutlinedButton(
-    style: OutlinedButton.styleFrom(minimumSize: const Size.fromHeight(56)),
-    onPressed: _answered ? null : () => _choose(value),
-    child: Text(value, textAlign: TextAlign.center),
+  Widget _choice(String value, int index) => AnswerTile(
+    label: value, index: index,
+    look: !_answered ? AnswerLook.idle : value == r.answer ? AnswerLook.correct : value == _selected ? AnswerLook.wrong : AnswerLook.faded,
+    onTap: _answered ? null : () => _choose(value),
   );
 }

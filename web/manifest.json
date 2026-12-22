@@ -1,6 +1,6 @@
 {
-    "name": "gikuyu_app",
-    "short_name": "gikuyu_app",
+    "name": "Learn Gĩkũyũ",
+    "short_name": "Learn Gĩkũyũ",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",

@@ -145,6 +145,7 @@ void main() {
     final lesson = path.lesson('greetings-hello')!;
     expect(find.text('Hello, how are you?'), findsWidgets);
     expect(find.text(lesson.objective), findsOneWidget);
+    await tester.dragUntilVisible(find.text('Start lesson'), find.byKey(const ValueKey('lesson_hero')), const Offset(0, -200));
     expect(find.text('Start lesson'), findsOneWidget);
     await tester.tap(find.text('Next'));
     await tester.pumpAndSettle();
@@ -237,7 +238,7 @@ void main() {
       grammarProgressProvider.overrideWith((_) => GrammarProgress(file: () async => File('${dir.path}/progress.json'))),
     ], child: const MaterialApp(home: Scaffold(body: LessonsScreen()))));
     await tester.pumpAndSettle();
-    for (final (key, title) in [('explore_readings', 'Stories & cultural readings'), ('explore_songs', 'Nyĩmbo · Gospel Songs')]) {
+    for (final (key, title) in [('explore_readings', 'Stories & cultural readings'), ('explore_songs', 'Songs to sing along to.')]) {
       await tester.tap(find.byKey(Key(key)));
       await tester.pump();
       await tester.pump(const Duration(milliseconds: 400));

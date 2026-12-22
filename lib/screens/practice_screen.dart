@@ -11,8 +11,21 @@ import '../providers.dart';
 import '../services/practice_service.dart';
 import '../theme/app_theme.dart';
 import '../widgets/common.dart';
+import '../widgets/cultural_icons.dart';
+import '../widgets/ui_kit.dart';
+import 'package:lucide_icons_flutter/lucide_icons.dart';
 import 'settings_screen.dart';
 import 'games_screen.dart';
+
+IconData practiceSourceIcon(PracticeSource source) => switch (source) {
+  PracticeSource.daily => LucideIcons.bookOpen,
+  PracticeSource.generated => LucideIcons.sparkles,
+  PracticeSource.mixed => LucideIcons.shuffle,
+  PracticeSource.cached => LucideIcons.archive,
+  PracticeSource.review => LucideIcons.repeat,
+  PracticeSource.challenge => LucideIcons.trophy,
+  PracticeSource.mistakes => LucideIcons.rotateCcw,
+};
 
 String practiceSourceLabel(PracticeSource source) => switch (source) {
   PracticeSource.daily => 'Offline curriculum',
@@ -164,12 +177,16 @@ class _PracticeScreenState extends ConsumerState<PracticeScreen> {
     } else {
       body = _setup();
     }
-    return widget.standalone ? Scaffold(appBar: AppBar(title: const Text('Lesson practice')), body: SafeArea(child: body)) : body;
+    return widget.standalone ? Scaffold(appBar: flatAppBar(context, title: const Text('Lesson practice')), body: SafeArea(child: body)) : body;
   }
 
   Widget _noticeView() => _notice == null ? const SizedBox.shrink() : Padding(
-    padding: const EdgeInsets.only(bottom: 12), child: SurfaceCard(color: AppColors.roseTint,
-      child: Text(_notice!, style:  TextStyle(color: AppColors.adapt(context, AppColors.ink)))));
+    padding: const EdgeInsets.only(bottom: 12), child: RaisedTile(color: AppColors.roseTint, textured: false,
+      child: Row(children: [
+        const IconBubble(LucideIcons.info, size: 36),
+        const SizedBox(width: 12),
+        Expanded(child: Text(_notice!, style: TextStyle(color: AppColors.adapt(context, AppColors.ink)))),
+      ])));
 
   Widget _setup() {
     final path = ref.watch(learnerPathProvider).valueOrNull;
@@ -179,63 +196,85 @@ class _PracticeScreenState extends ConsumerState<PracticeScreen> {
     final pool = service.valueOrNull;
     final options = path?.lessons.where((l) => l.id == _topic || (pool != null && pool.localPool(l.id).isNotEmpty)).toList() ?? <LearnerLesson>[];
     final topicValue = options.any((l) => l.id == _topic) ? _topic : null;
-    return ListView(padding: const EdgeInsets.fromLTRB(24, 16, 24, 24), children: [
+    final bottom = widget.standalone ? 0.0 : MediaQuery.paddingOf(context).bottom;
+    return ListView(padding: EdgeInsets.fromLTRB(20, 16, 20, 24 + bottom), children: [
       const ScreenHeader(eyebrow: 'Learn by doing', title: 'Practise Gĩkũyũ.', subtitle: 'Choose a source and complete a finite session.'),
-      SurfaceCard(color: AppColors.greenTint, onTap: _busy ? null : () => Navigator.push(context, MaterialPageRoute<void>(builder: (_) => GamesScreen(topicIds: widget.topicId == null ? null : (path?.lesson(widget.topicId!)?.sources.toSet() ?? {widget.topicId!})))), child:  Row(children: [Icon(Icons.sports_esports_outlined, color: AppColors.foreground(context, AppColors.green)), SizedBox(width: 12), Expanded(child: Text('Learning games · Bubble Pop and more')), Icon(Icons.chevron_right)])),
-      const SizedBox(height: 12),
+      RaisedTile(
+        key: const ValueKey('practice_games'),
+        color: AppColors.greenTint, accent: AppColors.green,
+        onTap: _busy ? null : () => Navigator.push(context, MaterialPageRoute<void>(builder: (_) => GamesScreen(topicIds: widget.topicId == null ? null : (path?.lesson(widget.topicId!)?.sources.toSet() ?? {widget.topicId!})))),
+        child: const Row(children: [
+          IconBubble(LucideIcons.gamepad2, color: AppColors.green, size: 40),
+          SizedBox(width: 12),
+          Expanded(child: Text('Learning games \u00b7 Bubble Pop and more', style: TextStyle(fontWeight: FontWeight.w600))),
+          ArrowCircle(color: AppColors.green, size: 30),
+        ]),
+      ),
+      const SizedBox(height: 20),
       _noticeView(),
-      if (_busy) const LinearProgressIndicator(),
-      for (final source in PracticeSource.values)
-        Padding(padding: const EdgeInsets.only(bottom: 8), child: SurfaceCard(
-          border: _source == source ? AppColors.terracotta : AppColors.line,
-          color: _source == source ? AppColors.roseTint : AppColors.surface,
+      if (_busy) const Padding(padding: EdgeInsets.only(bottom: 12), child: LinearProgressIndicator()),
+      const KenteHeading('Question source'),
+      const SizedBox(height: 12),
+      GroupedCard(key: const ValueKey('practice_sources'), children: [
+        for (final source in PracticeSource.values) SelectRow(
+          icon: practiceSourceIcon(source),
+          accent: _source == source ? AppColors.terracotta : AppColors.green,
+          title: practiceSourceLabel(source),
+          subtitle: switch(source) {
+            PracticeSource.daily => 'Bundled questions \u00b7 no internet needed',
+            PracticeSource.generated => 'Generate with Gemini \u00b7 internet + key required',
+            PracticeSource.mixed => 'AI questions combined with offline curriculum',
+            PracticeSource.cached => '$_cached saved questions \u00b7 offline',
+            PracticeSource.review => '$_due due questions \u00b7 offline',
+            PracticeSource.challenge => 'Five questions personalised to recent mistakes \u00b7 one saved session per day',
+            PracticeSource.mistakes => 'Retry source-backed questions you last answered incorrectly',
+          },
+          selected: _source == source,
           onTap: _busy ? null : () => setState(() => _source = source),
-          child: Row(children: [Icon(_source == source ? Icons.radio_button_checked : Icons.radio_button_off, color: AppColors.foreground(context, AppColors.terracotta)),
-            const SizedBox(width: 12), Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              Text(practiceSourceLabel(source), style: const TextStyle(fontWeight: FontWeight.bold)),
-              Text(switch(source) {
-                PracticeSource.daily => 'Bundled questions · no internet needed',
-                PracticeSource.generated => 'Generate with Gemini · internet + key required',
-                PracticeSource.mixed => 'AI questions combined with offline curriculum',
-                PracticeSource.cached => '$_cached saved questions · offline',
-                PracticeSource.review => '$_due due questions · offline',
-                PracticeSource.challenge => 'Five questions personalised to recent mistakes · one saved session per day',
-                PracticeSource.mistakes => 'Retry source-backed questions you last answered incorrectly',
-              }, style:  TextStyle(color: AppColors.adapt(context, AppColors.muted), fontSize: 13)),
-            ]))],
-          ))),
-      const SizedBox(height: 16),
+        ),
+      ]),
+      const SizedBox(height: 22),
       if (topicSupported) ...[
-        const Eyebrow('Topic'),
+        const KenteHeading('Topic'),
+        const SizedBox(height: 10),
         DropdownButtonFormField<String>(
           value: topicValue ?? 'all', isExpanded: true,
-          decoration: const InputDecoration(labelText: 'Lesson'),
+          decoration: InputDecoration(labelText: 'Lesson', filled: true, fillColor: AppColors.adapt(context, AppColors.surface),
+            border: OutlineInputBorder(borderRadius: BorderRadius.circular(18), borderSide: BorderSide.none)),
           items: [const DropdownMenuItem<String>(value: 'all', child: Text('All lessons')),
             for (final l in options) DropdownMenuItem<String>(value: l.id, child: Text(l.title, maxLines: 1, overflow: TextOverflow.ellipsis))],
           onChanged: _busy ? null : (value) => setState(() => _topic = value == 'all' ? null : value)),
         if (available != null) Padding(padding: const EdgeInsets.only(top: 8), child: Text('$available bundled questions for this selection.', style:  TextStyle(color: AppColors.adapt(context, AppColors.muted)))),
-        const SizedBox(height: 16),
+        const SizedBox(height: 22),
       ],
       if (_source != PracticeSource.challenge) ...[
-      const Eyebrow('Session length'),
-      const SizedBox(height: 8),
-      Wrap(spacing: 8, children: [for (final n in [5,10,20,30]) ChoiceChip(label: Text('$n'), selected: _count == n, onSelected: _busy ? null : (_) => setState(() => _count = n))]),
-      ] else const Text('Today’s challenge has up to five questions. Your existing session will resume or show results.'),
-      const SizedBox(height: 12),
-      FilledButton(onPressed: _busy || service.isLoading || service.hasError ? null : _start,
-        child: Text(_busy ? 'Loading…' : 'Start practice')),
+        const KenteHeading('Session length'),
+        const SizedBox(height: 10),
+        Wrap(spacing: 8, runSpacing: 8, children: [for (final n in [5,10,20,30]) ChoiceChip(
+          label: Text('$n questions'), selected: _count == n, shape: const StadiumBorder(),
+          onSelected: _busy ? null : (_) => setState(() => _count = n))]),
+      ] else const Text('Today\u2019s challenge has up to five questions. Your existing session will resume or show results.'),
+      const SizedBox(height: 20),
+      ArrowPillButton(label: _busy ? 'Loading\u2026' : 'Start practice',
+        onPressed: _busy || service.isLoading || service.hasError ? null : _start),
       if (service.hasError) TextButton(onPressed: () { ref.invalidate(studyContentProvider); ref.invalidate(practiceServiceProvider); _initialize(); }, child: const Text('Retry loading practice content')),
       if (_source == PracticeSource.generated || _source == PracticeSource.mixed) TextButton.icon(
-        onPressed: _busy ? null : () => Navigator.push(context, MaterialPageRoute<void>(builder: (_) => const SettingsScreen())), icon: const Icon(Icons.key), label: const Text('Configure Gemini API key')),
-      const SizedBox(height: 18),
-      Text('Saved sessions', style: Theme.of(context).textTheme.titleLarge),
-      if (_history.isEmpty) const Padding(padding: EdgeInsets.symmetric(vertical: 12), child: Text('Your completed and unfinished sessions will appear here.')),
-      for (final s in _history.take(20)) ListTile(contentPadding: EdgeInsets.zero,
-        title: Text(practiceSourceLabel(s.source)),
-        subtitle: Text(s.isCompleted ? '${s.correctCount}/${s.questions.length} correct · ${_date(s.createdAt)}' : '${s.answeredCount}/${s.questions.length} answered · ${_date(s.createdAt)}'),
-        trailing: Text(s.isCompleted ? 'Results' : 'Resume'),
-        onTap: _busy ? null : () => _open(s)),
-      if (_history.length > 20) const Text('Showing the 20 most recent sessions. All questions remain saved for revision.'),
+        onPressed: _busy ? null : () => Navigator.push(context, MaterialPageRoute<void>(builder: (_) => const SettingsScreen())), icon: const Icon(LucideIcons.keyRound), label: const Text('Configure Gemini API key')),
+      const SizedBox(height: 24),
+      const KenteHeading('Saved sessions'),
+      const SizedBox(height: 12),
+      if (_history.isEmpty) const Padding(padding: EdgeInsets.symmetric(vertical: 4), child: Text('Your completed and unfinished sessions will appear here.')),
+      if (_history.isNotEmpty) GroupedCard(key: const ValueKey('practice_history'), children: [
+        for (final s in _history.take(20)) GroupedRow(
+          icon: s.isCompleted ? LucideIcons.circleCheck : LucideIcons.clock,
+          accent: s.isCompleted ? AppColors.green : AppColors.terracotta,
+          title: practiceSourceLabel(s.source),
+          subtitle: s.isCompleted ? '${s.correctCount}/${s.questions.length} correct \u00b7 ${_date(s.createdAt)}' : '${s.answeredCount}/${s.questions.length} answered \u00b7 ${_date(s.createdAt)}',
+          trailing: Text(s.isCompleted ? 'Results' : 'Resume', style: TextStyle(fontWeight: FontWeight.w700,
+            color: AppColors.foreground(context, s.isCompleted ? AppColors.green : AppColors.terracotta))),
+          onTap: _busy ? null : () => _open(s)),
+      ]),
+      if (_history.length > 20) const Padding(padding: EdgeInsets.only(top: 8), child: Text('Showing the 20 most recent sessions. All questions remain saved for revision.')),
     ]);
   }
 
@@ -246,33 +285,30 @@ class _PracticeScreenState extends ConsumerState<PracticeScreen> {
     final correct = q.userAnswer == q.correctIndex;
     return Column(children: [
       Expanded(child: ListView(key: ValueKey(q.id), padding: const EdgeInsets.fromLTRB(24, 12, 24, 24), children: [
-        Row(children: [IconButton(tooltip: 'Save and exit', onPressed: _busy ? null : _exit, icon: const Icon(Icons.close)),
+        Row(children: [IconButton(tooltip: 'Save and exit', onPressed: _busy ? null : _exit, icon: const Icon(LucideIcons.x)),
           Expanded(child: Text(practiceSourceLabel(s.source), textAlign: TextAlign.center, style: const TextStyle(fontWeight: FontWeight.w700))),
           Text('${s.currentIndex + 1} / ${s.questions.length}', style:  TextStyle(color: AppColors.foreground(context, AppColors.terracotta), fontWeight: FontWeight.w700))]),
-        const SizedBox(height: 12), AppProgressBar(s.answeredCount / s.questions.length),
+        const SizedBox(height: 12), AppProgressBar(s.answeredCount / s.questions.length, color: AppColors.green),
         const SizedBox(height: 12), _noticeView(),
         if (_busy) const LinearProgressIndicator(),
         Eyebrow(q.id.endsWith('|ai') ? 'AI-generated · source checked' : s.source == PracticeSource.review ? 'Revision' : 'Curriculum practice'),
         const SizedBox(height: 10), Text(learnerQuestionPrompt(q.prompt), style: Theme.of(context).textTheme.headlineSmall),
         const SizedBox(height: 20),
-        for (var k = 0; k < q.options.length; k++) Padding(padding: const EdgeInsets.only(bottom: 10), child: SurfaceCard(
-          color: q.isAnswered && k == q.correctIndex ? AppColors.greenTint : q.isAnswered && q.userAnswer == k ? AppColors.roseTint : AppColors.bg,
-          border: q.isAnswered && k == q.correctIndex ? AppColors.green : q.isAnswered && q.userAnswer == k ? AppColors.terracotta : AppColors.line,
-          onTap: _busy || q.isAnswered ? null : () => _answer(k),
-          child: Row(children: [Icon(q.isAnswered && k == q.correctIndex ? Icons.check_circle : q.isAnswered && q.userAnswer == k ? Icons.cancel_outlined : Icons.radio_button_unchecked,
-            color: q.isAnswered && k == q.correctIndex ? AppColors.foreground(context, AppColors.green) : AppColors.adapt(context, AppColors.muted)), const SizedBox(width: 12), Expanded(child: Text(q.options[k], style: const TextStyle(fontSize: 18, height: 1.4)))]))),
-        if (q.isAnswered) SurfaceCard(color: correct ? AppColors.greenTint : AppColors.roseTint,
-          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Text(correct ? 'Correct' : 'Not quite', style: TextStyle(fontWeight: FontWeight.bold, fontSize: 20, color: correct ? AppColors.foreground(context, AppColors.green) : AppColors.foreground(context, AppColors.terracotta))),
-            if (!correct) Padding(padding: const EdgeInsets.only(top: 8), child: Text('Correct answer: ${q.options[q.correctIndex]}')) ,
+        for (var k = 0; k < q.options.length; k++) Padding(padding: const EdgeInsets.only(bottom: 10), child: AnswerTile(
+          label: q.options[k], index: k, fontSize: 18,
+          look: !q.isAnswered ? AnswerLook.idle : k == q.correctIndex ? AnswerLook.correct : q.userAnswer == k ? AnswerLook.wrong : AnswerLook.faded,
+          onTap: _busy || q.isAnswered ? null : () => _answer(k))),
+        if (q.isAnswered) ResultTile(right: correct, title: correct ? 'Correct' : 'Not quite',
+          children: [
+            if (!correct) Padding(padding: const EdgeInsets.only(bottom: 4), child: Text('Correct answer: ${q.options[q.correctIndex]}')),
             if (learnerFeedback(q.explanation).isNotEmpty) SelectableText(learnerFeedback(q.explanation)),
             if (q.id.endsWith('|ai'))  Text('AI-generated; not native-speaker verified.', style: TextStyle(color: AppColors.adapt(context, AppColors.muted))),
             if (q.swahili.isNotEmpty) Text(q.swahili),
             _learningActions(q),
-          ])),
+          ]),
       ])),
-      if (q.isAnswered) SafeArea(top: false, child: Padding(padding: const EdgeInsets.fromLTRB(24, 4, 24, 12), child: SizedBox(width: double.infinity, child: FilledButton(
-        onPressed: _busy ? null : _next, child: Text(s.currentIndex == s.questions.length - 1 ? 'See results' : 'Continue'))))),
+      if (q.isAnswered) SafeArea(top: false, child: Padding(padding: const EdgeInsets.fromLTRB(24, 4, 24, 12), child: ArrowPillButton(
+        onPressed: _busy ? null : _next, label: s.currentIndex == s.questions.length - 1 ? 'See results' : 'Continue'))),
     ]);
   }
 
@@ -284,24 +320,34 @@ class _PracticeScreenState extends ConsumerState<PracticeScreen> {
       if (q.isAnswered && q.userAnswer != q.correctIndex)
         TextButton.icon(onPressed: _busy ? null : () => askTutor(context,ref,
           mistakeTutorQuestion(q, source)),
-          icon: const Icon(Icons.auto_awesome_outlined),label: const Text('Explain my mistake')),
+          icon: const MugumoIcon(size: 18),label: const Text('Explain my mistake')),
     ]);
   }
 
-  Widget _results(PracticeSession s) => ListView(padding: const EdgeInsets.all(24), children: [
-    const ScreenHeader(eyebrow: 'Session complete', title: 'Review your progress.', subtitle: 'Your answers and revision schedule have been saved.'),
-    SurfaceCard(color: AppColors.greenTint, child: Column(children: [
-      Text('${s.correctCount} / ${s.questions.length}', style: Theme.of(context).textTheme.headlineMedium),
-      const Text('Correct answers'), const SizedBox(height: 12), AppProgressBar(s.correctCount / s.questions.length, color: AppColors.green),
-    ])),
+  Widget _results(PracticeSession s) => ListView(padding: EdgeInsets.fromLTRB(20, 16, 20, 24 + (widget.standalone ? 0 : MediaQuery.paddingOf(context).bottom)), children: [
+    PageHero(
+      key: const ValueKey('practice_results'),
+      icon: s.correctCount == s.questions.length ? LucideIcons.trophy : LucideIcons.flag,
+      eyebrow: 'Session complete \u00b7 ${practiceSourceLabel(s.source)}',
+      title: '${s.correctCount} / ${s.questions.length} correct',
+      subtitle: 'Your answers and revision schedule have been saved.',
+      children: [const SizedBox(height: 14), GoldBar(s.correctCount / s.questions.length)],
+    ),
     const SizedBox(height: 16), _noticeView(),
-    Text('Answer review', style: Theme.of(context).textTheme.titleLarge),
-    for (final q in s.questions) ExpansionTile(
-      leading: Icon(q.userAnswer == q.correctIndex ? Icons.check_circle : Icons.cancel_outlined, color: q.userAnswer == q.correctIndex ? AppColors.foreground(context, AppColors.green) : AppColors.foreground(context, AppColors.terracotta)),
-      title: Text(learnerQuestionPrompt(q.prompt)), subtitle: Text('Correct: ${q.options[q.correctIndex]}'),
-      children: [Padding(padding: const EdgeInsets.all(16), child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-        if (q.userAnswer != null) Text('Your answer: ${q.options[q.userAnswer!]}'), const SizedBox(height: 8), if (learnerFeedback(q.explanation).isNotEmpty) SelectableText(learnerFeedback(q.explanation)), _learningActions(q),
-      ]))]),
-    FilledButton(onPressed: _busy ? null : _exit, child: const Text('Back to practice')),
+    const KenteHeading('Answer review'),
+    const SizedBox(height: 12),
+    GroupedCard(dividerIndent: 16, children: [
+      for (final q in s.questions) Theme(
+        data: Theme.of(context).copyWith(dividerColor: Colors.transparent),
+        child: ExpansionTile(
+          leading: Icon(q.userAnswer == q.correctIndex ? LucideIcons.circleCheck : LucideIcons.circleX, color: q.userAnswer == q.correctIndex ? AppColors.foreground(context, AppColors.green) : AppColors.foreground(context, AppColors.terracotta)),
+          title: Text(learnerQuestionPrompt(q.prompt)), subtitle: Text('Correct: ${q.options[q.correctIndex]}'),
+          children: [Padding(padding: const EdgeInsets.fromLTRB(16, 0, 16, 16), child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            if (q.userAnswer != null) Text('Your answer: ${q.options[q.userAnswer!]}'), const SizedBox(height: 8), if (learnerFeedback(q.explanation).isNotEmpty) SelectableText(learnerFeedback(q.explanation)), _learningActions(q),
+          ]))]),
+      ),
+    ]),
+    const SizedBox(height: 20),
+    ArrowPillButton(onPressed: _busy ? null : _exit, label: 'Back to practice'),
   ]);
 }

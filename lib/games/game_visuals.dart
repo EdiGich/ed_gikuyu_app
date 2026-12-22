@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:lucide_icons_flutter/lucide_icons.dart';
+import '../widgets/ui_kit.dart';
 import 'game_content.dart';
 
 class GameStyle {
@@ -9,19 +11,21 @@ class GameStyle {
 }
 
 const gameStyles = <GameMode, GameStyle>{
-  GameMode.bubbles: GameStyle(Color(0xFF2E7D32), Icons.bubble_chart, 'Pick the right word from floating bubbles.'),
-  GameMode.matching: GameStyle(Color(0xFF5C6BC0), Icons.compare_arrows, 'Connect Gĩkũyũ words to their meanings.'),
-  GameMode.spelling: GameStyle(Color(0xFFC62828), Icons.spellcheck, 'Fill in the missing special character.'),
-  GameMode.sentences: GameStyle(Color(0xFFEF6C00), Icons.extension, 'Reorder words to build a sentence.'),
-  GameMode.grammar: GameStyle(Color(0xFF6A1B9A), Icons.emoji_events_outlined, 'Answer grammar concept questions.'),
-  GameMode.nounClasses: GameStyle(Color(0xFF00695C), Icons.category_outlined, 'Sort words into noun groups.'),
-  GameMode.prefixes: GameStyle(Color(0xFFAA4E32), Icons.text_fields, 'Find the right word beginning.'),
-  GameMode.translation: GameStyle(Color(0xFF355D80), Icons.translate, 'Translate words and phrases.'),
-  GameMode.stories: GameStyle(Color(0xFF77502C), Icons.auto_stories, 'Recall meanings from the reading collection.'),
-  GameMode.memory: GameStyle(Color(0xFF7B397C), Icons.style, 'Turn over cards and remember matching meanings.'),
-  GameMode.wordSearch: GameStyle(Color(0xFF326D48), Icons.grid_on, 'Find a hidden Gĩkũyũ word in a letter grid.'),
-  GameMode.scramble: GameStyle(Color(0xFF80501B), Icons.shuffle, 'Unscramble a word using its meaning.'),
-  GameMode.proverbs: GameStyle(Color(0xFF884938), Icons.format_quote, 'Connect a Gĩkũyũ saying to its meaning.'),
+  GameMode.bubbles: GameStyle(Color(0xFF2E7D32), LucideIcons.circleDot, 'Pick the right word from floating bubbles.'),
+  GameMode.matching: GameStyle(Color(0xFF5C6BC0), LucideIcons.arrowLeftRight, 'Connect Gĩkũyũ words to their meanings.'),
+  GameMode.spelling: GameStyle(Color(0xFFC62828), LucideIcons.spellCheck, 'Fill in the missing special character.'),
+  GameMode.sentences: GameStyle(Color(0xFFEF6C00), LucideIcons.puzzle, 'Reorder words to build a sentence.'),
+  GameMode.grammar: GameStyle(Color(0xFF6A1B9A), LucideIcons.graduationCap, 'Answer grammar concept questions.'),
+  GameMode.nounClasses: GameStyle(Color(0xFF00695C), LucideIcons.shapes, 'Sort words into noun groups.'),
+  GameMode.prefixes: GameStyle(Color(0xFFAA4E32), LucideIcons.type, 'Find the right word beginning.'),
+  GameMode.translation: GameStyle(Color(0xFF355D80), LucideIcons.languages, 'Translate words and phrases.'),
+  GameMode.stories: GameStyle(Color(0xFF77502C), LucideIcons.bookOpenText, 'Recall meanings from the reading collection.'),
+  GameMode.memory: GameStyle(Color(0xFF7B397C), LucideIcons.layers, 'Turn over cards and remember matching meanings.'),
+  GameMode.wordSearch: GameStyle(Color(0xFF326D48), LucideIcons.grid3x3, 'Find a hidden Gĩkũyũ word in a letter grid.'),
+  GameMode.scramble: GameStyle(Color(0xFF80501B), LucideIcons.shuffle, 'Unscramble a word using its meaning.'),
+  GameMode.proverbs: GameStyle(Color(0xFF884938), LucideIcons.quote, 'Connect a Gĩkũyũ saying to its meaning.'),
+  GameMode.idioms: GameStyle(Color(0xFF4A3F7A), LucideIcons.messageSquareQuote, 'Guess what a Gĩkũyũ idiom really means.'),
+  GameMode.roots: GameStyle(Color(0xFF6B4A2E), LucideIcons.sprout, 'Quiz yourself on the history and dialects of Gĩkũyũ.'),
 };
 
 /// Coloured header for a game: used on game lists (tappable) and as the
@@ -35,32 +39,20 @@ class GameBanner extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final style = gameStyles[mode]!;
-    final content = Padding(
-      padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
-      child: Row(children: [
-        Container(
-          width: 44, height: 44,
-          decoration: BoxDecoration(color: Colors.white.withValues(alpha: 0.18), borderRadius: BorderRadius.circular(12)),
-          child: Icon(style.icon, color: Colors.white),
-        ),
+    return TexturedCard(
+      colors: AppPalettes.fromAccent(style.color), radius: 22,
+      padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 14),
+      onTap: onTap, semanticLabel: title,
+      child: ExcludeSemantics(child: Row(children: [
+        IconBubble(style.icon, onDark: true, size: 46),
         const SizedBox(width: 14),
         Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
           Text(title, style: Theme.of(context).textTheme.titleMedium?.copyWith(color: Colors.white, fontWeight: FontWeight.bold)),
           const SizedBox(height: 2),
-          Text(style.description, style: const TextStyle(color: Colors.white)),
+          Text(style.description, style: TextStyle(color: Colors.white.withValues(alpha: .88))),
         ])),
-        if (onTap != null) const Icon(Icons.chevron_right, color: Colors.white),
-      ]),
-    );
-    return Semantics(
-      button: onTap != null,
-      label: title,
-      child: Material(
-        color: style.color,
-        borderRadius: BorderRadius.circular(16),
-        clipBehavior: Clip.antiAlias,
-        child: onTap == null ? content : InkWell(onTap: onTap, child: content),
-      ),
+        if (onTap != null) ...[const SizedBox(width: 8), const ArrowCircle(onDark: true, size: 30)],
+      ])),
     );
   }
 }

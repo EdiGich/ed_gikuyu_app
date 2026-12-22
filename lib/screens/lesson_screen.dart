@@ -9,6 +9,9 @@ import '../lessons/study_content.dart';
 import '../theme/app_theme.dart';
 import '../widgets/common.dart';
 import '../widgets/credit_card.dart';
+import '../widgets/cultural_icons.dart';
+import '../widgets/ui_kit.dart';
+import 'package:lucide_icons_flutter/lucide_icons.dart';
 import 'games_screen.dart';
 import 'practice_screen.dart';
 
@@ -72,15 +75,15 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
       _controller ??= PageController(initialPage: _page = (widget.initialPage ?? 1).clamp(1, last).toInt() - 1);
       final itemIndex = _page - 1;
       return Scaffold(
-        appBar: AppBar(
-          title: Text(lesson.title, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 16)),
+        appBar: flatAppBar(context,
+          title: Text(lesson.title, maxLines: 1, overflow: TextOverflow.ellipsis),
           actions: [
-            IconButton(tooltip: 'Ask Mũrutani about this', icon: const Icon(Icons.auto_awesome_outlined),
+            IconButton(tooltip: 'Ask Mũrutani about this', icon: const MugumoIcon(),
               onPressed: () => askTutor(context, ref, _tutorQuestion(lesson, itemIndex >= 0 && itemIndex < lesson.items.length ? lesson.items[itemIndex] : null))),
           ],
         ),
         body: Column(children: [
-          Padding(padding: const EdgeInsets.fromLTRB(24, 0, 24, 10), child: AppProgressBar(_page / last)),
+          Padding(padding: const EdgeInsets.fromLTRB(24, 0, 24, 10), child: AppProgressBar(_page / last, color: AppColors.green)),
           Expanded(child: PageView.builder(
             controller: _controller,
             itemCount: lesson.pageCount,
@@ -91,7 +94,8 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
             itemBuilder: (_, index) {
               if (index == 0) return _intro(unit, lesson, last);
               if (index <= lesson.items.length) {
-                return _ItemCard(key: ValueKey('${lesson.id}:$index'), item: lesson.items[index - 1], position: index, count: lesson.items.length);
+                return _ItemCard(key: ValueKey('${lesson.id}:$index'), item: lesson.items[index - 1], position: index, count: lesson.items.length,
+                  colors: AppPalettes.pick(unit.number - 1));
               }
               if (index == lesson.items.length + 1) {
                 return _QuickCheck(key: ValueKey('${lesson.id}:check'), lesson: lesson, unit: unit,
@@ -101,9 +105,13 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
             },
           )),
           SafeArea(top: false, child: Padding(padding: const EdgeInsets.fromLTRB(16, 4, 16, 8), child: Row(children: [
-            TextButton.icon(onPressed: _page == 0 ? null : () => _go(_page - 1), icon: const Icon(Icons.arrow_back, size: 18), label: const Text('Back')),
-            Expanded(child: Center(child: Text('${_page + 1} / ${lesson.pageCount}', style: TextStyle(color: AppColors.adapt(context, AppColors.muted))))),
-            FilledButton.icon(onPressed: _page == last ? null : () => _go(_page + 1), icon: const Icon(Icons.arrow_forward, size: 18), label: const Text('Next')),
+            IconButton.outlined(tooltip: 'Back', onPressed: _page == 0 ? null : () => _go(_page - 1), icon: const SpearBackIcon(size: 22)),
+            Expanded(child: Center(child: FittedBox(fit: BoxFit.scaleDown, child: Text('${_page + 1} / ${lesson.pageCount}',
+              style: TextStyle(color: AppColors.adapt(context, AppColors.muted), fontWeight: FontWeight.w600))))),
+            Flexible(child: FilledButton.icon(
+              style: FilledButton.styleFrom(backgroundColor: AppColors.green, foregroundColor: Colors.white, shape: const StadiumBorder(),
+                padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 12)),
+              onPressed: _page == last ? null : () => _go(_page + 1), icon: const Icon(LucideIcons.arrowRight, size: 18), label: const Text('Next'))),
           ]))),
         ]),
       );
@@ -124,40 +132,57 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
 
   Widget _intro(LearnerUnit unit, LearnerLesson lesson, int last) {
     final t = Theme.of(context).textTheme;
-    return ListView(padding: const EdgeInsets.all(24), children: [
-      Eyebrow('Unit ${unit.number} · ${unit.title}'),
-      const SizedBox(height: 12),
-      Text(lesson.title, style: t.headlineMedium),
+    final lines = lesson.credit != null || unit.id == 'stories';
+    return ListView(padding: const EdgeInsets.fromLTRB(20, 8, 20, 24), children: [
+      PageHero(
+        key: const ValueKey('lesson_hero'),
+        colors: AppPalettes.pick(unit.number - 1),
+        icon: lines ? LucideIcons.bookOpenText : LucideIcons.graduationCap,
+        eyebrow: 'Unit ${unit.number} \u00b7 ${unit.title}',
+        title: lesson.title,
+        children: [
+          const SizedBox(height: 14),
+          Wrap(spacing: 8, runSpacing: 8, children: [
+            GlassChip(label: '${lesson.items.length} ${lines ? 'lines' : 'words and phrases'}', icon: LucideIcons.layers),
+            const GlassChip(label: 'Quick check', icon: LucideIcons.circleCheck),
+            const GlassChip(label: 'Offline', icon: LucideIcons.wifiOff),
+          ]),
+        ],
+      ),
       const SizedBox(height: 16),
-      const KenteStripe(),
-      const SizedBox(height: 16),
-      SurfaceCard(color: AppColors.greenTint, child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-        const Eyebrow('Goal', color: AppColors.green),
-        const SizedBox(height: 6),
-        Text(lesson.objective, style: t.titleMedium),
+      RaisedTile(color: AppColors.greenTint, accent: AppColors.green, child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+        const IconBubble(LucideIcons.target, color: AppColors.green, size: 40),
+        const SizedBox(width: 12),
+        Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          const Eyebrow('Goal', color: AppColors.green),
+          const SizedBox(height: 4),
+          Text(lesson.objective, style: t.titleMedium),
+        ])),
       ])),
       const SizedBox(height: 12),
-      SurfaceCard(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-        Row(children: [Icon(Icons.lightbulb_outline, size: 20, color: AppColors.foreground(context, AppColors.terracotta)), const SizedBox(width: 8), const Eyebrow('Tip')]),
-        const SizedBox(height: 8),
-        Text(lesson.tip, style: const TextStyle(fontSize: 16, height: 1.5)),
+      RaisedTile(child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+        const IconBubble(LucideIcons.lightbulb, color: AppColors.gold, size: 40),
+        const SizedBox(width: 12),
+        Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          const Eyebrow('Tip'),
+          const SizedBox(height: 4),
+          Text(lesson.tip, style: const TextStyle(fontSize: 16, height: 1.5)),
+        ])),
       ])),
       if (lesson.credit != null) ...[
         const SizedBox(height: 12),
         CreditCard(credit: lesson.credit!),
       ],
-      const SizedBox(height: 16),
-      Text('${lesson.items.length} ${lesson.credit != null || unit.id == 'stories' ? 'lines' : 'words and phrases'} · quick check · offline',
-        style: TextStyle(color: AppColors.adapt(context, AppColors.muted))),
-      const SizedBox(height: 16),
+      const SizedBox(height: 20),
       FutureBuilder<int?>(future: _resume, builder: (_, snapshot) {
         final saved = snapshot.data;
         return saved != null && saved > 1 && saved <= last
-            ? Padding(padding: const EdgeInsets.only(bottom: 8), child: OutlinedButton.icon(
-                onPressed: () => _go(saved - 1), icon: const Icon(Icons.bookmark_outline), label: Text('Resume at card ${saved - 1}')))
+            ? Padding(padding: const EdgeInsets.only(bottom: 10), child: OutlinedButton.icon(
+                style: OutlinedButton.styleFrom(shape: const StadiumBorder(), minimumSize: const Size.fromHeight(50)),
+                onPressed: () => _go(saved - 1), icon: const Icon(LucideIcons.bookmark), label: Text('Resume at card ${saved - 1}')))
             : const SizedBox.shrink();
       }),
-      FilledButton.icon(onPressed: () => _go(1), icon: const Icon(Icons.arrow_forward), label: const Text('Start lesson')),
+      ArrowPillButton(label: 'Start lesson', onPressed: () => _go(1)),
       if (_saveWarning) const Padding(padding: EdgeInsets.only(top: 12),
         child: Text('Your place in this lesson could not be saved. Lesson completion is saved separately.')),
     ]);
@@ -170,50 +195,69 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
     final next = at >= 0 && at + 1 < all.length ? all[at + 1] : null;
     final study = ref.watch(studyContentProvider).valueOrNull;
     final hasPractice = study != null && lesson.sources.any((s) => study.questionsFor(s).isNotEmpty);
-    return ListView(padding: const EdgeInsets.all(24), children: [
-      const SizedBox(height: 16),
-      Icon(Icons.check_circle_outline, size: 76, color: AppColors.foreground(context, AppColors.green)),
-      const SizedBox(height: 16),
-      Text('You finished “${lesson.title}”', textAlign: TextAlign.center, style: Theme.of(context).textTheme.titleLarge),
-      const SizedBox(height: 20),
-      if (next != null) FilledButton.icon(
-        onPressed: () => Navigator.pushReplacement(context, MaterialPageRoute<void>(builder: (_) => LessonScreen(lessonId: next.id))),
-        icon: const Icon(Icons.arrow_forward), label: Text('Next: ${next.title}')),
-      const SizedBox(height: 8),
-      OutlinedButton.icon(
-        onPressed: () => ref.read(grammarProgressProvider.notifier).toggle(lesson.id),
-        icon: Icon(learned ? Icons.undo : Icons.check),
-        label: Text(learned ? 'Learned (undo)' : 'Mark as learned')),
-      if (hasPractice) OutlinedButton.icon(
-        onPressed: () => Navigator.push(context, MaterialPageRoute<void>(builder: (_) => PracticeScreen(topicId: lesson.id, standalone: true))),
-        icon: const Icon(Icons.bolt_outlined), label: const Text('Practise more')),
-      if (lesson.sources.isNotEmpty) OutlinedButton.icon(
-        onPressed: () => Navigator.push(context, MaterialPageRoute<void>(builder: (_) => GamesScreen(topicIds: lesson.sources.toSet()))),
-        icon: const Icon(Icons.sports_esports_outlined), label: const Text('Play games')),
-      OutlinedButton.icon(
-        onPressed: () => askTutor(context, ref, _tutorQuestion(lesson, null)),
-        icon: const Icon(Icons.auto_awesome_outlined), label: const Text('Ask Mũrutani')),
+    return ListView(padding: const EdgeInsets.fromLTRB(20, 8, 20, 24), children: [
+      PageHero(
+        key: const ValueKey('lesson_finish'),
+        icon: LucideIcons.partyPopper,
+        eyebrow: 'Lesson complete',
+        title: 'You finished \u201c${lesson.title}\u201d',
+        subtitle: learned ? 'Saved as learned.' : 'Not marked as learned yet.',
+      ),
+      const SizedBox(height: 18),
+      if (next != null) ...[
+        ArrowPillButton(
+          label: 'Next: ${next.title}',
+          onPressed: () => Navigator.pushReplacement(context, MaterialPageRoute<void>(builder: (_) => LessonScreen(lessonId: next.id)))),
+        const SizedBox(height: 20),
+      ],
+      const KenteHeading('Keep going'),
+      const SizedBox(height: 12),
+      GroupedCard(children: [
+        GroupedRow(
+          icon: learned ? LucideIcons.undo2 : LucideIcons.check, accent: AppColors.green,
+          title: learned ? 'Learned (undo)' : 'Mark as learned',
+          onTap: () => ref.read(grammarProgressProvider.notifier).toggle(lesson.id)),
+        if (hasPractice) GroupedRow(
+          icon: LucideIcons.zap, title: 'Practise more', subtitle: 'Questions from this lesson',
+          onTap: () => Navigator.push(context, MaterialPageRoute<void>(builder: (_) => PracticeScreen(topicId: lesson.id, standalone: true)))),
+        if (lesson.sources.isNotEmpty) GroupedRow(
+          icon: LucideIcons.gamepad2, accent: AppColors.gold, title: 'Play games', subtitle: 'Games with these words',
+          onTap: () => Navigator.push(context, MaterialPageRoute<void>(builder: (_) => GamesScreen(topicIds: lesson.sources.toSet())))),
+        GroupedRow(
+          glyph: const MugumoIcon(), accent: AppColors.green, title: 'Ask M\u0169rutani', subtitle: 'Your AI tutor',
+          onTap: () => askTutor(context, ref, _tutorQuestion(lesson, null))),
+      ]),
+      const SizedBox(height: 12),
       TextButton(onPressed: () => Navigator.pop(context), child: Text('Back to ${unit.title}')),
     ]);
   }
 }
 
 class _ItemCard extends StatelessWidget {
-  const _ItemCard({super.key, required this.item, required this.position, required this.count});
+  const _ItemCard({super.key, required this.item, required this.position, required this.count, required this.colors});
   final LearnerItem item;
   final int position, count;
+  final List<Color> colors;
 
   @override
   Widget build(BuildContext context) {
     final t = Theme.of(context).textTheme;
-    return ListView(padding: const EdgeInsets.all(24), children: [
-      Eyebrow('Card $position of $count'),
-      const SizedBox(height: 20),
-      SurfaceCard(padding: const EdgeInsets.all(22), child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-        const Eyebrow('Gĩkũyũ'),
-        const SizedBox(height: 8),
-        SelectableText(item.kikuyu, style: t.headlineSmall?.copyWith(fontWeight: FontWeight.w700)),
-        const Divider(height: 28),
+    final label = TextStyle(color: Colors.white.withValues(alpha: .8), fontSize: 12, fontWeight: FontWeight.w700, letterSpacing: 1.1);
+    return ListView(padding: const EdgeInsets.fromLTRB(20, 8, 20, 24), children: [
+      Align(alignment: Alignment.centerLeft, child: PillTag('Card $position of $count')),
+      const SizedBox(height: 14),
+      TexturedCard(
+        key: const ValueKey('lesson_item'),
+        colors: colors,
+        padding: const EdgeInsets.fromLTRB(22, 22, 22, 26),
+        child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          Text('G\u0128K\u0168Y\u0168', style: label),
+          const SizedBox(height: 10),
+          SelectableText(item.kikuyu, style: t.headlineSmall?.copyWith(color: Colors.white, fontWeight: FontWeight.w700, height: 1.3)),
+        ]),
+      ),
+      const SizedBox(height: 12),
+      RaisedTile(accent: AppColors.green, padding: const EdgeInsets.all(18), child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
         const Eyebrow('English', color: AppColors.green),
         const SizedBox(height: 6),
         SelectableText(item.english, style: const TextStyle(fontSize: 18, height: 1.4)),
@@ -223,8 +267,12 @@ class _ItemCard extends StatelessWidget {
         ],
       ])),
       const SizedBox(height: 16),
-      Text('Say it aloud, then swipe or tap Next.', textAlign: TextAlign.center,
-        style: TextStyle(color: AppColors.adapt(context, AppColors.muted))),
+      Row(mainAxisAlignment: MainAxisAlignment.center, children: [
+        Icon(LucideIcons.mic, size: 16, color: AppColors.adapt(context, AppColors.muted)),
+        const SizedBox(width: 6),
+        Flexible(child: Text('Say it aloud, then swipe or tap Next.', textAlign: TextAlign.center,
+          style: TextStyle(color: AppColors.adapt(context, AppColors.muted)))),
+      ]),
     ]);
   }
 }
@@ -288,49 +336,51 @@ class _QuickCheckState extends State<_QuickCheck> with AutomaticKeepAliveClientM
     final t = Theme.of(context).textTheme;
     final correct = _answers.entries.where((e) => _questions[e.key].answer == e.value).length;
     final done = _questions.isNotEmpty && _answers.length == _questions.length;
-    return ListView(padding: const EdgeInsets.all(24), children: [
+    return ListView(padding: const EdgeInsets.fromLTRB(20, 8, 20, 24), children: [
       const Eyebrow('Quick check'),
-      const SizedBox(height: 8),
+      const SizedBox(height: 6),
       Text('What does it mean?', style: t.headlineSmall),
-      const SizedBox(height: 16),
+      const SizedBox(height: 6),
+      const Align(alignment: Alignment.centerLeft, child: SizedBox(width: 55, child: KenteStripe())),
+      const SizedBox(height: 18),
       if (_questions.isEmpty) const Text('No quick check for this lesson. Tap Next to finish.'),
       for (var i = 0; i < _questions.length; i++) Padding(
-        padding: const EdgeInsets.only(bottom: 18),
+        padding: const EdgeInsets.only(bottom: 22),
         child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-          Text('${i + 1}. ${_questions[i].prompt}', style: t.titleMedium?.copyWith(fontWeight: FontWeight.w700)),
-          const SizedBox(height: 8),
-          for (final option in _questions[i].options) Padding(padding: const EdgeInsets.only(bottom: 6), child: _option(i, option)),
+          Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Container(
+              width: 28, height: 28, alignment: Alignment.center,
+              decoration: const BoxDecoration(shape: BoxShape.circle, color: AppColors.terracotta),
+              child: Text('${i + 1}', style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800, fontSize: 13)),
+            ),
+            const SizedBox(width: 10),
+            Expanded(child: Padding(padding: const EdgeInsets.only(top: 2),
+              child: Text(_questions[i].prompt, style: t.titleMedium?.copyWith(fontWeight: FontWeight.w700)))),
+          ]),
+          const SizedBox(height: 10),
+          for (var k = 0; k < _questions[i].options.length; k++)
+            Padding(padding: const EdgeInsets.only(bottom: 8), child: _option(i, k, _questions[i].options[k])),
         ]),
       ),
       if (done) ...[
-        SurfaceCard(color: correct == _questions.length ? AppColors.greenTint : AppColors.surface, child: Column(children: [
-          Text('$correct of ${_questions.length} correct', style: t.titleLarge),
-          const SizedBox(height: 4),
-          Text(correct == _questions.length ? 'Lesson learned!' : 'Lesson saved as learned. Review the cards you missed.', textAlign: TextAlign.center),
-        ])),
+        ResultTile(
+          right: correct == _questions.length,
+          title: '$correct of ${_questions.length} correct',
+          children: [Text(correct == _questions.length ? 'Lesson learned!' : 'Lesson saved as learned. Review the cards you missed.')],
+        ),
         TextButton(onPressed: () => setState(() { _answers.clear(); _questions = buildQuickCheck(widget.lesson, widget.unit); }),
           child: const Text('Try again')),
       ],
     ]);
   }
 
-  Widget _option(int index, String option) {
+  Widget _option(int index, int position, String option) {
     final chosen = _answers[index];
     final answer = _questions[index].answer;
-    final isRight = chosen != null && option == answer;
-    final isWrong = chosen == option && option != answer;
-    return SurfaceCard(
-      radius: 14,
-      padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
-      color: isRight ? AppColors.greenTint : isWrong ? AppColors.roseTint : AppColors.surface,
-      border: isRight ? AppColors.green : isWrong ? AppColors.terracotta : null,
-      onTap: chosen == null ? () => _answer(index, option) : null,
-      child: Row(children: [
-        Icon(isRight ? Icons.check_circle : isWrong ? Icons.cancel_outlined : Icons.radio_button_unchecked, size: 20,
-          color: isRight ? AppColors.foreground(context, AppColors.green) : isWrong ? AppColors.foreground(context, AppColors.terracotta) : AppColors.adapt(context, AppColors.muted)),
-        const SizedBox(width: 10),
-        Expanded(child: Text(option)),
-      ]),
-    );
+    final look = chosen == null ? AnswerLook.idle
+        : option == answer ? AnswerLook.correct
+        : option == chosen ? AnswerLook.wrong : AnswerLook.faded;
+    return AnswerTile(label: option, index: position, look: look,
+      onTap: chosen == null ? () => _answer(index, option) : null);
   }
 }

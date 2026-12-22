@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 12+ draws the splash icon on a 288dp canvas. These insets leave the
+     round logo 112dp across, the size the Flutter splash takes over at. -->
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@drawable/splash_logo"
+    android:inset="30.5%" />

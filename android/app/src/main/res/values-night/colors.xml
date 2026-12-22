@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The dark AppColors.bg. -->
+    <color name="splash_bg">#171D19</color>
+</resources>

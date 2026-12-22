@@ -209,7 +209,7 @@ class _TutorScreenState extends ConsumerState<TutorScreen> {
           ])),
         ],
       )),
-      Container(padding: const EdgeInsets.fromLTRB(16, 6, 16, 8), decoration:  BoxDecoration(color: AppColors.adapt(context, AppColors.bg), border: Border(top: BorderSide(color: AppColors.adapt(context, AppColors.line)))), child: Column(children: [
+      Container(padding: EdgeInsets.fromLTRB(16, 6, 16, 8 + _barInset(context)), decoration:  BoxDecoration(color: AppColors.adapt(context, AppColors.bg), border: Border(top: BorderSide(color: AppColors.adapt(context, AppColors.line)))), child: Column(children: [
         Align(alignment: Alignment.centerLeft, child: SingleChildScrollView(scrollDirection: Axis.horizontal, child: DiacriticBar(controller: _ctrl))),
         const SizedBox(height: 6),
         Row(crossAxisAlignment: CrossAxisAlignment.end, children: [
@@ -221,6 +221,11 @@ class _TutorScreenState extends ConsumerState<TutorScreen> {
       ])),
     ]);
   }
+
+  /// Room for the floating nav bar under the message box. The keyboard covers the
+  /// bar, so no room is needed while it is open.
+  double _barInset(BuildContext context) =>
+      View.of(context).viewInsets.bottom > 0 ? 0 : MediaQuery.paddingOf(context).bottom;
 
   Widget _welcome() => Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
     Text('Learn with your grammar', style: Theme.of(context).textTheme.titleLarge),
